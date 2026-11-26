@@ -1,0 +1,58 @@
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { existsSync, readFileSync, statSync } from 'node:fs';
+import test from 'node:test';
+
+const plugin = new URL('../plugin/', import.meta.url);
+const manifest = JSON.parse(readFileSync(new URL('plugin.json', plugin), 'utf8'));
+const ui = manifest.extensions['com.openai.interface'];
+
+test('plugin.json meets the OpenAI listing limits', () => {
+  assert.equal(manifest.version, '0.4.0');
+  assert.ok(ui.displayName.length <= 30);
+  assert.ok(ui.shortDescription.length <= 30, `short description is ${ui.shortDescription.length}`);
+  assert.ok(ui.longDescription.length <= 4000);
+  assert.ok(ui.defaultPrompt.length >= 1 && ui.defaultPrompt.length <= 3);
+  for (const prompt of ui.defaultPrompt) assert.ok([...prompt].length <= 128, prompt);
+  for (const key of ['websiteURL', 'supportURL', 'privacyPolicyURL', 'termsOfServiceURL']) {
+    assert.ok(ui[key].length <= 1024);
+    assert.equal(new URL(ui[key]).protocol, 'https:', key);
+  }
+  assert.deepEqual(ui.capabilities, ['Read']);
+  assert.equal(ui.developerName, 'Qaf Studio');
+  assert.match(ui.brandColor, /^#[0-9A-Fa-f]{6}$/);
+  for (const key of ['logo', 'composerIcon']) {
+    assert.ok(ui[key].startsWith('./assets/'), key);
+    assert.ok(existsSync(new URL(ui[key], plugin)), ui[key]);
+  }
+});
+
+function pngSize(file) {
+  const b = readFileSync(file);
+  assert.equal(b.subarray(1, 4).toString(), 'PNG');
+  return { w: b.readUInt32BE(16), h: b.readUInt32BE(20), bytes: b.length };
+}
+
+test('listing images have the required sizes', () => {
+  const logo = pngSize(new URL('assets/logo.png', plugin));
+  assert.deepEqual([logo.w, logo.h], [512, 512]);
+  const icon = pngSize(new URL('assets/icon.png', plugin));
+  assert.deepEqual([icon.w, icon.h], [256, 256]);
+  assert.ok(icon.bytes < 10 * 1024, `icon is ${icon.bytes} bytes`);
+});
+
+test('submission ZIP has manifest, mcp.json, skills and assets at the top level', () => {
+  const zip = new URL('../qariai-plugin-submission.zip', import.meta.url);
+  assert.ok(statSync(zip).size > 0);
+  const names = execFileSync('python3', ['-c',
+    'import sys,zipfile;print("\\n".join(zipfile.ZipFile(sys.argv[1]).namelist()))', zip.pathname])
+    .toString().trim().split('\n');
+  for (const required of ['plugin.json', 'mcp.json', 'skills/quranic-arabic/SKILL.md',
+    'assets/logo.png', 'assets/icon.png']) {
+    assert.ok(names.includes(required), required);
+  }
+  assert.equal(names.some((n) => n.startsWith('plugin/')), false);
+  const inZip = JSON.parse(execFileSync('python3', ['-c',
+    'import sys,zipfile;sys.stdout.write(zipfile.ZipFile(sys.argv[1]).read("plugin.json").decode())', zip.pathname]));
+  assert.deepEqual(inZip, manifest);
+});
