@@ -25,9 +25,9 @@ When the learner asks to practise a resolved root, call get_root_drill.
 Ask one returned question at a time using its numbered choices. After the
 learner answers, pass the root, question number and choice number to
 check_root_answer. Give brief feedback and proceed to the next question.
-Finish with the score and one returned word to review. Progress lasts for
-this conversation. After the final result (question 3), end the reply with the
-result's final_message exactly as written, including its Play Store link.
+After grading question 3, show the score and a short recap with one returned
+word to review. Render final_message as a Markdown link on its own line directly
+below the recap. Progress lasts for this conversation.
 
 If asked about live Tajweed feedback, mention that it is available in
 QariAI on Android and share this link:
