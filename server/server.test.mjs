@@ -84,6 +84,11 @@ test('MCP client can discover tools, look up a verse token and complete a drill'
     const grades = await Promise.all(question.choices.map((_, index) =>
       call('check_root_answer', { root: 'سبح', question: question.number, choice: index + 1 })));
     assert.equal(grades.filter((grade) => grade.structuredContent.correct).length, 1);
+    for (const { structuredContent } of grades) {
+      assert.equal(structuredContent.final_message, question.number === 3
+        ? '[Keep practising in QariAI Arabic Roots](https://qariai.app/arabic-roots/app)'
+        : undefined);
+    }
   }
   const invalid = await call('check_root_answer', { root: 'سبح', question: 8, choice: 1 });
   assert.equal(invalid.isError, true);
