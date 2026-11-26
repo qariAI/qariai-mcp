@@ -11,7 +11,7 @@ test('plugin.json meets the OpenAI listing limits', () => {
   assert.equal(manifest.name, 'qariai-quranic-arabic');
   assert.equal(Object.hasOwn(manifest.extensions, 'com.openai.interface'), false, 'must not be a dotted key');
   assert.equal(typeof manifest.extensions?.['com.openai']?.interface, 'object', 'extensions["com.openai"].interface is missing');
-  assert.equal(manifest.version, '0.4.0');
+  assert.match(manifest.version, /^\d+\.\d+\.\d+$/);
   assert.ok(ui.displayName.length <= 30);
   assert.ok(ui.shortDescription.length <= 30, `short description is ${ui.shortDescription.length}`);
   assert.ok(ui.longDescription.length <= 4000);
@@ -64,7 +64,7 @@ test('submission ZIP has manifest, mcp.json, skills and assets at the top level'
 test('skill tells the model to end the drill with final_message, in source and ZIP', () => {
   const rel = 'skills/quranic-arabic/SKILL.md';
   const src = readFileSync(new URL(rel, plugin), 'utf8');
-  assert.match(src, /end the reply with the\s+result's final_message exactly as written/);
+  assert.match(src, /Render final_message as a Markdown link on its own line directly\s+below the recap/);
   assert.ok(src.includes('https://play.google.com/store/apps/details?id=app.qari.ai'));
   const zip = new URL('../qariai-plugin-submission.zip', import.meta.url);
   const inZip = execFileSync('python3', ['-c',

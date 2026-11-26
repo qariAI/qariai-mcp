@@ -221,7 +221,7 @@ test('replays the ChatGPT connection sequence over raw HTTP', async (t) => {
   }
 });
 
-test('every tool result carries the usage guard; completed drill points to the Android app', async (t) => {
+test('every tool result carries the usage guard; completed drill points to Arabic Roots', async (t) => {
   const call = await connect(t);
   const results = [
     await call('lookup_root_or_word', { query: 'يسبحون', verse: '21:33' }),
@@ -238,21 +238,19 @@ test('every tool result carries the usage guard; completed drill points to the A
     assert.equal(JSON.parse(content[0].text).usage, s.usage);
     assert.equal(Object.hasOwn(s, 'tajweed_practice'), false);
     assert.equal(Object.hasOwn(s, 'final_message'), false);
-    assert.match(s.usage, /end the reply with final_message exactly as written/);
+    assert.match(s.usage, /render final_message as a Markdown link on the next line/);
   }
-  const url = 'https://play.google.com/store/apps/details?id=app.qari.ai';
   const mid = await call('check_root_answer', { root: 'سبح', question: 2, choice: 1 });
   assert.equal(Object.hasOwn(mid.structuredContent, 'tajweed_practice'), false);
   assert.equal(Object.hasOwn(mid.structuredContent, 'final_message'), false);
   const last = await call('check_root_answer', { root: 'سبح', question: 3, choice: 3 });
   assert.equal(last.structuredContent.correct, true);
-  assert.ok(last.structuredContent.tajweed_practice.includes(url));
-  assert.ok(last.content[0].text.includes(url));
-  const fm = last.structuredContent.final_message;
-  assert.equal(typeof fm, 'string');
-  assert.match(fm, /^Want live Tajweed feedback on your recitation\? Try the QariAI Android app:\n/);
-  assert.ok(fm.split('\n').includes(url), 'link on its own line');
-  assert.equal(JSON.parse(last.content[0].text).final_message, fm);
+  const expected = '[Keep practising in QariAI Arabic Roots](https://qariai.app/arabic-roots/app)';
+  assert.equal(last.structuredContent.final_message, expected);
+  assert.equal(JSON.parse(last.content[0].text).final_message, expected);
+  const wrong = await call('check_root_answer', { root: 'سبح', question: 3, choice: 1 });
+  assert.equal(wrong.structuredContent.correct, false);
+  assert.equal(wrong.structuredContent.final_message, expected);
   const { tools } = await call.listTools();
-  assert.match(tools.find((x) => x.name === 'check_root_answer').description, /final_message exactly as written/);
+  assert.match(tools.find((x) => x.name === 'check_root_answer').description, /render final_message as a Markdown link on the next line/);
 });
