@@ -4,8 +4,13 @@ import { lookup, startDrill, checkAnswer } from './learning.mjs';
 
 export const VERSION = '0.3.0';
 
-const arabic = z.string().trim().min(1).max(80).regex(/^[\p{Script=Arabic}\p{M}\sـ]+$/u);
-const rootInput = arabic.max(24);
+// Arabic-only check done with refine() so the JSON Schema sent to clients carries no
+// JS-only \p{...} regex (non-JS validators, e.g. Python's re, reject it).
+const arabicText = /^[\p{Script=Arabic}\p{M}\sـ]+$/u;
+const arabicOf = (max) => z.string().trim().min(1).max(max).refine((v) => arabicText.test(v), 'Arabic text only');
+const arabic = arabicOf(80);
+const output = z.object({ status: z.string() }).passthrough();
+const rootInput = arabicOf(24);
 const choiceNumber = z.number().int().min(1).max(3);
 const annotations = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };
 
@@ -20,6 +25,7 @@ export function createMcpServer() {
     title: 'Look up an Arabic root or word',
     description: 'Look up one Arabic root or word in the QariAI vocabulary catalog. Include the requested surah:ayah for verse-specific morphology. Only verified word–verse pairs return a verse reading. The result can report an unsupported pair, conflicting vowel marks, ambiguous matches, or no catalog match.',
     inputSchema: { query: arabic, verse: z.string().regex(/^\d{1,3}:\d{1,3}$/).optional() },
+    outputSchema: output,
     annotations,
   }, ({ query, verse }) => result(lookup(query, verse)));
 
@@ -27,6 +33,7 @@ export function createMcpServer() {
     title: 'Start an Arabic root drill',
     description: 'When the learner asks to practise and the Arabic root is resolved, retrieve three multiple-choice questions. This creates no server-side session or saved progress.',
     inputSchema: { root: rootInput },
+    outputSchema: output,
     annotations,
   }, ({ root }) => result(startDrill(root)));
 
@@ -34,6 +41,7 @@ export function createMcpServer() {
     title: 'Check a root drill answer',
     description: 'Grade one numbered choice (1–3) after the learner answers. Use the root and question number from the displayed drill. Returns correctness and the correct answer. Track the score in the conversation.',
     inputSchema: { root: rootInput, question: choiceNumber, choice: choiceNumber },
+    outputSchema: output,
     annotations,
   }, ({ root, question, choice }) => result(checkAnswer(root, question, choice)));
   return mcp;

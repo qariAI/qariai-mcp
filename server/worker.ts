@@ -12,6 +12,9 @@ export interface Env {
 
 const ALLOW_METHODS = 'POST, OPTIONS';
 const ALLOW_HEADERS = 'Content-Type, Accept, MCP-Protocol-Version';
+// The SDK transport answers 406 unless Accept lists both types. Clients may send
+// "application/json" only, "*/*" or nothing; this server only ever replies with JSON.
+const MCP_ACCEPT = 'application/json, text/event-stream';
 
 function allowedOrigins(env: Env): Set<string> {
   return new Set((env.ALLOWED_ORIGINS ?? '').split(',').map((o) => o.trim()).filter(Boolean));
@@ -58,7 +61,7 @@ async function route(request: Request, env: Env, url: URL): Promise<Response> {
       status: 204,
       headers: {
         'Access-Control-Allow-Methods': ALLOW_METHODS,
-        'Access-Control-Allow-Headers': ALLOW_HEADERS,
+        'Access-Control-Allow-Headers': request.headers.get('Access-Control-Request-Headers') || ALLOW_HEADERS,
         'Access-Control-Max-Age': '86400',
       },
     }), corsOrigin);
@@ -72,7 +75,9 @@ async function route(request: Request, env: Env, url: URL): Promise<Response> {
   const transport = new WebStandardStreamableHTTPServerTransport({ enableJsonResponse: true });
   try {
     await mcp.connect(transport);
-    const response = await transport.handleRequest(request);
+    const headers = new Headers(request.headers);
+    headers.set('Accept', MCP_ACCEPT);
+    const response = await transport.handleRequest(new Request(request, { headers }));
     // JSON-response mode is fully buffered, so the server can be closed now.
     const out = withCors(response, corsOrigin);
     out.headers.set('Cache-Control', 'no-store');

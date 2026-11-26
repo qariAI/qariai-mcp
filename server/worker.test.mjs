@@ -145,3 +145,76 @@ test('logs contain only method, path, status and timing (no bodies, inputs or qu
   }
   assert.deepEqual(lines.map((l) => JSON.parse(l).path), ['/mcp', '/mcp', '/health']);
 });
+
+test('replays the ChatGPT connection sequence over raw HTTP', async (t) => {
+  const lines = [];
+  t.mock.method(console, 'log', (...a) => lines.push(a.join(' ')));
+  const post = (body, headers = {}) => hit('/mcp', { method: 'POST', body: JSON.stringify(body),
+    headers: { 'Content-Type': 'application/json', ...headers } });
+  const clientInfo = { name: 'openai-mcp', version: '1.0.0' };
+
+  // Discovery probes with no auth configured: clean JSON 404 (and no Origin header).
+  for (const path of ['/.well-known/oauth-protected-resource', '/.well-known/oauth-protected-resource/mcp',
+    '/.well-known/oauth-authorization-server', '/.well-known/openid-configuration', '/register']) {
+    const res = await hit(path);
+    assert.equal(res.status, 404, path);
+    assert.match(res.headers.get('Content-Type'), /application\/json/);
+    assert.deepEqual(await res.json(), { error: 'not_found' });
+  }
+  assert.equal((await hit('/mcp', { method: 'GET', headers: { Accept: 'text/event-stream' } })).status, 405);
+  assert.equal((await hit('/mcp', { method: 'HEAD' })).status, 405);
+  const pre = await hit('/mcp', { method: 'OPTIONS' });
+  assert.equal(pre.status, 204);
+  assert.equal(pre.headers.get('Access-Control-Allow-Origin'), null);
+
+  // initialize negotiates every supported revision and the newest for unknown ones.
+  for (const [asked, expected] of [['2025-11-25', '2025-11-25'], ['2025-06-18', '2025-06-18'],
+    ['2025-03-26', '2025-03-26'], ['2099-01-01', '2025-11-25']]) {
+    const res = await post({ jsonrpc: '2.0', id: 1, method: 'initialize',
+      params: { protocolVersion: asked, capabilities: {}, clientInfo } },
+    { Accept: 'application/json, text/event-stream' });
+    assert.equal(res.status, 200);
+    assert.match(res.headers.get('Content-Type'), /^application\/json/);
+    assert.equal(res.headers.get('Mcp-Session-Id'), null, 'stateless: no session id');
+    const { result } = await res.json();
+    assert.equal(result.protocolVersion, expected);
+    assert.ok(result.capabilities.tools);
+  }
+
+  // Accept headers other clients send must not produce 406.
+  for (const accept of ['application/json', '*/*', 'text/event-stream', undefined]) {
+    const res = await post({ jsonrpc: '2.0', id: 1, method: 'initialize',
+      params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo } },
+    accept ? { Accept: accept } : {});
+    assert.equal(res.status, 200, String(accept));
+  }
+
+  const v = { 'MCP-Protocol-Version': '2025-06-18' };
+  const initialized = await post({ jsonrpc: '2.0', method: 'notifications/initialized' }, v);
+  assert.equal(initialized.status, 202);
+  assert.equal(await initialized.text(), '');
+
+  const list = await (await post({ jsonrpc: '2.0', id: 2, method: 'tools/list' }, v)).json();
+  assert.equal(list.result.tools.length, 3);
+  for (const tool of list.result.tools) {
+    assert.equal(tool.inputSchema.type, 'object');
+    assert.equal(tool.outputSchema.type, 'object');
+    assert.equal(tool.annotations.readOnlyHint, true);
+    // Portable JSON Schema: no JS-only \p{...} regexes for non-JS validators.
+    assert.equal(JSON.stringify(tool.inputSchema).includes('\\\\p{'), false, tool.name);
+  }
+
+  const call = await (await post({ jsonrpc: '2.0', id: 3, method: 'tools/call',
+    params: { name: 'lookup_root_or_word', arguments: { query: 'يسبحون', verse: '21:33' } } }, v)).json();
+  assert.equal(call.result.structuredContent.status, 'verse_token');
+  assert.deepEqual(JSON.parse(call.result.content[0].text), call.result.structuredContent);
+
+  // Browser preflight: reflects requested headers for an allowed origin.
+  const cors = await hit('/mcp', { method: 'OPTIONS', headers: { Origin: 'https://chatgpt.com',
+    'Access-Control-Request-Headers': 'content-type,authorization,mcp-protocol-version' } });
+  assert.match(cors.headers.get('Access-Control-Allow-Headers'), /authorization/);
+
+  for (const line of lines) {
+    assert.deepEqual(Object.keys(JSON.parse(line)).sort(), ['method', 'ms', 'path', 'status']);
+  }
+});

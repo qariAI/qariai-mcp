@@ -158,6 +158,30 @@ Re-run section 3 against the permanent URL:
 $QariMcpBase = 'https://mcp.qariai.app'
 ```
 
+## 4b. Redeploy after code changes
+
+Redeploy both Workers so staging and production run the same code, then re-run section 3.
+
+```powershell
+npm run deploy:staging
+```
+
+```powershell
+npx wrangler deploy --name qariai-roots-mcp --domain mcp.qariai.app
+```
+
+Raw-HTTP handshake check (expect 200 for each Accept value, `protocolVersion` 2025-11-25, and no `Mcp-Session-Id` header):
+
+```powershell
+curl.exe -i "$QariMcpBase/mcp" -H "Content-Type: application/json" -H "Accept: */*" -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"initialize\",\"params\":{\"protocolVersion\":\"2025-11-25\",\"capabilities\":{},\"clientInfo\":{\"name\":\"probe\",\"version\":\"1\"}}}'
+```
+
+Auth discovery probe (expect 404 with JSON `{"error":"not_found"}`):
+
+```powershell
+curl.exe -i "$QariMcpBase/.well-known/oauth-protected-resource"
+```
+
 ## 5. Rollback
 
 ```powershell
