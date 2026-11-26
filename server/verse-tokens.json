@@ -1,0 +1,179 @@
+[
+  {
+    "enabled": true,
+    "verification": {
+      "status": "verified",
+      "by": "QariAI prototype source check",
+      "date": "2026-11-26"
+    },
+    "token": {
+      "word": "يَسْبَحُونَ",
+      "root": "سبح",
+      "verse": "21:33",
+      "form": 1,
+      "morphology": "Third-person masculine plural imperfect verb, indicative.",
+      "gloss": "They swim or float.",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(21:33:11)"
+    }
+  },
+  {
+    "enabled": false,
+    "verification": {
+      "status": "pending",
+      "by": null,
+      "date": null,
+      "note": "Pending teacher verification"
+    },
+    "token": {
+      "verse": "1:2",
+      "word": "ٱلْحَمْدُ",
+      "root": "حمد",
+      "gloss": "All praise and thanks",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(1:2:1)"
+    }
+  },
+  {
+    "enabled": false,
+    "verification": {
+      "status": "pending",
+      "by": null,
+      "date": null,
+      "note": "Pending teacher verification"
+    },
+    "token": {
+      "verse": "1:5",
+      "word": "نَعْبُدُ",
+      "root": "عبد",
+      "gloss": "We worship",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(1:5:2)"
+    }
+  },
+  {
+    "enabled": false,
+    "verification": {
+      "status": "pending",
+      "by": null,
+      "date": null,
+      "note": "Pending teacher verification"
+    },
+    "token": {
+      "verse": "1:6",
+      "word": "ٱهْدِنَا",
+      "root": "هدي",
+      "gloss": "Guide us",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(1:6:1)"
+    }
+  },
+  {
+    "enabled": false,
+    "verification": {
+      "status": "pending",
+      "by": null,
+      "date": null,
+      "note": "Pending teacher verification"
+    },
+    "token": {
+      "verse": "1:3",
+      "word": "ٱلرَّحِيمِ",
+      "root": "رحم",
+      "gloss": "The Most Merciful",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(1:3:2)"
+    }
+  },
+  {
+    "enabled": false,
+    "verification": {
+      "status": "pending",
+      "by": null,
+      "date": null,
+      "note": "Pending teacher verification"
+    },
+    "token": {
+      "verse": "2:2",
+      "word": "ٱلْكِتَـٰبُ",
+      "root": "كتب",
+      "gloss": "The Book",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(2:2:2)"
+    }
+  },
+  {
+    "enabled": false,
+    "verification": {
+      "status": "pending",
+      "by": null,
+      "date": null,
+      "note": "Pending teacher verification"
+    },
+    "token": {
+      "verse": "96:1",
+      "word": "ٱقْرَأْ",
+      "root": "قرأ",
+      "gloss": "Read",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(96:1:1)"
+    }
+  },
+  {
+    "enabled": false,
+    "verification": {
+      "status": "pending",
+      "by": null,
+      "date": null,
+      "note": "Pending teacher verification"
+    },
+    "token": {
+      "verse": "112:1",
+      "word": "قُلْ",
+      "root": "قول",
+      "gloss": "Say",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(112:1:1)"
+    }
+  },
+  {
+    "enabled": false,
+    "verification": {
+      "status": "pending",
+      "by": null,
+      "date": null,
+      "note": "Pending teacher verification"
+    },
+    "token": {
+      "verse": "2:255",
+      "word": "ٱلْحَىُّ",
+      "root": "حيي",
+      "gloss": "The Ever-Living",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(2:255:6)"
+    }
+  },
+  {
+    "enabled": false,
+    "verification": {
+      "status": "pending",
+      "by": null,
+      "date": null,
+      "note": "Gloss wording pending teacher"
+    },
+    "token": {
+      "verse": "2:183",
+      "word": "تَتَّقُونَ",
+      "root": "وقي",
+      "gloss": "You become mindful of Allah",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(2:183:14)"
+    }
+  },
+  {
+    "enabled": false,
+    "verification": {
+      "status": "pending",
+      "by": null,
+      "date": null,
+      "note": "Pending teacher verification"
+    },
+    "token": {
+      "verse": "12:2",
+      "word": "تَعْقِلُونَ",
+      "root": "عقل",
+      "gloss": "You understand",
+      "source": "https://corpus.quran.com/wordmorphology.jsp?location=(12:2:6)"
+    }
+  }
+]

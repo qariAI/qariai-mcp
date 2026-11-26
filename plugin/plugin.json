@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "qariai-quranic-arabic",
+  "version": "0.3.0",
+  "description": "Explore Quranic Arabic roots and practise vocabulary in short guided drills.",
+  "author": { "name": "Qaf Studio", "url": "https://qariai.app" },
+  "homepage": "https://qariai.app/arabic-roots"
+}

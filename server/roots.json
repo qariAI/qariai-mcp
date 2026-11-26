@@ -1,0 +1,7367 @@
+[
+  {
+    "root": "أله",
+    "transliteration": "ʾ-l-h",
+    "meaning": "divinity, God, worship",
+    "words": [
+      {
+        "word": "اِللَّه",
+        "transliteration": "illlah",
+        "gloss": "Allah, God",
+        "partOfSpeech": "noun",
+        "pattern": "اِللَّه",
+        "form": null
+      },
+      {
+        "word": "إِلٰه",
+        "transliteration": "ilāh",
+        "gloss": "a deity, a god",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "أَلَّهَ",
+        "transliteration": "allaha",
+        "gloss": "he deified",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "تَأَلَّهَ",
+        "transliteration": "taʾallaha",
+        "gloss": "he devoted himself to worship",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      }
+    ]
+  },
+  {
+    "root": "قول",
+    "transliteration": "q-w-l",
+    "meaning": "speaking, saying",
+    "words": [
+      {
+        "word": "قَالَ",
+        "transliteration": "qāla",
+        "gloss": "he said",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "قَوْل",
+        "transliteration": "qawl",
+        "gloss": "a saying, speech",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "قَائِل",
+        "transliteration": "qāʾil",
+        "gloss": "one who says",
+        "partOfSpeech": "active participle",
+        "pattern": "فَعئِل",
+        "form": 1
+      },
+      {
+        "word": "تَقَوَّلَ",
+        "transliteration": "taqawwala",
+        "gloss": "he falsely ascribed a saying",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      }
+    ]
+  },
+  {
+    "root": "كون",
+    "transliteration": "k-w-n",
+    "meaning": "being, existing, becoming",
+    "words": [
+      {
+        "word": "كَانَ",
+        "transliteration": "kāna",
+        "gloss": "he was, it was",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مَكَان",
+        "transliteration": "makān",
+        "gloss": "place, position",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفَعل",
+        "form": null
+      },
+      {
+        "word": "مَكَانَة",
+        "transliteration": "makāna",
+        "gloss": "standing, status",
+        "partOfSpeech": "noun",
+        "pattern": "مَفَعلَة",
+        "form": null
+      },
+      {
+        "word": "كَوَّنَ",
+        "transliteration": "kawwana",
+        "gloss": "he formed, constituted",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "تَكَوَّنَ",
+        "transliteration": "takawwana",
+        "gloss": "it came into being",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      }
+    ]
+  },
+  {
+    "root": "ربب",
+    "transliteration": "r-b-b",
+    "meaning": "lordship, nurturing",
+    "words": [
+      {
+        "word": "رَبّ",
+        "transliteration": "rabb",
+        "gloss": "lord, master, sustainer",
+        "partOfSpeech": "noun",
+        "pattern": "فَعّ",
+        "form": null
+      },
+      {
+        "word": "رَبَّانِيّ",
+        "transliteration": "rabbāniyy",
+        "gloss": "devoted scholar, godly teacher",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَّانِيّ",
+        "form": null
+      },
+      {
+        "word": "رَبَّى",
+        "transliteration": "rabbā",
+        "gloss": "he raised, nurtured",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "تَرْبِيَة",
+        "transliteration": "tarbiya",
+        "gloss": "upbringing, education",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أمن",
+    "transliteration": "ʾ-m-n",
+    "meaning": "safety, faith, trust",
+    "words": [
+      {
+        "word": "آمَنَ",
+        "transliteration": "ʾāmana",
+        "gloss": "he believed",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مُؤْمِن",
+        "transliteration": "muʾmin",
+        "gloss": "believer",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "إِيمَان",
+        "transliteration": "īmān",
+        "gloss": "faith, belief",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفْعَال",
+        "form": 4
+      },
+      {
+        "word": "مُؤْمِنَة",
+        "transliteration": "muʾmina",
+        "gloss": "female believer",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "أَمِين",
+        "transliteration": "amīn",
+        "gloss": "trustworthy, secure",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "أَمَان",
+        "transliteration": "amān",
+        "gloss": "safety, security",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "علم",
+    "transliteration": "ʿ-l-m",
+    "meaning": "knowledge",
+    "words": [
+      {
+        "word": "عَلِمَ",
+        "transliteration": "ʿalima",
+        "gloss": "he knew",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "عَلِيم",
+        "transliteration": "ʿalīm",
+        "gloss": "all-knowing",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "عَالَم",
+        "transliteration": "ʿālam",
+        "gloss": "world, universe",
+        "partOfSpeech": "noun",
+        "pattern": "فَاعَلَ",
+        "form": null
+      },
+      {
+        "word": "أَعْلَم",
+        "transliteration": "aʿlam",
+        "gloss": "more knowing, most knowing",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      },
+      {
+        "word": "مَعْلُوم",
+        "transliteration": "maʿlūm",
+        "gloss": "known",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": 1
+      },
+      {
+        "word": "تَعْلِيم",
+        "transliteration": "taʿlīm",
+        "gloss": "teaching, instruction",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      },
+      {
+        "word": "مُعَلِّم",
+        "transliteration": "muʿallim",
+        "gloss": "teacher",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَعِّل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "قوم",
+    "transliteration": "q-w-m",
+    "meaning": "standing up, people",
+    "words": [
+      {
+        "word": "قَوْم",
+        "transliteration": "qawm",
+        "gloss": "people, nation",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "قِيامَة",
+        "transliteration": "qīma",
+        "gloss": "resurrection, the Standing",
+        "partOfSpeech": "noun",
+        "pattern": "فِعالَة",
+        "form": null
+      },
+      {
+        "word": "أَقَامَ",
+        "transliteration": "aqāma",
+        "gloss": "he established, performed (prayer)",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "قَامَ",
+        "transliteration": "qāma",
+        "gloss": "he stood up",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مُسْتَقِيم",
+        "transliteration": "mustaqīm",
+        "gloss": "straight, upright",
+        "partOfSpeech": "active participle",
+        "pattern": "مُسْتَفْعِل",
+        "form": 10
+      },
+      {
+        "word": "مَقَام",
+        "transliteration": "maqām",
+        "gloss": "station, standing place",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفَعل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أتي",
+    "transliteration": "ʾ-t-y",
+    "meaning": "coming, bringing",
+    "words": [
+      {
+        "word": "آتَى",
+        "transliteration": "ʾātā",
+        "gloss": "he brought, gave",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "إِيتَاء",
+        "transliteration": "ītāʾ",
+        "gloss": "giving (zakat)",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفْعَال",
+        "form": 4
+      },
+      {
+        "word": "مُؤْتٍ",
+        "transliteration": "muʾtin",
+        "gloss": "one who gives",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "مَأْتِيّ",
+        "transliteration": "maʾtiyy",
+        "gloss": "that which is come upon",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعِلّ",
+        "form": 1
+      }
+    ]
+  },
+  {
+    "root": "كفر",
+    "transliteration": "k-f-r",
+    "meaning": "covering, disbelief, ingratitude",
+    "words": [
+      {
+        "word": "كَفَرَ",
+        "transliteration": "kafara",
+        "gloss": "he disbelieved, was ungrateful",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "كَافِر",
+        "transliteration": "kāfir",
+        "gloss": "disbeliever",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "كَفُور",
+        "transliteration": "kafūr",
+        "gloss": "utterly ungrateful",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعُول",
+        "form": null
+      },
+      {
+        "word": "كَفّارَة",
+        "transliteration": "kaffra",
+        "gloss": "expiation (kaffāra)",
+        "partOfSpeech": "noun",
+        "pattern": "فَعّالَة",
+        "form": null
+      },
+      {
+        "word": "كَفّار",
+        "transliteration": "kaffr",
+        "gloss": "habitual disbeliever",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعّال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "بين",
+    "transliteration": "b-y-n",
+    "meaning": "clarity, separation",
+    "words": [
+      {
+        "word": "مُبِين",
+        "transliteration": "mubīn",
+        "gloss": "clear, manifest",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "بَيِّنَة",
+        "transliteration": "bayyina",
+        "gloss": "clear proof",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِّلَة",
+        "form": null
+      },
+      {
+        "word": "بَيَّنَ",
+        "transliteration": "bayyana",
+        "gloss": "he made clear",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "تَبَيَّنَ",
+        "transliteration": "tabayyana",
+        "gloss": "it became clear",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "بَيان",
+        "transliteration": "bayn",
+        "gloss": "clear statement, eloquence",
+        "partOfSpeech": "noun",
+        "pattern": "فَعال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "شيأ",
+    "transliteration": "sh-y-ʾ",
+    "meaning": "willing; thing",
+    "words": [
+      {
+        "word": "شَيْء",
+        "transliteration": "shayʾ",
+        "gloss": "thing",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "شَاءَ",
+        "transliteration": "shāʾa",
+        "gloss": "he willed, wished",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مَشِيئَة",
+        "transliteration": "mashīʾa",
+        "gloss": "will, volition",
+        "partOfSpeech": "noun",
+        "pattern": "مَفِعلَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "رسل",
+    "transliteration": "r-s-l",
+    "meaning": "sending, messenger",
+    "words": [
+      {
+        "word": "رَسُول",
+        "transliteration": "rasūl",
+        "gloss": "messenger",
+        "partOfSpeech": "noun",
+        "pattern": "فَعُول",
+        "form": null
+      },
+      {
+        "word": "أَرْسَلَ",
+        "transliteration": "arsala",
+        "gloss": "he sent",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مُرْسَل",
+        "transliteration": "mursal",
+        "gloss": "sent one, envoy",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُفْعَل",
+        "form": 4
+      },
+      {
+        "word": "رِسَالَة",
+        "transliteration": "risāla",
+        "gloss": "message",
+        "partOfSpeech": "noun",
+        "pattern": "فِعَالَة",
+        "form": null
+      },
+      {
+        "word": "مُرْسِلَة",
+        "transliteration": "mursila",
+        "gloss": "female sender",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      }
+    ]
+  },
+  {
+    "root": "يوم",
+    "transliteration": "y-w-m",
+    "meaning": "day",
+    "words": [
+      {
+        "word": "يَوْم",
+        "transliteration": "yawm",
+        "gloss": "day",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "أَيَّام",
+        "transliteration": "ayyām",
+        "gloss": "days",
+        "partOfSpeech": "plural",
+        "pattern": "أَفَّعل",
+        "form": null
+      },
+      {
+        "word": "يَوْمِيّ",
+        "transliteration": "yawmiyy",
+        "gloss": "daily",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعْلِيّ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أرض",
+    "transliteration": "ʾ-r-ḍ",
+    "meaning": "earth, land",
+    "words": [
+      {
+        "word": "أَرْض",
+        "transliteration": "arḍ",
+        "gloss": "earth, land",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "أَرْضِيّ",
+        "transliteration": "arḍiyy",
+        "gloss": "earthly",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعْلِيّ",
+        "form": null
+      },
+      {
+        "word": "أَرَاضٍ",
+        "transliteration": "arāḍin",
+        "gloss": "lands",
+        "partOfSpeech": "plural",
+        "pattern": "فَعَالِ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "سمو",
+    "transliteration": "s-m-w",
+    "meaning": "height, naming",
+    "words": [
+      {
+        "word": "سَمَاء",
+        "transliteration": "samāʾ",
+        "gloss": "sky, heaven",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلء",
+        "form": null
+      },
+      {
+        "word": "اِسْم",
+        "transliteration": "ism",
+        "gloss": "name",
+        "partOfSpeech": "noun",
+        "pattern": "اِفْع",
+        "form": null
+      },
+      {
+        "word": "مُسَمًّى",
+        "transliteration": "musammanā",
+        "gloss": "appointed, named",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُفَعِّل",
+        "form": 2
+      },
+      {
+        "word": "سَمَّى",
+        "transliteration": "sammā",
+        "gloss": "he named",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "تَسْمِيَة",
+        "transliteration": "tasmiya",
+        "gloss": "naming, designation",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": 2
+      },
+      {
+        "word": "سَامٍ",
+        "transliteration": "sāmin",
+        "gloss": "lofty, elevated",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِ",
+        "form": null
+      },
+      {
+        "word": "سُمُوّ",
+        "transliteration": "sumuww",
+        "gloss": "loftiness, eminence",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فُعُلّ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "عذب",
+    "transliteration": "ʿ-dh-b",
+    "meaning": "punishment, torment",
+    "words": [
+      {
+        "word": "عَذَاب",
+        "transliteration": "ʿadhāb",
+        "gloss": "punishment, torment",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَال",
+        "form": null
+      },
+      {
+        "word": "عَذَّبَ",
+        "transliteration": "ʿadhdhaba",
+        "gloss": "he punished",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "مُعَذِّب",
+        "transliteration": "muʿadhdhib",
+        "gloss": "one who punishes",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَعِّل",
+        "form": 2
+      }
+    ]
+  },
+  {
+    "root": "عمل",
+    "transliteration": "ʿ-m-l",
+    "meaning": "doing, work",
+    "words": [
+      {
+        "word": "عَمِلَ",
+        "transliteration": "ʿamila",
+        "gloss": "he did, worked",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "عَامِل",
+        "transliteration": "ʿāmil",
+        "gloss": "worker, doer",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "عَامِلَة",
+        "transliteration": "ʿāmila",
+        "gloss": "female worker",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِلَة",
+        "form": 1
+      },
+      {
+        "word": "عَمَل",
+        "transliteration": "ʿamal",
+        "gloss": "deed, work",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَعْمَل",
+        "transliteration": "maʿmal",
+        "gloss": "laboratory, workshop",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَل",
+        "form": null
+      },
+      {
+        "word": "اِسْتَعْمَلَ",
+        "transliteration": "istaʿmala",
+        "gloss": "he used",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "أَعْمَال",
+        "transliteration": "aʿmāl",
+        "gloss": "deeds; business",
+        "partOfSpeech": "plural",
+        "pattern": "أَفْعَال",
+        "form": null
+      },
+      {
+        "word": "مُعَامَلَة",
+        "transliteration": "muʿāmala",
+        "gloss": "dealing, transaction",
+        "partOfSpeech": "verbal noun",
+        "pattern": "مُفَاعَلَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "جعل",
+    "transliteration": "j-ʿ-l",
+    "meaning": "making, placing",
+    "words": [
+      {
+        "word": "جَعَلَ",
+        "transliteration": "jaʿala",
+        "gloss": "he made, appointed",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "جَاعِل",
+        "transliteration": "jāʿil",
+        "gloss": "one who makes",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "جَعْل",
+        "transliteration": "jaʿl",
+        "gloss": "making",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "رحم",
+    "transliteration": "r-ḥ-m",
+    "meaning": "mercy; womb",
+    "words": [
+      {
+        "word": "رَحْمَة",
+        "transliteration": "raḥma",
+        "gloss": "mercy",
+        "partOfSpeech": "noun",
+        "pattern": "فَعْلَة",
+        "form": null
+      },
+      {
+        "word": "رَحِيم",
+        "transliteration": "raḥīm",
+        "gloss": "merciful",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "رَحْمٰن",
+        "transliteration": "raḥmān",
+        "gloss": "the Most Merciful",
+        "partOfSpeech": "noun",
+        "pattern": "فَعْلٰن",
+        "form": null
+      },
+      {
+        "word": "رَحِمَ",
+        "transliteration": "raḥima",
+        "gloss": "he showed mercy",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "أَرْحَام",
+        "transliteration": "arḥām",
+        "gloss": "wombs, kinship ties",
+        "partOfSpeech": "plural",
+        "pattern": "أَفْعَال",
+        "form": null
+      },
+      {
+        "word": "تَرَاحَمَ",
+        "transliteration": "tarāḥama",
+        "gloss": "they showed mercy to one another",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَاعَلَ",
+        "form": 6
+      },
+      {
+        "word": "مَرْحُوم",
+        "transliteration": "marḥūm",
+        "gloss": "shown mercy; the late",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أنس",
+    "transliteration": "ʾ-n-s",
+    "meaning": "sociability, mankind",
+    "words": [
+      {
+        "word": "نَاس",
+        "transliteration": "nās",
+        "gloss": "people",
+        "partOfSpeech": "noun",
+        "pattern": "نَاس",
+        "form": null
+      },
+      {
+        "word": "إِنسَان",
+        "transliteration": "insān",
+        "gloss": "human being",
+        "partOfSpeech": "noun",
+        "pattern": "فِعلَان",
+        "form": null
+      },
+      {
+        "word": "إِنس",
+        "transliteration": "ins",
+        "gloss": "mankind",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "إِنْسِيّ",
+        "transliteration": "insiyy",
+        "gloss": "human, humane",
+        "partOfSpeech": "adjective",
+        "pattern": "فِعْلِيّ",
+        "form": null
+      },
+      {
+        "word": "اِسْتَأْنَسَ",
+        "transliteration": "istaʾnasa",
+        "gloss": "you seek comfort",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      }
+    ]
+  },
+  {
+    "root": "رأي",
+    "transliteration": "r-ʾ-y",
+    "meaning": "seeing",
+    "words": [
+      {
+        "word": "رَأَى",
+        "transliteration": "raʾā",
+        "gloss": "he saw",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "أَرَى",
+        "transliteration": "arā",
+        "gloss": "he showed",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "رُؤْيَا",
+        "transliteration": "ruʾyā",
+        "gloss": "vision, dream",
+        "partOfSpeech": "noun",
+        "pattern": "فُعْلَا",
+        "form": null
+      },
+      {
+        "word": "رِئَاء",
+        "transliteration": "riʾāʾ",
+        "gloss": "showing off",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَلء",
+        "form": 3
+      },
+      {
+        "word": "رَأْي",
+        "transliteration": "raʾy",
+        "gloss": "opinion",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَرْأَى",
+        "transliteration": "marʾā",
+        "gloss": "sight, spectacle",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "كتب",
+    "transliteration": "k-t-b",
+    "meaning": "writing",
+    "words": [
+      {
+        "word": "كِتَاب",
+        "transliteration": "kitāb",
+        "gloss": "book, scripture",
+        "partOfSpeech": "noun",
+        "pattern": "فِعَال",
+        "form": null
+      },
+      {
+        "word": "كَتَبَ",
+        "transliteration": "kataba",
+        "gloss": "he wrote",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "كَاتِب",
+        "transliteration": "kātib",
+        "gloss": "writer",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "مَكْتُوب",
+        "transliteration": "maktūb",
+        "gloss": "written",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": 1
+      },
+      {
+        "word": "اِكْتَتَبَ",
+        "transliteration": "iktataba",
+        "gloss": "he subscribed, wrote down",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "مَكْتَبَة",
+        "transliteration": "maktaba",
+        "gloss": "library, bookshop",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَلَة",
+        "form": null
+      },
+      {
+        "word": "مَكْتَب",
+        "transliteration": "maktab",
+        "gloss": "office, desk",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَل",
+        "form": null
+      },
+      {
+        "word": "كِتَابَة",
+        "transliteration": "kitāba",
+        "gloss": "writing (the act)",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَالَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "هدي",
+    "transliteration": "h-d-y",
+    "meaning": "guidance",
+    "words": [
+      {
+        "word": "هَدَى",
+        "transliteration": "hadā",
+        "gloss": "he guided",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "اِهْتَدَى",
+        "transliteration": "ihtadā",
+        "gloss": "he was guided",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "مُهْتَدٍ",
+        "transliteration": "muhtadin",
+        "gloss": "rightly guided",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْتَعِ",
+        "form": 8
+      },
+      {
+        "word": "أَهْدَى",
+        "transliteration": "ahdā",
+        "gloss": "better guided",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      },
+      {
+        "word": "هَادٍ",
+        "transliteration": "hādin",
+        "gloss": "guide",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِ",
+        "form": 1
+      },
+      {
+        "word": "هِدَايَة",
+        "transliteration": "hidāya",
+        "gloss": "guidance",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَليَة",
+        "form": null
+      },
+      {
+        "word": "هَدِيَّة",
+        "transliteration": "hadiyya",
+        "gloss": "gift",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِلَّة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "ظلم",
+    "transliteration": "ẓ-l-m",
+    "meaning": "wrongdoing, darkness",
+    "words": [
+      {
+        "word": "ظَلَمَ",
+        "transliteration": "ẓalama",
+        "gloss": "he wronged",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "ظَالِم",
+        "transliteration": "ẓālim",
+        "gloss": "wrongdoer",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "ظُلُمَات",
+        "transliteration": "ẓulumāt",
+        "gloss": "darkness",
+        "partOfSpeech": "plural",
+        "pattern": "فُعُلَات",
+        "form": null
+      },
+      {
+        "word": "أَظْلَم",
+        "transliteration": "aẓlam",
+        "gloss": "more unjust",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      },
+      {
+        "word": "ظَلّام",
+        "transliteration": "ẓallm",
+        "gloss": "utterly unjust",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعّال",
+        "form": null
+      },
+      {
+        "word": "مَظْلُوم",
+        "transliteration": "maẓlūm",
+        "gloss": "wronged person",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "نفس",
+    "transliteration": "n-f-s",
+    "meaning": "self, soul, breath",
+    "words": [
+      {
+        "word": "نَفْس",
+        "transliteration": "nafs",
+        "gloss": "self, soul",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "تَنَفَّسَ",
+        "transliteration": "tanaffasa",
+        "gloss": "he breathed",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "تَنَافَسَ",
+        "transliteration": "tanāfasa",
+        "gloss": "to compete eagerly",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَاعَلَ",
+        "form": 6
+      },
+      {
+        "word": "مُتَنَافِس",
+        "transliteration": "mutanāfis",
+        "gloss": "competitor",
+        "partOfSpeech": "active participle",
+        "pattern": "مُتَفَاعِل",
+        "form": 6
+      },
+      {
+        "word": "نَفِيس",
+        "transliteration": "nafīs",
+        "gloss": "precious",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "قبل",
+    "transliteration": "q-b-l",
+    "meaning": "before, receiving",
+    "words": [
+      {
+        "word": "قَبْل",
+        "transliteration": "qabl",
+        "gloss": "before, ahead",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "تَقَبَّلَ",
+        "transliteration": "taqabbala",
+        "gloss": "he accepted",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "قَبِلَ",
+        "transliteration": "qabila",
+        "gloss": "he accepts",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "أَقْبَلَ",
+        "transliteration": "aqbala",
+        "gloss": "he approached",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "قِبْلَة",
+        "transliteration": "qibla",
+        "gloss": "direction of prayer, qibla",
+        "partOfSpeech": "noun",
+        "pattern": "فِعْلَة",
+        "form": null
+      },
+      {
+        "word": "قَابِل",
+        "transliteration": "qābil",
+        "gloss": "receptive, next",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": null
+      },
+      {
+        "word": "مُسْتَقْبَل",
+        "transliteration": "mustaqbal",
+        "gloss": "future",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُسْتَفْعِل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "نزل",
+    "transliteration": "n-z-l",
+    "meaning": "descending",
+    "words": [
+      {
+        "word": "أَنْزَلَ",
+        "transliteration": "anzala",
+        "gloss": "he sent down",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "نَزَّلَ",
+        "transliteration": "nazzala",
+        "gloss": "he revealed in stages",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "تَنزِيل",
+        "transliteration": "tanzīl",
+        "gloss": "revelation",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": 2
+      },
+      {
+        "word": "تَنَزَّلَ",
+        "transliteration": "tanazzala",
+        "gloss": "it descended",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "مُنْزِل",
+        "transliteration": "munzil",
+        "gloss": "one who sends down",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "مَنْزِل",
+        "transliteration": "manzil",
+        "gloss": "house, stage",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعِل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "ذكر",
+    "transliteration": "dh-k-r",
+    "meaning": "remembering, mentioning",
+    "words": [
+      {
+        "word": "ذَكَرَ",
+        "transliteration": "dhakara",
+        "gloss": "he mentioned, remembered",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "تَذَكَّرَ",
+        "transliteration": "tadhakkara",
+        "gloss": "he took heed",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "ذِكْرَى",
+        "transliteration": "dhikrā",
+        "gloss": "reminder",
+        "partOfSpeech": "noun",
+        "pattern": "فِعْلَى",
+        "form": null
+      },
+      {
+        "word": "تَذْكِرَة",
+        "transliteration": "tadhkira",
+        "gloss": "admonition",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": 2
+      },
+      {
+        "word": "مُدَّكِر",
+        "transliteration": "muddakir",
+        "gloss": "one who takes heed",
+        "partOfSpeech": "active participle",
+        "pattern": "مُدَّكِر",
+        "form": 8
+      },
+      {
+        "word": "ذَكَر",
+        "transliteration": "dhakar",
+        "gloss": "male",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "ذَاكِر",
+        "transliteration": "dhākir",
+        "gloss": "one who remembers",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": null
+      },
+      {
+        "word": "مَذْكُور",
+        "transliteration": "madhkūr",
+        "gloss": "mentioned",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "حقق",
+    "transliteration": "ḥ-q-q",
+    "meaning": "truth, right",
+    "words": [
+      {
+        "word": "حَقّ",
+        "transliteration": "ḥaqq",
+        "gloss": "truth, right",
+        "partOfSpeech": "noun",
+        "pattern": "فَعّ",
+        "form": null
+      },
+      {
+        "word": "أَحَقّ",
+        "transliteration": "aḥaqq",
+        "gloss": "more deserving",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفَعّ",
+        "form": null
+      },
+      {
+        "word": "أَحَقَّ",
+        "transliteration": "aḥaqqa",
+        "gloss": "he established the truth",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "حَاقَّة",
+        "transliteration": "ḥāqqa",
+        "gloss": "the inevitable hour",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعَّة",
+        "form": 1
+      },
+      {
+        "word": "اِسْتَحَقَّ",
+        "transliteration": "istaḥaqqa",
+        "gloss": "he deserved",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "حَقِيقَة",
+        "transliteration": "ḥaqīqa",
+        "gloss": "reality, truth",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيلَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "كذب",
+    "transliteration": "k-dh-b",
+    "meaning": "lying, denial",
+    "words": [
+      {
+        "word": "كَذَّبَ",
+        "transliteration": "kadhdhaba",
+        "gloss": "he denied, called a lie",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "كَاذِب",
+        "transliteration": "kādhib",
+        "gloss": "liar",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "مُكَذِّب",
+        "transliteration": "mukadhdhib",
+        "gloss": "denier",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَعِّل",
+        "form": 2
+      },
+      {
+        "word": "كَذّاب",
+        "transliteration": "kadhdhb",
+        "gloss": "great liar",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعّال",
+        "form": null
+      },
+      {
+        "word": "مَكْذُوب",
+        "transliteration": "makdhūb",
+        "gloss": "lied about",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": 1
+      },
+      {
+        "word": "كَذِب",
+        "transliteration": "kadhib",
+        "gloss": "lie",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "جيأ",
+    "transliteration": "j-y-ʾ",
+    "meaning": "coming",
+    "words": [
+      {
+        "word": "جَاءَ",
+        "transliteration": "jāʾa",
+        "gloss": "he came",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مَجِيء",
+        "transliteration": "majīʾ",
+        "gloss": "coming, arrival",
+        "partOfSpeech": "verbal noun",
+        "pattern": "مَفِعل",
+        "form": null
+      },
+      {
+        "word": "جَائِي",
+        "transliteration": "jāʾī",
+        "gloss": "one who comes",
+        "partOfSpeech": "active participle",
+        "pattern": "فَعلِي",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "عبد",
+    "transliteration": "ʿ-b-d",
+    "meaning": "servitude, worship",
+    "words": [
+      {
+        "word": "عَبْد",
+        "transliteration": "ʿabd",
+        "gloss": "servant, slave",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "عَابِد",
+        "transliteration": "ʿābid",
+        "gloss": "worshipper",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "عِبَادَة",
+        "transliteration": "ʿibāda",
+        "gloss": "worship",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَالَة",
+        "form": null
+      },
+      {
+        "word": "عَابِدَة",
+        "transliteration": "ʿābida",
+        "gloss": "female worshipper",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِلَة",
+        "form": null
+      },
+      {
+        "word": "عَبَدَ",
+        "transliteration": "ʿabada",
+        "gloss": "he worshipped",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مَعْبَد",
+        "transliteration": "maʿbad",
+        "gloss": "temple",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَل",
+        "form": null
+      },
+      {
+        "word": "مَعْبُود",
+        "transliteration": "maʿbūd",
+        "gloss": "the worshipped (deity)",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أخذ",
+    "transliteration": "ʾ-kh-dh",
+    "meaning": "taking",
+    "words": [
+      {
+        "word": "أَخَذَ",
+        "transliteration": "akhadha",
+        "gloss": "he took",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "اِتَّخَذَ",
+        "transliteration": "ittakhadha",
+        "gloss": "he took for himself",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "مُتَّخِذ",
+        "transliteration": "muttakhidh",
+        "gloss": "one who takes",
+        "partOfSpeech": "active participle",
+        "pattern": "مُتَّخِذ",
+        "form": 8
+      },
+      {
+        "word": "اِتِّخَاذ",
+        "transliteration": "ittikhādh",
+        "gloss": "taking",
+        "partOfSpeech": "verbal noun",
+        "pattern": "اِتِّخَاذ",
+        "form": 8
+      },
+      {
+        "word": "مَأْخُوذ",
+        "transliteration": "maʾkhūdh",
+        "gloss": "taken",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "خلق",
+    "transliteration": "kh-l-q",
+    "meaning": "creating",
+    "words": [
+      {
+        "word": "خَلَقَ",
+        "transliteration": "khalaqa",
+        "gloss": "he created",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "خَالِق",
+        "transliteration": "khāliq",
+        "gloss": "creator",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "خَلَاق",
+        "transliteration": "khalāq",
+        "gloss": "allotted share, portion",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَال",
+        "form": null
+      },
+      {
+        "word": "مُخَلَّقَة",
+        "transliteration": "mukhallaqa",
+        "gloss": "fully formed",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُفَعَّلَة",
+        "form": 2
+      },
+      {
+        "word": "اِخْتِلَاق",
+        "transliteration": "ikhtilāq",
+        "gloss": "fabrication",
+        "partOfSpeech": "verbal noun",
+        "pattern": "اِفْتِعَال",
+        "form": 8
+      },
+      {
+        "word": "خُلُق",
+        "transliteration": "khuluq",
+        "gloss": "character, manners",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَخْلُوق",
+        "transliteration": "makhlūq",
+        "gloss": "creature",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      },
+      {
+        "word": "أَخْلَاق",
+        "transliteration": "akhlāq",
+        "gloss": "ethics, morals",
+        "partOfSpeech": "plural",
+        "pattern": "أَفْعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "وقي",
+    "transliteration": "w-q-y",
+    "meaning": "protecting, piety",
+    "words": [
+      {
+        "word": "اِتَّقَى",
+        "transliteration": "ittaqā",
+        "gloss": "he feared God",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "مُتَّقٍ",
+        "transliteration": "muttaqin",
+        "gloss": "God-fearing",
+        "partOfSpeech": "active participle",
+        "pattern": "مُتَّقِ",
+        "form": 8
+      },
+      {
+        "word": "تَقْوَى",
+        "transliteration": "taqwā",
+        "gloss": "piety",
+        "partOfSpeech": "noun",
+        "pattern": "تَقْفَى",
+        "form": null
+      },
+      {
+        "word": "وَقَى",
+        "transliteration": "waqā",
+        "gloss": "he protected",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "تَقِيّ",
+        "transliteration": "taqiyy",
+        "gloss": "pious",
+        "partOfSpeech": "adjective",
+        "pattern": "تَقِفّ",
+        "form": null
+      },
+      {
+        "word": "وِقَايَة",
+        "transliteration": "wiqāya",
+        "gloss": "protection, prevention",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَليَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أخر",
+    "transliteration": "ʾ-kh-r",
+    "meaning": "last, delay",
+    "words": [
+      {
+        "word": "آخِر",
+        "transliteration": "ʾākhir",
+        "gloss": "last, hereafter",
+        "partOfSpeech": "adjective",
+        "pattern": "فَاعِل",
+        "form": null
+      },
+      {
+        "word": "اِسْتَأْخَرَ",
+        "transliteration": "istaʾkhara",
+        "gloss": "he lags behind",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "تَأَخَّرَ",
+        "transliteration": "taʾakhkhara",
+        "gloss": "he held back",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "مُسْتَأْخِر",
+        "transliteration": "mustaʾkhir",
+        "gloss": "one who lags",
+        "partOfSpeech": "active participle",
+        "pattern": "مُسْتَفْعِل",
+        "form": 10
+      },
+      {
+        "word": "أُخْرَى",
+        "transliteration": "ukhrā",
+        "gloss": "another (f.)",
+        "partOfSpeech": "adjective",
+        "pattern": "فُعْلَى",
+        "form": null
+      },
+      {
+        "word": "تَأْخِير",
+        "transliteration": "taʾkhīr",
+        "gloss": "delay",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أمر",
+    "transliteration": "ʾ-m-r",
+    "meaning": "command, matter",
+    "words": [
+      {
+        "word": "أَمْر",
+        "transliteration": "amr",
+        "gloss": "command, matter",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "اِئْتَمَرَ",
+        "transliteration": "iʾtamara",
+        "gloss": "they consult together",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "أَمَّارَة",
+        "transliteration": "ammāra",
+        "gloss": "prone to commanding",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَّالَة",
+        "form": null
+      },
+      {
+        "word": "أَمَرَ",
+        "transliteration": "amara",
+        "gloss": "he commanded",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "أَمِير",
+        "transliteration": "amīr",
+        "gloss": "commander, prince",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "بعد",
+    "transliteration": "b-ʿ-d",
+    "meaning": "distance, after",
+    "words": [
+      {
+        "word": "بَعْد",
+        "transliteration": "baʿd",
+        "gloss": "after, behind",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "بَعِيد",
+        "transliteration": "baʿīd",
+        "gloss": "far",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "بَعُدَ",
+        "transliteration": "baʿuda",
+        "gloss": "it became distant",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مُبْعَد",
+        "transliteration": "mubʿad",
+        "gloss": "one kept far",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُفْعَل",
+        "form": 4
+      },
+      {
+        "word": "بَاعَدَ",
+        "transliteration": "bāʿada",
+        "gloss": "make far",
+        "partOfSpeech": "verb",
+        "pattern": "فَاعَلَ",
+        "form": 3
+      },
+      {
+        "word": "بُعْد",
+        "transliteration": "buʿd",
+        "gloss": "distance",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "غفر",
+    "transliteration": "gh-f-r",
+    "meaning": "forgiving, covering",
+    "words": [
+      {
+        "word": "غَفَرَ",
+        "transliteration": "ghafara",
+        "gloss": "he forgave",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "غَفُور",
+        "transliteration": "ghafūr",
+        "gloss": "much-forgiving",
+        "partOfSpeech": "noun",
+        "pattern": "فَعُول",
+        "form": null
+      },
+      {
+        "word": "اِسْتَغْفَرَ",
+        "transliteration": "istaghfara",
+        "gloss": "he asked forgiveness",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "مَغْفِرَة",
+        "transliteration": "maghfira",
+        "gloss": "forgiveness",
+        "partOfSpeech": "noun",
+        "pattern": "مَفْعِلَة",
+        "form": null
+      },
+      {
+        "word": "غَفّار",
+        "transliteration": "ghaffr",
+        "gloss": "ever-forgiving",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعّال",
+        "form": null
+      },
+      {
+        "word": "مَغْفُور",
+        "transliteration": "maghfūr",
+        "gloss": "forgiven",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      },
+      {
+        "word": "غَافِر",
+        "transliteration": "ghāfir",
+        "gloss": "forgiver",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": null
+      },
+      {
+        "word": "اِسْتِغْفَار",
+        "transliteration": "istighfār",
+        "gloss": "seeking forgiveness",
+        "partOfSpeech": "verbal noun",
+        "pattern": "اِسْتِفْعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "ولي",
+    "transliteration": "w-l-y",
+    "meaning": "closeness, guardianship",
+    "words": [
+      {
+        "word": "وَلِيّ",
+        "transliteration": "waliyy",
+        "gloss": "guardian, ally",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِلّ",
+        "form": null
+      },
+      {
+        "word": "تَوَلَّى",
+        "transliteration": "tawallā",
+        "gloss": "he turned away",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "مَوْلًى",
+        "transliteration": "mawlanā",
+        "gloss": "master, patron",
+        "partOfSpeech": "noun",
+        "pattern": "مَفْعَل",
+        "form": null
+      },
+      {
+        "word": "أَوْلَى",
+        "transliteration": "awlā",
+        "gloss": "nearer, more worthy",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      },
+      {
+        "word": "مَوَالِي",
+        "transliteration": "mawālī",
+        "gloss": "allies",
+        "partOfSpeech": "plural",
+        "pattern": "مَفَاعِل",
+        "form": null
+      },
+      {
+        "word": "وِلَايَة",
+        "transliteration": "wilāya",
+        "gloss": "authority, guardianship",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَليَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "دعو",
+    "transliteration": "d-ʿ-w",
+    "meaning": "calling, supplicating",
+    "words": [
+      {
+        "word": "دَعَا",
+        "transliteration": "daʿā",
+        "gloss": "he called, invoked",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "دُعَاء",
+        "transliteration": "duʿāʾ",
+        "gloss": "supplication",
+        "partOfSpeech": "noun",
+        "pattern": "فُعَلء",
+        "form": null
+      },
+      {
+        "word": "دَعْوَة",
+        "transliteration": "daʿwa",
+        "gloss": "call, invitation",
+        "partOfSpeech": "noun",
+        "pattern": "فَعْلَة",
+        "form": null
+      },
+      {
+        "word": "دَعْوَى",
+        "transliteration": "daʿwā",
+        "gloss": "claim",
+        "partOfSpeech": "noun",
+        "pattern": "فَعْلَى",
+        "form": null
+      },
+      {
+        "word": "دَاعٍ",
+        "transliteration": "dāʿin",
+        "gloss": "caller",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِ",
+        "form": 1
+      },
+      {
+        "word": "مَدْعُوّ",
+        "transliteration": "madʿuww",
+        "gloss": "invitee",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُلّ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "حكم",
+    "transliteration": "ḥ-k-m",
+    "meaning": "judging, wisdom",
+    "words": [
+      {
+        "word": "حَكِيم",
+        "transliteration": "ḥakīm",
+        "gloss": "wise",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "حَكَمَ",
+        "transliteration": "ḥakama",
+        "gloss": "he judged",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "حِكْمَة",
+        "transliteration": "ḥikma",
+        "gloss": "wisdom",
+        "partOfSpeech": "noun",
+        "pattern": "فِعْلَة",
+        "form": null
+      },
+      {
+        "word": "حَاكِم",
+        "transliteration": "ḥākim",
+        "gloss": "ruler, judge",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "حُكْم",
+        "transliteration": "ḥukm",
+        "gloss": "judgment, rule",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَحْكَمَة",
+        "transliteration": "maḥkama",
+        "gloss": "court",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَلَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "ملك",
+    "transliteration": "m-l-k",
+    "meaning": "owning, kingship",
+    "words": [
+      {
+        "word": "مَلَك",
+        "transliteration": "malak",
+        "gloss": "angel",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَلَكَ",
+        "transliteration": "malaka",
+        "gloss": "he possessed",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مَلَكُوت",
+        "transliteration": "malakūt",
+        "gloss": "sovereignty",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلُوت",
+        "form": null
+      },
+      {
+        "word": "مَالِك",
+        "transliteration": "mālik",
+        "gloss": "owner, king",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "مَمْلُوك",
+        "transliteration": "mamlūk",
+        "gloss": "owned, slave",
+        "partOfSpeech": "passive participle",
+        "pattern": "فَمْعُول",
+        "form": 1
+      },
+      {
+        "word": "مُلْك",
+        "transliteration": "mulk",
+        "gloss": "kingdom, dominion",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَمْلَكَة",
+        "transliteration": "mamlaka",
+        "gloss": "kingdom",
+        "partOfSpeech": "place noun",
+        "pattern": "فَمْعَلَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "جنن",
+    "transliteration": "j-n-n",
+    "meaning": "concealment",
+    "words": [
+      {
+        "word": "جَنَّة",
+        "transliteration": "janna",
+        "gloss": "garden, paradise",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَّة",
+        "form": null
+      },
+      {
+        "word": "جِنّ",
+        "transliteration": "jinn",
+        "gloss": "jinn",
+        "partOfSpeech": "noun",
+        "pattern": "فِعّ",
+        "form": null
+      },
+      {
+        "word": "مَجْنُون",
+        "transliteration": "majnūn",
+        "gloss": "possessed, mad",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": 1
+      },
+      {
+        "word": "جَانّ",
+        "transliteration": "jānn",
+        "gloss": "hidden being",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعّ",
+        "form": 1
+      },
+      {
+        "word": "أَجِنَّة",
+        "transliteration": "ajinna",
+        "gloss": "embryos",
+        "partOfSpeech": "plural",
+        "pattern": "أَفِعَّة",
+        "form": null
+      },
+      {
+        "word": "جُنُون",
+        "transliteration": "junūn",
+        "gloss": "madness",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فُعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "خير",
+    "transliteration": "kh-y-r",
+    "meaning": "goodness, choosing",
+    "words": [
+      {
+        "word": "خَيْر",
+        "transliteration": "khayr",
+        "gloss": "good, better",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "خَيْرَة",
+        "transliteration": "khayra",
+        "gloss": "good deeds, good women",
+        "partOfSpeech": "noun",
+        "pattern": "فَعْلَة",
+        "form": null
+      },
+      {
+        "word": "اِخْتَارَ",
+        "transliteration": "ikhtāra",
+        "gloss": "he chose",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "تَخَيَّرَ",
+        "transliteration": "takhayyara",
+        "gloss": "they choose",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "مُخْتَار",
+        "transliteration": "mukhtār",
+        "gloss": "chosen",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُفْتَعل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "نور",
+    "transliteration": "n-w-r",
+    "meaning": "light, fire",
+    "words": [
+      {
+        "word": "نَار",
+        "transliteration": "nār",
+        "gloss": "fire",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "نُور",
+        "transliteration": "nūr",
+        "gloss": "light",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مُنِير",
+        "transliteration": "munīr",
+        "gloss": "illuminating",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "أَنَارَ",
+        "transliteration": "anāra",
+        "gloss": "he illuminated",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مَنَارَة",
+        "transliteration": "manāra",
+        "gloss": "lighthouse, minaret",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفَعلَة",
+        "form": null
+      },
+      {
+        "word": "أَنْوَار",
+        "transliteration": "anwār",
+        "gloss": "lights",
+        "partOfSpeech": "plural",
+        "pattern": "أَفْعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "حسن",
+    "transliteration": "ḥ-s-n",
+    "meaning": "beauty, goodness",
+    "words": [
+      {
+        "word": "مُحْسِن",
+        "transliteration": "muḥsin",
+        "gloss": "doer of good",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "أَحْسَن",
+        "transliteration": "aḥsan",
+        "gloss": "best, finest",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      },
+      {
+        "word": "حَسَنَة",
+        "transliteration": "ḥasana",
+        "gloss": "good deed",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَة",
+        "form": null
+      },
+      {
+        "word": "حَسَن",
+        "transliteration": "ḥasan",
+        "gloss": "good",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "إِحْسَان",
+        "transliteration": "iḥsān",
+        "gloss": "excellence, kindness",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفْعَال",
+        "form": 4
+      },
+      {
+        "word": "حَسَّنَ",
+        "transliteration": "ḥassana",
+        "gloss": "he improved",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      }
+    ]
+  },
+  {
+    "root": "ضلل",
+    "transliteration": "ḍ-l-l",
+    "meaning": "going astray",
+    "words": [
+      {
+        "word": "أَضَلَّ",
+        "transliteration": "aḍalla",
+        "gloss": "he led astray",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "ضَلَّ",
+        "transliteration": "ḍalla",
+        "gloss": "he went astray",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "ضَلَال",
+        "transliteration": "ḍalāl",
+        "gloss": "error, misguidance",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَال",
+        "form": null
+      },
+      {
+        "word": "ضَالّ",
+        "transliteration": "ḍāll",
+        "gloss": "astray, lost",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعّ",
+        "form": 1
+      },
+      {
+        "word": "ضَلَالَة",
+        "transliteration": "ḍalāla",
+        "gloss": "misguidance",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَالَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "حيي",
+    "transliteration": "ḥ-y-y",
+    "meaning": "life",
+    "words": [
+      {
+        "word": "حَيَاة",
+        "transliteration": "ḥayā",
+        "gloss": "life",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلة",
+        "form": null
+      },
+      {
+        "word": "أَحْيَا",
+        "transliteration": "aḥyā",
+        "gloss": "he gave life",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "حَيّ",
+        "transliteration": "ḥayy",
+        "gloss": "alive, living",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعّ",
+        "form": null
+      },
+      {
+        "word": "اِسْتَحْيَا",
+        "transliteration": "istaḥyā",
+        "gloss": "he felt shy",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "تَحِيَّة",
+        "transliteration": "taḥiyya",
+        "gloss": "greeting",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": 2
+      }
+    ]
+  },
+  {
+    "root": "سمع",
+    "transliteration": "s-m-ʿ",
+    "meaning": "hearing",
+    "words": [
+      {
+        "word": "سَمِعَ",
+        "transliteration": "samiʿa",
+        "gloss": "he heard",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "سَمِيع",
+        "transliteration": "samīʿ",
+        "gloss": "all-hearing",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "اِسْتَمَعَ",
+        "transliteration": "istamaʿa",
+        "gloss": "he listened",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "أَسْمَعَ",
+        "transliteration": "asmaʿa",
+        "gloss": "he made hear",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "سَمَّاع",
+        "transliteration": "sammāʿ",
+        "gloss": "much listening",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَّال",
+        "form": null
+      },
+      {
+        "word": "مَسْمُوع",
+        "transliteration": "masmūʿ",
+        "gloss": "audible",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      },
+      {
+        "word": "سَامِع",
+        "transliteration": "sāmiʿ",
+        "gloss": "listener",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "بني",
+    "transliteration": "b-n-y",
+    "meaning": "building, son",
+    "words": [
+      {
+        "word": "بُنَيّ",
+        "transliteration": "bunayy",
+        "gloss": "my dear son",
+        "partOfSpeech": "noun",
+        "pattern": "فُعَلّ",
+        "form": null
+      },
+      {
+        "word": "اِبْن",
+        "transliteration": "ibn",
+        "gloss": "son",
+        "partOfSpeech": "noun",
+        "pattern": "اِفْع",
+        "form": null
+      },
+      {
+        "word": "بِنْت",
+        "transliteration": "bint",
+        "gloss": "daughter",
+        "partOfSpeech": "noun",
+        "pattern": "فِعْت",
+        "form": null
+      },
+      {
+        "word": "بُنْيَان",
+        "transliteration": "bunyān",
+        "gloss": "structure",
+        "partOfSpeech": "noun",
+        "pattern": "فُعْلَان",
+        "form": null
+      },
+      {
+        "word": "بِنَاء",
+        "transliteration": "bināʾ",
+        "gloss": "building",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَلء",
+        "form": null
+      },
+      {
+        "word": "بَانٍ",
+        "transliteration": "bānin",
+        "gloss": "builder",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِ",
+        "form": null
+      },
+      {
+        "word": "مَبْنًى",
+        "transliteration": "mabnanā",
+        "gloss": "building",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "خرج",
+    "transliteration": "kh-r-j",
+    "meaning": "going out",
+    "words": [
+      {
+        "word": "أَخْرَجَ",
+        "transliteration": "akhraja",
+        "gloss": "he brought out",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "خَرَجَ",
+        "transliteration": "kharaja",
+        "gloss": "he went out",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "إِخْرَاج",
+        "transliteration": "ikhrāj",
+        "gloss": "bringing out",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفْعَال",
+        "form": 4
+      },
+      {
+        "word": "خُرُوج",
+        "transliteration": "khurūj",
+        "gloss": "exit, emergence",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فُعُول",
+        "form": null
+      },
+      {
+        "word": "مُخْرَج",
+        "transliteration": "mukhraj",
+        "gloss": "place of exit",
+        "partOfSpeech": "place noun",
+        "pattern": "مُفْعَل",
+        "form": 4
+      }
+    ]
+  },
+  {
+    "root": "صلح",
+    "transliteration": "ṣ-l-ḥ",
+    "meaning": "righteousness, soundness",
+    "words": [
+      {
+        "word": "صَالِحَة",
+        "transliteration": "ṣāliḥa",
+        "gloss": "righteous (f.)",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِلَة",
+        "form": 1
+      },
+      {
+        "word": "صَالِح",
+        "transliteration": "ṣāliḥ",
+        "gloss": "righteous",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "أَصْلَحَ",
+        "transliteration": "aṣlaḥa",
+        "gloss": "he set right",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "إِصْلَاح",
+        "transliteration": "iṣlāḥ",
+        "gloss": "reform",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفْعَال",
+        "form": 4
+      },
+      {
+        "word": "مُصْلِح",
+        "transliteration": "muṣliḥ",
+        "gloss": "reformer",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "صُلْح",
+        "transliteration": "ṣulḥ",
+        "gloss": "peace settlement",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "صَلَاح",
+        "transliteration": "ṣalāḥ",
+        "gloss": "goodness, soundness",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَال",
+        "form": null
+      },
+      {
+        "word": "مَصْلَحَة",
+        "transliteration": "maṣlaḥa",
+        "gloss": "interest, benefit",
+        "partOfSpeech": "noun",
+        "pattern": "مَفْعَلَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "سبل",
+    "transliteration": "s-b-l",
+    "meaning": "path",
+    "words": [
+      {
+        "word": "سَبِيل",
+        "transliteration": "sabīl",
+        "gloss": "path, way",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "مُسَبَّل",
+        "transliteration": "musabbal",
+        "gloss": "dedicated to public use",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُفَعِّل",
+        "form": null
+      },
+      {
+        "word": "سَبَّلَ",
+        "transliteration": "sabbala",
+        "gloss": "he endowed for public use",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      }
+    ]
+  },
+  {
+    "root": "تبع",
+    "transliteration": "t-b-ʿ",
+    "meaning": "following",
+    "words": [
+      {
+        "word": "اِتَّبَعَ",
+        "transliteration": "ittabaʿa",
+        "gloss": "he followed",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "تَبِعَ",
+        "transliteration": "tabiʿa",
+        "gloss": "he followed",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "تَابِع",
+        "transliteration": "tābiʿ",
+        "gloss": "follower",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "اِتِّبَاع",
+        "transliteration": "ittibāʿ",
+        "gloss": "following",
+        "partOfSpeech": "verbal noun",
+        "pattern": "اِفِّعَال",
+        "form": 8
+      },
+      {
+        "word": "مُتَتَابِع",
+        "transliteration": "mutatābiʿ",
+        "gloss": "successive",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَتَاعِل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "قتل",
+    "transliteration": "q-t-l",
+    "meaning": "killing, fighting",
+    "words": [
+      {
+        "word": "قَتَلَ",
+        "transliteration": "qatala",
+        "gloss": "he killed",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "قَاتَلَ",
+        "transliteration": "qātala",
+        "gloss": "he fought",
+        "partOfSpeech": "verb",
+        "pattern": "فَاعَلَ",
+        "form": 3
+      },
+      {
+        "word": "قِتَال",
+        "transliteration": "qitāl",
+        "gloss": "fighting",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَال",
+        "form": null
+      },
+      {
+        "word": "اِقْتَتَلَ",
+        "transliteration": "iqtatala",
+        "gloss": "they fought each other",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "قَتْلَى",
+        "transliteration": "qatlā",
+        "gloss": "the slain",
+        "partOfSpeech": "plural",
+        "pattern": "فَعْلَى",
+        "form": null
+      },
+      {
+        "word": "مَقْتُول",
+        "transliteration": "maqtūl",
+        "gloss": "slain",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "مثل",
+    "transliteration": "m-th-l",
+    "meaning": "likeness, example",
+    "words": [
+      {
+        "word": "مَثَل",
+        "transliteration": "mathal",
+        "gloss": "parable, example, likeness",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "تَمَاثِيل",
+        "transliteration": "tamāthīl",
+        "gloss": "statues",
+        "partOfSpeech": "plural",
+        "pattern": "تَفَاعِيل",
+        "form": null
+      },
+      {
+        "word": "مَثُلَة",
+        "transliteration": "mathula",
+        "gloss": "exemplary punishment",
+        "partOfSpeech": "noun",
+        "pattern": "فَعُلَة",
+        "form": null
+      },
+      {
+        "word": "تَمَثَّلَ",
+        "transliteration": "tamaththala",
+        "gloss": "he took the form",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "مُثْلَى",
+        "transliteration": "muthlā",
+        "gloss": "ideal, best",
+        "partOfSpeech": "adjective",
+        "pattern": "فُعْلَى",
+        "form": null
+      },
+      {
+        "word": "تَمْثِيل",
+        "transliteration": "tamthīl",
+        "gloss": "representation, acting",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "قلب",
+    "transliteration": "q-l-b",
+    "meaning": "turning, heart",
+    "words": [
+      {
+        "word": "قَلْب",
+        "transliteration": "qalb",
+        "gloss": "heart",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "اِنْقَلَبَ",
+        "transliteration": "inqalaba",
+        "gloss": "he turned back",
+        "partOfSpeech": "verb",
+        "pattern": "اِنْفَعَلَ",
+        "form": 7
+      },
+      {
+        "word": "تَقَلُّب",
+        "transliteration": "taqallub",
+        "gloss": "fluctuation",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "مُنْقَلَب",
+        "transliteration": "munqalab",
+        "gloss": "place of return",
+        "partOfSpeech": "place noun",
+        "pattern": "مُنْفَعَل",
+        "form": 7
+      },
+      {
+        "word": "تَقَلَّبَ",
+        "transliteration": "taqallaba",
+        "gloss": "they are turned over",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "اِنْقِلَاب",
+        "transliteration": "inqilāb",
+        "gloss": "coup, upheaval",
+        "partOfSpeech": "verbal noun",
+        "pattern": "اِنْفِعَال",
+        "form": null
+      },
+      {
+        "word": "مَقْلُوب",
+        "transliteration": "maqlūb",
+        "gloss": "upside down",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "شرك",
+    "transliteration": "sh-r-k",
+    "meaning": "partnership, polytheism",
+    "words": [
+      {
+        "word": "أَشْرَكَ",
+        "transliteration": "ashraka",
+        "gloss": "he associated partners",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مُشْرِك",
+        "transliteration": "mushrik",
+        "gloss": "polytheist",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "شَرِيك",
+        "transliteration": "sharīk",
+        "gloss": "partner",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "مُشْرِكَة",
+        "transliteration": "mushrika",
+        "gloss": "female polytheist",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "شِرْك",
+        "transliteration": "shirk",
+        "gloss": "polytheism",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "شَرِكَة",
+        "transliteration": "sharika",
+        "gloss": "company",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِلَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "كثر",
+    "transliteration": "k-th-r",
+    "meaning": "abundance",
+    "words": [
+      {
+        "word": "أَكْثَر",
+        "transliteration": "akthar",
+        "gloss": "more, most",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      },
+      {
+        "word": "كَثِير",
+        "transliteration": "kathīr",
+        "gloss": "many, much",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "كَثِيرَة",
+        "transliteration": "kathīra",
+        "gloss": "many (f.)",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيلَة",
+        "form": null
+      },
+      {
+        "word": "اِسْتَكْثَرَ",
+        "transliteration": "istakthara",
+        "gloss": "he deemed much",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "كَثُرَ",
+        "transliteration": "kathura",
+        "gloss": "he became many",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "كَثْرَة",
+        "transliteration": "kathra",
+        "gloss": "abundance",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعْلَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "سوأ",
+    "transliteration": "s-w-ʾ",
+    "meaning": "evil, badness",
+    "words": [
+      {
+        "word": "سُوء",
+        "transliteration": "sūʾ",
+        "gloss": "evil, harm",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "سَيِّئَة",
+        "transliteration": "sayyiʾa",
+        "gloss": "evil deed",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِّلَة",
+        "form": null
+      },
+      {
+        "word": "سَاءَ",
+        "transliteration": "sāʾa",
+        "gloss": "it was evil",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "سَوْءَة",
+        "transliteration": "sawʾa",
+        "gloss": "shame, nakedness",
+        "partOfSpeech": "noun",
+        "pattern": "فَعْلَة",
+        "form": null
+      },
+      {
+        "word": "أَسَاءَ",
+        "transliteration": "asāʾa",
+        "gloss": "he did wrong",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مُسِيء",
+        "transliteration": "musīʾ",
+        "gloss": "wrongdoer",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفِعل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "موت",
+    "transliteration": "m-w-t",
+    "meaning": "death",
+    "words": [
+      {
+        "word": "مَوْت",
+        "transliteration": "mawt",
+        "gloss": "death",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَاتَ",
+        "transliteration": "māta",
+        "gloss": "he died",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مَيِّت",
+        "transliteration": "mayyit",
+        "gloss": "dead",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَّلَ",
+        "form": null
+      },
+      {
+        "word": "أَمَاتَ",
+        "transliteration": "amāta",
+        "gloss": "he caused death",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مَيْتَة",
+        "transliteration": "mayta",
+        "gloss": "carrion",
+        "partOfSpeech": "noun",
+        "pattern": "فَعْلَة",
+        "form": null
+      },
+      {
+        "word": "مَيِّتَة",
+        "transliteration": "mayyita",
+        "gloss": "dead (f.)",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِّلَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "كبر",
+    "transliteration": "k-b-r",
+    "meaning": "greatness, pride",
+    "words": [
+      {
+        "word": "اِسْتَكْبَرَ",
+        "transliteration": "istakbara",
+        "gloss": "he acted arrogantly",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "كَبِير",
+        "transliteration": "kabīr",
+        "gloss": "great",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "أَكْبَر",
+        "transliteration": "akbar",
+        "gloss": "greater, greatest",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      },
+      {
+        "word": "كِبَر",
+        "transliteration": "kibar",
+        "gloss": "old age",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "كَبِيرَة",
+        "transliteration": "kabīra",
+        "gloss": "major sin",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيلَة",
+        "form": null
+      },
+      {
+        "word": "كِبْرِيَاء",
+        "transliteration": "kibriyāʾ",
+        "gloss": "pride, grandeur",
+        "partOfSpeech": "noun",
+        "pattern": "فِعْلِيَاء",
+        "form": null
+      },
+      {
+        "word": "تَكْبِير",
+        "transliteration": "takbīr",
+        "gloss": "saying Allāhu akbar",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "شهد",
+    "transliteration": "sh-h-d",
+    "meaning": "witnessing",
+    "words": [
+      {
+        "word": "شَهِدَ",
+        "transliteration": "shahida",
+        "gloss": "he witnessed",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "شَهِيد",
+        "transliteration": "shahīd",
+        "gloss": "martyr, witness",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "شَهَادَة",
+        "transliteration": "shahāda",
+        "gloss": "testimony",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَالَة",
+        "form": null
+      },
+      {
+        "word": "شَاهِد",
+        "transliteration": "shāhid",
+        "gloss": "witness",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "أَشْهَدَ",
+        "transliteration": "ashhada",
+        "gloss": "he made witness",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مَشْهَد",
+        "transliteration": "mashhad",
+        "gloss": "scene",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "نبأ",
+    "transliteration": "n-b-ʾ",
+    "meaning": "news, prophecy",
+    "words": [
+      {
+        "word": "نَبِيّ",
+        "transliteration": "nabiyy",
+        "gloss": "prophet",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيّ",
+        "form": null
+      },
+      {
+        "word": "نَبَّأَ",
+        "transliteration": "nabbaʾa",
+        "gloss": "he informed",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "نُبُوَّة",
+        "transliteration": "nubuwwa",
+        "gloss": "prophethood",
+        "partOfSpeech": "noun",
+        "pattern": "فُعُوَّة",
+        "form": null
+      },
+      {
+        "word": "أَنْبَأَ",
+        "transliteration": "anbaʾa",
+        "gloss": "he announced",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "اِسْتَنْبَأَ",
+        "transliteration": "istanbaʾa",
+        "gloss": "he seeks to be informed",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "نَبَأ",
+        "transliteration": "nabaʾ",
+        "gloss": "news",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "نصر",
+    "transliteration": "n-ṣ-r",
+    "meaning": "help, victory",
+    "words": [
+      {
+        "word": "نَصَرَ",
+        "transliteration": "naṣara",
+        "gloss": "he helped",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "نَصِير",
+        "transliteration": "naṣīr",
+        "gloss": "helper",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "نَاصِر",
+        "transliteration": "nāṣir",
+        "gloss": "supporter",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "اِنْتَصَرَ",
+        "transliteration": "intaṣara",
+        "gloss": "he defended himself",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "مُنْتَصِر",
+        "transliteration": "muntaṣir",
+        "gloss": "victor",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْتَعِل",
+        "form": 8
+      },
+      {
+        "word": "نَصْر",
+        "transliteration": "naṣr",
+        "gloss": "victory",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَنْصُور",
+        "transliteration": "manṣūr",
+        "gloss": "victorious, aided",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      },
+      {
+        "word": "اِنْتِصَار",
+        "transliteration": "intiṣār",
+        "gloss": "triumph",
+        "partOfSpeech": "verbal noun",
+        "pattern": "اِفْتِعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "صدق",
+    "transliteration": "ṣ-d-q",
+    "meaning": "truthfulness",
+    "words": [
+      {
+        "word": "صَادِق",
+        "transliteration": "ṣādiq",
+        "gloss": "truthful",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "مُصَدِّق",
+        "transliteration": "muṣaddiq",
+        "gloss": "one who confirms",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَعِّل",
+        "form": 2
+      },
+      {
+        "word": "صَدَقَ",
+        "transliteration": "ṣadaqa",
+        "gloss": "he spoke truth",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "صَدَقَة",
+        "transliteration": "ṣadaqa",
+        "gloss": "charity",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَة",
+        "form": null
+      },
+      {
+        "word": "صِدِّيق",
+        "transliteration": "ṣiddīq",
+        "gloss": "very truthful",
+        "partOfSpeech": "adjective",
+        "pattern": "فِعِّيل",
+        "form": null
+      },
+      {
+        "word": "صِدْق",
+        "transliteration": "ṣidq",
+        "gloss": "truth",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "تَصْدِيق",
+        "transliteration": "taṣdīq",
+        "gloss": "confirmation",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "وعد",
+    "transliteration": "w-ʿ-d",
+    "meaning": "promise",
+    "words": [
+      {
+        "word": "وَعَدَ",
+        "transliteration": "waʿada",
+        "gloss": "he promised",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مَوْعِد",
+        "transliteration": "mawʿid",
+        "gloss": "appointment",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعِل",
+        "form": null
+      },
+      {
+        "word": "مِيعَاد",
+        "transliteration": "mīʿād",
+        "gloss": "appointed time",
+        "partOfSpeech": "noun",
+        "pattern": "مِفعَال",
+        "form": null
+      },
+      {
+        "word": "وَعِيد",
+        "transliteration": "waʿīd",
+        "gloss": "threat",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "وَاعَدَ",
+        "transliteration": "wāʿada",
+        "gloss": "he made a pact",
+        "partOfSpeech": "verb",
+        "pattern": "فَاعَلَ",
+        "form": 3
+      },
+      {
+        "word": "وَعْد",
+        "transliteration": "waʿd",
+        "gloss": "promise",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "بصر",
+    "transliteration": "b-ṣ-r",
+    "meaning": "sight, insight",
+    "words": [
+      {
+        "word": "بَصَر",
+        "transliteration": "baṣar",
+        "gloss": "sight, eyesight",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "بَصِير",
+        "transliteration": "baṣīr",
+        "gloss": "all-seeing",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "أَبْصَرَ",
+        "transliteration": "abṣara",
+        "gloss": "he saw",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "بَصِيرَة",
+        "transliteration": "baṣīra",
+        "gloss": "insight",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيلَة",
+        "form": null
+      },
+      {
+        "word": "مُبْصِر",
+        "transliteration": "mubṣir",
+        "gloss": "one who sees",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "بَصَّرَ",
+        "transliteration": "baṣṣara",
+        "gloss": "he made see",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "أَبْصَار",
+        "transliteration": "abṣār",
+        "gloss": "eyes, sights",
+        "partOfSpeech": "plural",
+        "pattern": "أَفْعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "رود",
+    "transliteration": "r-w-d",
+    "meaning": "wanting, seeking",
+    "words": [
+      {
+        "word": "أَرَادَ",
+        "transliteration": "arāda",
+        "gloss": "he wanted",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "رَاوَدَ",
+        "transliteration": "rāwada",
+        "gloss": "he sought to win over",
+        "partOfSpeech": "verb",
+        "pattern": "فَاعَلَ",
+        "form": 3
+      },
+      {
+        "word": "رُوَيْدًا",
+        "transliteration": "ruwaydan",
+        "gloss": "gently",
+        "partOfSpeech": "noun",
+        "pattern": "فُعَيْلَا",
+        "form": null
+      },
+      {
+        "word": "إِرَادَة",
+        "transliteration": "irāda",
+        "gloss": "will, intent",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفَعلَة",
+        "form": null
+      },
+      {
+        "word": "مُرِيد",
+        "transliteration": "murīd",
+        "gloss": "one who wills",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفِعل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "لقي",
+    "transliteration": "l-q-y",
+    "meaning": "meeting",
+    "words": [
+      {
+        "word": "أَلْقَى",
+        "transliteration": "alqā",
+        "gloss": "he cast",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "لِقَاء",
+        "transliteration": "liqāʾ",
+        "gloss": "meeting",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَلء",
+        "form": 3
+      },
+      {
+        "word": "لَقِيَ",
+        "transliteration": "laqiya",
+        "gloss": "he met",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "اِلْتَقَى",
+        "transliteration": "iltaqā",
+        "gloss": "he met up",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "مُلَاقٍ",
+        "transliteration": "mulāqin",
+        "gloss": "one who meets",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَاعِ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "نعم",
+    "transliteration": "n-ʿ-m",
+    "meaning": "favor, bliss",
+    "words": [
+      {
+        "word": "نِعْمَة",
+        "transliteration": "niʿma",
+        "gloss": "blessing, favor",
+        "partOfSpeech": "noun",
+        "pattern": "فِعْلَة",
+        "form": null
+      },
+      {
+        "word": "نَعَمْ",
+        "transliteration": "naʿam",
+        "gloss": "yes",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "أَنْعَمَ",
+        "transliteration": "anʿama",
+        "gloss": "he bestowed favor",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "نَعِيم",
+        "transliteration": "naʿīm",
+        "gloss": "bliss",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "نَعْمَاء",
+        "transliteration": "naʿmāʾ",
+        "gloss": "comfort",
+        "partOfSpeech": "noun",
+        "pattern": "فَعْلَاء",
+        "form": null
+      },
+      {
+        "word": "مُنْعِم",
+        "transliteration": "munʿim",
+        "gloss": "benefactor",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "سلم",
+    "transliteration": "s-l-m",
+    "meaning": "peace, submission",
+    "words": [
+      {
+        "word": "سَلَام",
+        "transliteration": "salām",
+        "gloss": "peace",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَال",
+        "form": null
+      },
+      {
+        "word": "مُسْلِم",
+        "transliteration": "muslim",
+        "gloss": "Muslim, one who submits",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "أَسْلَمَ",
+        "transliteration": "aslama",
+        "gloss": "he submitted",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "سَلَم",
+        "transliteration": "salam",
+        "gloss": "advance payment, ladder",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "إِسْلَام",
+        "transliteration": "islām",
+        "gloss": "Islam",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفْعَال",
+        "form": 4
+      },
+      {
+        "word": "سَلِيم",
+        "transliteration": "salīm",
+        "gloss": "sound, safe",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "تَسْلِيم",
+        "transliteration": "taslīm",
+        "gloss": "handing over, greeting",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      },
+      {
+        "word": "سَالِم",
+        "transliteration": "sālim",
+        "gloss": "safe, sound",
+        "partOfSpeech": "adjective",
+        "pattern": "فَاعِل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "دنو",
+    "transliteration": "d-n-w",
+    "meaning": "nearness, worldliness",
+    "words": [
+      {
+        "word": "اِلدُّنْيَا",
+        "transliteration": "ilddunyā",
+        "gloss": "this world",
+        "partOfSpeech": "adjective",
+        "pattern": "اِلفُّعْلَا",
+        "form": null
+      },
+      {
+        "word": "أَدْنَى",
+        "transliteration": "adnā",
+        "gloss": "nearer, lower",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      },
+      {
+        "word": "دَانِيَة",
+        "transliteration": "dāniya",
+        "gloss": "near, low-hanging (f.)",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِلَة",
+        "form": 1
+      },
+      {
+        "word": "دَنَا",
+        "transliteration": "danā",
+        "gloss": "he drew near",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "دَنِيء",
+        "transliteration": "danīʾ",
+        "gloss": "base, low",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِلء",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "قدر",
+    "transliteration": "q-d-r",
+    "meaning": "power, measure",
+    "words": [
+      {
+        "word": "قَدِير",
+        "transliteration": "qadīr",
+        "gloss": "all-powerful",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "قَدَرَ",
+        "transliteration": "qadara",
+        "gloss": "he was able, decreed",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "قَادِر",
+        "transliteration": "qādir",
+        "gloss": "capable",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "تَقْدِير",
+        "transliteration": "taqdīr",
+        "gloss": "decree, measuring",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": 2
+      },
+      {
+        "word": "مُقْتَدِر",
+        "transliteration": "muqtadir",
+        "gloss": "omnipotent",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْتَعِل",
+        "form": 8
+      },
+      {
+        "word": "قَدَر",
+        "transliteration": "qadar",
+        "gloss": "destiny",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَقْدِرَة",
+        "transliteration": "maqdira",
+        "gloss": "ability",
+        "partOfSpeech": "noun",
+        "pattern": "مَفْعِلَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "نذر",
+    "transliteration": "n-dh-r",
+    "meaning": "warning",
+    "words": [
+      {
+        "word": "نَذِير",
+        "transliteration": "nadhīr",
+        "gloss": "warner",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "أَنْذَرَ",
+        "transliteration": "andhara",
+        "gloss": "he warned",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مُنْذِر",
+        "transliteration": "mundhir",
+        "gloss": "one who warns",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "نَذَرَ",
+        "transliteration": "nadhara",
+        "gloss": "he vowed",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "نُذُر",
+        "transliteration": "nudhur",
+        "gloss": "warnings",
+        "partOfSpeech": "plural",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "إِنْذَار",
+        "transliteration": "indhār",
+        "gloss": "warning",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفْعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "جمع",
+    "transliteration": "j-m-ʿ",
+    "meaning": "gathering",
+    "words": [
+      {
+        "word": "جَمِيع",
+        "transliteration": "jamīʿ",
+        "gloss": "all, altogether",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "أَجْمَعُونَ",
+        "transliteration": "ajmaʿūna",
+        "gloss": "all of them",
+        "partOfSpeech": "noun",
+        "pattern": "أَفْعَلُونَ",
+        "form": null
+      },
+      {
+        "word": "جَمَعَ",
+        "transliteration": "jamaʿa",
+        "gloss": "he gathered",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "جَامِع",
+        "transliteration": "jāmiʿ",
+        "gloss": "comprehensive",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "مَجْمُوع",
+        "transliteration": "majmūʿ",
+        "gloss": "gathered",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": 1
+      },
+      {
+        "word": "مَجْمَع",
+        "transliteration": "majmaʿ",
+        "gloss": "meeting place",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَل",
+        "form": null
+      },
+      {
+        "word": "جَامِعَة",
+        "transliteration": "jāmiʿa",
+        "gloss": "university",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِلَة",
+        "form": null
+      },
+      {
+        "word": "اِجْتِمَاع",
+        "transliteration": "ijtimāʿ",
+        "gloss": "meeting",
+        "partOfSpeech": "verbal noun",
+        "pattern": "اِفْتِعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "نظر",
+    "transliteration": "n-ẓ-r",
+    "meaning": "looking, waiting",
+    "words": [
+      {
+        "word": "نَظَرَ",
+        "transliteration": "naẓara",
+        "gloss": "he looked",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "أَنْظَرَ",
+        "transliteration": "anẓara",
+        "gloss": "he was given respite",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "اِنْتَظَرَ",
+        "transliteration": "intaẓara",
+        "gloss": "he waited",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "مُنْتَظِر",
+        "transliteration": "muntaẓir",
+        "gloss": "one who waits",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْتَعِل",
+        "form": 8
+      },
+      {
+        "word": "مَنْظَر",
+        "transliteration": "manẓar",
+        "gloss": "sight, view",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَل",
+        "form": 4
+      },
+      {
+        "word": "نَظَر",
+        "transliteration": "naẓar",
+        "gloss": "sight, view",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَنْظُور",
+        "transliteration": "manẓūr",
+        "gloss": "perspective",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "سأل",
+    "transliteration": "s-ʾ-l",
+    "meaning": "asking",
+    "words": [
+      {
+        "word": "سَأَلَ",
+        "transliteration": "saʾala",
+        "gloss": "he asked",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "تَسَاءَلَ",
+        "transliteration": "tasāʾala",
+        "gloss": "they ask one another",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَاعَلَ",
+        "form": 6
+      },
+      {
+        "word": "سَائِل",
+        "transliteration": "sāʾil",
+        "gloss": "asker, beggar",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "مَسْئُول",
+        "transliteration": "masʾūl",
+        "gloss": "responsible, asked",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": 1
+      },
+      {
+        "word": "سُؤْل",
+        "transliteration": "suʾl",
+        "gloss": "request",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "سُؤَال",
+        "transliteration": "suʾāl",
+        "gloss": "question",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فُعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "طوع",
+    "transliteration": "ṭ-w-ʿ",
+    "meaning": "obedience",
+    "words": [
+      {
+        "word": "أَطَاعَ",
+        "transliteration": "aṭāʿa",
+        "gloss": "he obeyed",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "اِسْتَطَاعَ",
+        "transliteration": "istaṭāʿa",
+        "gloss": "he was able",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "طَوْع",
+        "transliteration": "ṭawʿ",
+        "gloss": "willingly",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "طَاعَة",
+        "transliteration": "ṭāʿa",
+        "gloss": "obedience",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعلَة",
+        "form": null
+      },
+      {
+        "word": "تَطَوَّعَ",
+        "transliteration": "taṭawwaʿa",
+        "gloss": "he volunteered",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "مُطِيع",
+        "transliteration": "muṭīʿ",
+        "gloss": "obedient",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفِعل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "عظم",
+    "transliteration": "ʿ-ẓ-m",
+    "meaning": "greatness",
+    "words": [
+      {
+        "word": "عَظِيم",
+        "transliteration": "ʿaẓīm",
+        "gloss": "great, mighty",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "عِظَام",
+        "transliteration": "ʿiẓām",
+        "gloss": "bones",
+        "partOfSpeech": "plural",
+        "pattern": "فِعَال",
+        "form": null
+      },
+      {
+        "word": "أَعْظَم",
+        "transliteration": "aʿẓam",
+        "gloss": "greater, greatest",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      },
+      {
+        "word": "عَظْم",
+        "transliteration": "ʿaẓm",
+        "gloss": "bone",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "عَظَّمَ",
+        "transliteration": "ʿaẓẓama",
+        "gloss": "he venerates",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "عَظَمَة",
+        "transliteration": "ʿaẓama",
+        "gloss": "majesty",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَة",
+        "form": null
+      },
+      {
+        "word": "تَعْظِيم",
+        "transliteration": "taʿẓīm",
+        "gloss": "veneration",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "خلف",
+    "transliteration": "kh-l-f",
+    "meaning": "succession, difference",
+    "words": [
+      {
+        "word": "اِخْتَلَفَ",
+        "transliteration": "ikhtalafa",
+        "gloss": "he differed",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "خَلْف",
+        "transliteration": "khalf",
+        "gloss": "behind",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "أَخْلَفَ",
+        "transliteration": "akhlafa",
+        "gloss": "he broke (a promise)",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مُخْتَلِف",
+        "transliteration": "mukhtalif",
+        "gloss": "differing",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْتَعِل",
+        "form": 8
+      },
+      {
+        "word": "خَلِيفَة",
+        "transliteration": "khalīfa",
+        "gloss": "successor, caliph",
+        "partOfSpeech": "noun",
+        "pattern": "فَعِيلَة",
+        "form": null
+      },
+      {
+        "word": "خِلَاف",
+        "transliteration": "khilāf",
+        "gloss": "disagreement",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَال",
+        "form": null
+      },
+      {
+        "word": "خِلَافَة",
+        "transliteration": "khilāfa",
+        "gloss": "caliphate",
+        "partOfSpeech": "noun",
+        "pattern": "فِعَالَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أهل",
+    "transliteration": "ʾ-h-l",
+    "meaning": "family, people of",
+    "words": [
+      {
+        "word": "أَهْل",
+        "transliteration": "ahl",
+        "gloss": "family, people",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "أَهْلِيّ",
+        "transliteration": "ahliyy",
+        "gloss": "domestic, civil",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعْلِيّ",
+        "form": null
+      },
+      {
+        "word": "تَأْهِيل",
+        "transliteration": "taʾhīl",
+        "gloss": "qualification",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "دخل",
+    "transliteration": "d-kh-l",
+    "meaning": "entering",
+    "words": [
+      {
+        "word": "دَخَلَ",
+        "transliteration": "dakhala",
+        "gloss": "he entered",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "أُدْخِلَ",
+        "transliteration": "udkhila",
+        "gloss": "he was admitted",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مُدْخَل",
+        "transliteration": "mudkhal",
+        "gloss": "entrance",
+        "partOfSpeech": "place noun",
+        "pattern": "مُفْعَل",
+        "form": 4
+      },
+      {
+        "word": "دَاخِل",
+        "transliteration": "dākhil",
+        "gloss": "one who enters",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "إِدْخَال",
+        "transliteration": "idkhāl",
+        "gloss": "insertion",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفْعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أول",
+    "transliteration": "ʾ-w-l",
+    "meaning": "first, returning",
+    "words": [
+      {
+        "word": "أَوَّل",
+        "transliteration": "awwal",
+        "gloss": "first",
+        "partOfSpeech": "comparative",
+        "pattern": "فَعَّلَ",
+        "form": null
+      },
+      {
+        "word": "آل",
+        "transliteration": "ʾāl",
+        "gloss": "family, folk",
+        "partOfSpeech": "noun",
+        "pattern": "فَال",
+        "form": null
+      },
+      {
+        "word": "تَأْوِيل",
+        "transliteration": "taʾwīl",
+        "gloss": "interpretation",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": 2
+      },
+      {
+        "word": "أَوَّلَ",
+        "transliteration": "awwala",
+        "gloss": "he interpreted",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      }
+    ]
+  },
+  {
+    "root": "خوف",
+    "transliteration": "kh-w-f",
+    "meaning": "fear",
+    "words": [
+      {
+        "word": "خَافَ",
+        "transliteration": "khāfa",
+        "gloss": "he feared",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "خَوْف",
+        "transliteration": "khawf",
+        "gloss": "fear",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "خِيفَة",
+        "transliteration": "khīfa",
+        "gloss": "awe",
+        "partOfSpeech": "noun",
+        "pattern": "فِعلَة",
+        "form": null
+      },
+      {
+        "word": "خَوَّفَ",
+        "transliteration": "khawwafa",
+        "gloss": "he frightens",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "خَائِف",
+        "transliteration": "khāʾif",
+        "gloss": "fearful",
+        "partOfSpeech": "active participle",
+        "pattern": "فَعئِل",
+        "form": 1
+      },
+      {
+        "word": "مَخَافَة",
+        "transliteration": "makhāfa",
+        "gloss": "fear",
+        "partOfSpeech": "noun",
+        "pattern": "مَفَعلَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "رزق",
+    "transliteration": "r-z-q",
+    "meaning": "provision",
+    "words": [
+      {
+        "word": "رَزَقَ",
+        "transliteration": "razaqa",
+        "gloss": "he provided",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "رَازِق",
+        "transliteration": "rāziq",
+        "gloss": "provider",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "رَزَّاق",
+        "transliteration": "razzāq",
+        "gloss": "great provider",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَّال",
+        "form": null
+      },
+      {
+        "word": "رِزْق",
+        "transliteration": "rizq",
+        "gloss": "sustenance",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَرْزُوق",
+        "transliteration": "marzūq",
+        "gloss": "provided for",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "بشر",
+    "transliteration": "b-sh-r",
+    "meaning": "good news, humankind",
+    "words": [
+      {
+        "word": "بَشَر",
+        "transliteration": "bashar",
+        "gloss": "human being",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "بُشْرَى",
+        "transliteration": "bushrā",
+        "gloss": "glad tidings",
+        "partOfSpeech": "noun",
+        "pattern": "فُعْلَى",
+        "form": null
+      },
+      {
+        "word": "مُبَشِّر",
+        "transliteration": "mubashshir",
+        "gloss": "bearer of good news",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَعِّل",
+        "form": 2
+      },
+      {
+        "word": "بَشِير",
+        "transliteration": "bashīr",
+        "gloss": "herald",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "اِسْتَبْشَرَ",
+        "transliteration": "istabshara",
+        "gloss": "he rejoices",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "بَشَّرَ",
+        "transliteration": "bashshara",
+        "gloss": "he announced good news",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      }
+    ]
+  },
+  {
+    "root": "يدي",
+    "transliteration": "y-d-y",
+    "meaning": "hand",
+    "words": [
+      {
+        "word": "يَد",
+        "transliteration": "yad",
+        "gloss": "hand",
+        "partOfSpeech": "noun",
+        "pattern": "فَع",
+        "form": null
+      },
+      {
+        "word": "يَدَوِيّ",
+        "transliteration": "yadawiyy",
+        "gloss": "manual, by hand",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَلِيّ",
+        "form": null
+      },
+      {
+        "word": "أَيْدٍ",
+        "transliteration": "aydin",
+        "gloss": "hands",
+        "partOfSpeech": "plural",
+        "pattern": "أَفْعِ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "عزز",
+    "transliteration": "ʿ-z-z",
+    "meaning": "might",
+    "words": [
+      {
+        "word": "عَزِيز",
+        "transliteration": "ʿazīz",
+        "gloss": "mighty",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "عِزَّة",
+        "transliteration": "ʿizza",
+        "gloss": "might, honor",
+        "partOfSpeech": "noun",
+        "pattern": "فِعَّة",
+        "form": null
+      },
+      {
+        "word": "أَعَزّ",
+        "transliteration": "aʿazz",
+        "gloss": "mightier",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفَعّ",
+        "form": null
+      },
+      {
+        "word": "أَعَزَّ",
+        "transliteration": "aʿazza",
+        "gloss": "he honored",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "عَزَّزَ",
+        "transliteration": "ʿazzaza",
+        "gloss": "he strengthened",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "تَعْزِيز",
+        "transliteration": "taʿzīz",
+        "gloss": "reinforcement",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أمم",
+    "transliteration": "ʾ-m-m",
+    "meaning": "nation, mother, leader",
+    "words": [
+      {
+        "word": "أُمَّة",
+        "transliteration": "umma",
+        "gloss": "nation",
+        "partOfSpeech": "noun",
+        "pattern": "فُعَّة",
+        "form": null
+      },
+      {
+        "word": "أُمّ",
+        "transliteration": "umm",
+        "gloss": "mother",
+        "partOfSpeech": "noun",
+        "pattern": "فُعّ",
+        "form": null
+      },
+      {
+        "word": "إِمَام",
+        "transliteration": "imām",
+        "gloss": "leader, imam",
+        "partOfSpeech": "noun",
+        "pattern": "فِعَال",
+        "form": null
+      },
+      {
+        "word": "أُمِّيّ",
+        "transliteration": "ummiyy",
+        "gloss": "unlettered",
+        "partOfSpeech": "adjective",
+        "pattern": "فُعِّيّ",
+        "form": null
+      },
+      {
+        "word": "أُمَمِيّ",
+        "transliteration": "umamiyy",
+        "gloss": "international",
+        "partOfSpeech": "adjective",
+        "pattern": "فُعَلِيّ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "جزي",
+    "transliteration": "j-z-y",
+    "meaning": "recompense",
+    "words": [
+      {
+        "word": "جَزَى",
+        "transliteration": "jazā",
+        "gloss": "he rewarded",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "جَزَاء",
+        "transliteration": "jazāʾ",
+        "gloss": "recompense",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلء",
+        "form": null
+      },
+      {
+        "word": "جِزْيَة",
+        "transliteration": "jizya",
+        "gloss": "poll-tax",
+        "partOfSpeech": "noun",
+        "pattern": "فِعْلَة",
+        "form": null
+      },
+      {
+        "word": "مُجَازَاة",
+        "transliteration": "mujāzā",
+        "gloss": "repayment",
+        "partOfSpeech": "verbal noun",
+        "pattern": "مُفَاعَلة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أبو",
+    "transliteration": "ʾ-b-w",
+    "meaning": "father",
+    "words": [
+      {
+        "word": "آبَاء",
+        "transliteration": "ʾābāʾ",
+        "gloss": "fathers",
+        "partOfSpeech": "plural",
+        "pattern": "فَاعَلء",
+        "form": null
+      },
+      {
+        "word": "أَب",
+        "transliteration": "ab",
+        "gloss": "father",
+        "partOfSpeech": "noun",
+        "pattern": "فَع",
+        "form": null
+      },
+      {
+        "word": "أَبَوَانِ",
+        "transliteration": "abawāni",
+        "gloss": "parents",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَانِ",
+        "form": null
+      },
+      {
+        "word": "أُبُوَّة",
+        "transliteration": "ubuwwa",
+        "gloss": "fatherhood",
+        "partOfSpeech": "noun",
+        "pattern": "فُعُلَّة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "نهر",
+    "transliteration": "n-h-r",
+    "meaning": "day, river, rebuke",
+    "words": [
+      {
+        "word": "نَهَار",
+        "transliteration": "nahār",
+        "gloss": "daytime",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَال",
+        "form": null
+      },
+      {
+        "word": "أَنْهَار",
+        "transliteration": "anhār",
+        "gloss": "rivers",
+        "partOfSpeech": "plural",
+        "pattern": "أَفْعَال",
+        "form": null
+      },
+      {
+        "word": "نَهَرَ",
+        "transliteration": "nahara",
+        "gloss": "he rebuked",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "نَهْر",
+        "transliteration": "nahr",
+        "gloss": "river",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "نفق",
+    "transliteration": "n-f-q",
+    "meaning": "spending",
+    "words": [
+      {
+        "word": "أَنْفَقَ",
+        "transliteration": "anfaqa",
+        "gloss": "he spent",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مُنَافِق",
+        "transliteration": "munāfiq",
+        "gloss": "hypocrite",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَاعِل",
+        "form": 3
+      },
+      {
+        "word": "مُنَافِقَة",
+        "transliteration": "munāfiqa",
+        "gloss": "female hypocrite",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَاعِلَة",
+        "form": 3
+      },
+      {
+        "word": "نَفَقَة",
+        "transliteration": "nafaqa",
+        "gloss": "expenditure",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَة",
+        "form": null
+      },
+      {
+        "word": "نِفَاق",
+        "transliteration": "nifāq",
+        "gloss": "hypocrisy",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَال",
+        "form": 3
+      },
+      {
+        "word": "إِنْفَاق",
+        "transliteration": "infāq",
+        "gloss": "spending",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفْعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أكل",
+    "transliteration": "ʾ-k-l",
+    "meaning": "eating",
+    "words": [
+      {
+        "word": "أَكَلَ",
+        "transliteration": "akala",
+        "gloss": "he ate",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "أَكَّال",
+        "transliteration": "akkāl",
+        "gloss": "great eater",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَّال",
+        "form": null
+      },
+      {
+        "word": "مَأْكُول",
+        "transliteration": "maʾkūl",
+        "gloss": "edible",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": 1
+      },
+      {
+        "word": "أُكُل",
+        "transliteration": "ukul",
+        "gloss": "food, produce",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَأْكَل",
+        "transliteration": "maʾkal",
+        "gloss": "food",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "حسب",
+    "transliteration": "ḥ-s-b",
+    "meaning": "reckoning",
+    "words": [
+      {
+        "word": "حَسِبَ",
+        "transliteration": "ḥasiba",
+        "gloss": "he reckoned",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "حِسَاب",
+        "transliteration": "ḥisāb",
+        "gloss": "reckoning",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَال",
+        "form": 3
+      },
+      {
+        "word": "حَاسَبَ",
+        "transliteration": "ḥāsaba",
+        "gloss": "he called to account",
+        "partOfSpeech": "verb",
+        "pattern": "فَاعَلَ",
+        "form": 3
+      },
+      {
+        "word": "حَسِيب",
+        "transliteration": "ḥasīb",
+        "gloss": "sufficient reckoner",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "مُحَاسَبَة",
+        "transliteration": "muḥāsaba",
+        "gloss": "accounting",
+        "partOfSpeech": "verbal noun",
+        "pattern": "مُفَاعَلَة",
+        "form": null
+      },
+      {
+        "word": "حَاسُوب",
+        "transliteration": "ḥāsūb",
+        "gloss": "computer",
+        "partOfSpeech": "noun",
+        "pattern": "فَاعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "فعل",
+    "transliteration": "f-ʿ-l",
+    "meaning": "doing",
+    "words": [
+      {
+        "word": "فَعَلَ",
+        "transliteration": "faʿala",
+        "gloss": "he did",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "فَاعِل",
+        "transliteration": "fāʿil",
+        "gloss": "doer",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "مَفْعُول",
+        "transliteration": "mafʿūl",
+        "gloss": "done, object",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": 1
+      },
+      {
+        "word": "فَعَّال",
+        "transliteration": "faʿʿāl",
+        "gloss": "active, effective",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَّال",
+        "form": 1
+      },
+      {
+        "word": "فِعْل",
+        "transliteration": "fiʿl",
+        "gloss": "act, verb",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "تَفَاعُل",
+        "transliteration": "tafāʿul",
+        "gloss": "interaction",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفَاعَلَ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أجر",
+    "transliteration": "ʾ-j-r",
+    "meaning": "reward, wage",
+    "words": [
+      {
+        "word": "أَجْر",
+        "transliteration": "ajr",
+        "gloss": "reward, wage",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "اِسْتَأْجَرَ",
+        "transliteration": "istaʾjara",
+        "gloss": "he hired",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "أَجَرَ",
+        "transliteration": "ajara",
+        "gloss": "he hired out",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "أُجْرَة",
+        "transliteration": "ujra",
+        "gloss": "fee, rent",
+        "partOfSpeech": "noun",
+        "pattern": "فُعْلَة",
+        "form": null
+      },
+      {
+        "word": "مُسْتَأْجِر",
+        "transliteration": "mustaʾjir",
+        "gloss": "tenant",
+        "partOfSpeech": "active participle",
+        "pattern": "مُسْتَفْعِل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "وجد",
+    "transliteration": "w-j-d",
+    "meaning": "finding",
+    "words": [
+      {
+        "word": "وَجَدَ",
+        "transliteration": "wajada",
+        "gloss": "he found",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "وُجُود",
+        "transliteration": "wujūd",
+        "gloss": "existence",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فُعُول",
+        "form": null
+      },
+      {
+        "word": "مَوْجُود",
+        "transliteration": "mawjūd",
+        "gloss": "existing, found",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      },
+      {
+        "word": "وِجْدَان",
+        "transliteration": "wijdān",
+        "gloss": "conscience",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعْلَان",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "عدو",
+    "transliteration": "ʿ-d-w",
+    "meaning": "enmity, transgression",
+    "words": [
+      {
+        "word": "عَدُوّ",
+        "transliteration": "ʿaduww",
+        "gloss": "enemy",
+        "partOfSpeech": "noun",
+        "pattern": "فَعُلّ",
+        "form": null
+      },
+      {
+        "word": "اِعْتَدَى",
+        "transliteration": "iʿtadā",
+        "gloss": "he transgressed",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "عُدْوَان",
+        "transliteration": "ʿudwān",
+        "gloss": "aggression",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فُعْلَان",
+        "form": null
+      },
+      {
+        "word": "عَادٍ",
+        "transliteration": "ʿādin",
+        "gloss": "transgressor",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِ",
+        "form": 1
+      },
+      {
+        "word": "مُعْتَدٍ",
+        "transliteration": "muʿtadin",
+        "gloss": "aggressor",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْتَعِ",
+        "form": null
+      },
+      {
+        "word": "عَدَاوَة",
+        "transliteration": "ʿadāwa",
+        "gloss": "enmity",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلوَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "رجع",
+    "transliteration": "r-j-ʿ",
+    "meaning": "returning",
+    "words": [
+      {
+        "word": "رَجَعَ",
+        "transliteration": "rajaʿa",
+        "gloss": "he returned",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مَرْجِع",
+        "transliteration": "marjiʿ",
+        "gloss": "return, destination",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعِل",
+        "form": null
+      },
+      {
+        "word": "رَاجِع",
+        "transliteration": "rājiʿ",
+        "gloss": "returning",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "تَرَاجَعَ",
+        "transliteration": "tarājaʿa",
+        "gloss": "they retract",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَاعَلَ",
+        "form": 6
+      },
+      {
+        "word": "رُجْعَى",
+        "transliteration": "rujʿā",
+        "gloss": "return",
+        "partOfSpeech": "noun",
+        "pattern": "فُعْلَى",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "فضل",
+    "transliteration": "f-ḍ-l",
+    "meaning": "bounty, excellence",
+    "words": [
+      {
+        "word": "فَضْل",
+        "transliteration": "faḍl",
+        "gloss": "bounty, favor",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "تَفْضِيل",
+        "transliteration": "tafḍīl",
+        "gloss": "preference",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": 2
+      },
+      {
+        "word": "تَفَضَّلَ",
+        "transliteration": "tafaḍḍala",
+        "gloss": "he favors",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "فَاضِل",
+        "transliteration": "fāḍil",
+        "gloss": "virtuous",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": null
+      },
+      {
+        "word": "أَفْضَل",
+        "transliteration": "afḍal",
+        "gloss": "better, best",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "صبر",
+    "transliteration": "ṣ-b-r",
+    "meaning": "patience",
+    "words": [
+      {
+        "word": "صَبَرَ",
+        "transliteration": "ṣabara",
+        "gloss": "he was patient",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "صَابِر",
+        "transliteration": "ṣābir",
+        "gloss": "patient one",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "صَبَّار",
+        "transliteration": "ṣabbār",
+        "gloss": "very patient",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَّال",
+        "form": null
+      },
+      {
+        "word": "اِصْطَبَرَ",
+        "transliteration": "iṣṭabara",
+        "gloss": "be steadfast",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "صَبْر",
+        "transliteration": "ṣabr",
+        "gloss": "patience",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "صَبُور",
+        "transliteration": "ṣabūr",
+        "gloss": "very patient",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "أذن",
+    "transliteration": "ʾ-dh-n",
+    "meaning": "ear, permission",
+    "words": [
+      {
+        "word": "أُذُن",
+        "transliteration": "udhun",
+        "gloss": "ear",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "اِسْتَأْذَنَ",
+        "transliteration": "istaʾdhana",
+        "gloss": "he asked permission",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "مُؤَذِّن",
+        "transliteration": "muʾadhdhin",
+        "gloss": "caller to prayer",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَعِّل",
+        "form": 2
+      },
+      {
+        "word": "تَأَذَّنَ",
+        "transliteration": "taʾadhdhana",
+        "gloss": "he announced",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "أَذَان",
+        "transliteration": "adhān",
+        "gloss": "announcement",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "شدد",
+    "transliteration": "sh-d-d",
+    "meaning": "intensity",
+    "words": [
+      {
+        "word": "أَشَدّ",
+        "transliteration": "ashadd",
+        "gloss": "more severe",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفَعّ",
+        "form": null
+      },
+      {
+        "word": "شَدِيد",
+        "transliteration": "shadīd",
+        "gloss": "severe",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "شَدَّ",
+        "transliteration": "shadda",
+        "gloss": "he strengthened",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "اِشْتَدَّ",
+        "transliteration": "ishtadda",
+        "gloss": "it intensified",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "تَشْدِيد",
+        "transliteration": "tashdīd",
+        "gloss": "emphasis, gemination",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "ولد",
+    "transliteration": "w-l-d",
+    "meaning": "giving birth",
+    "words": [
+      {
+        "word": "وَلَد",
+        "transliteration": "walad",
+        "gloss": "child",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "وَالِد",
+        "transliteration": "wālid",
+        "gloss": "father",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": null
+      },
+      {
+        "word": "وَلِيد",
+        "transliteration": "walīd",
+        "gloss": "newborn",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "وَالِدَة",
+        "transliteration": "wālida",
+        "gloss": "mother",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِلَة",
+        "form": null
+      },
+      {
+        "word": "وِلَادَة",
+        "transliteration": "wilāda",
+        "gloss": "birth",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَالَة",
+        "form": null
+      },
+      {
+        "word": "مَوْلِد",
+        "transliteration": "mawlid",
+        "gloss": "birthplace, birthday",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعِل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "دين",
+    "transliteration": "d-y-n",
+    "meaning": "religion, debt, judgment",
+    "words": [
+      {
+        "word": "دِين",
+        "transliteration": "dīn",
+        "gloss": "religion, judgment",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَدِين",
+        "transliteration": "madīn",
+        "gloss": "indebted",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفِعل",
+        "form": 1
+      },
+      {
+        "word": "تَدَايَنَ",
+        "transliteration": "tadāyana",
+        "gloss": "he borrowed",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَاعَلَ",
+        "form": 6
+      },
+      {
+        "word": "دَيَّان",
+        "transliteration": "dayyān",
+        "gloss": "judge",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَّال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "صلو",
+    "transliteration": "ṣ-l-w",
+    "meaning": "prayer",
+    "words": [
+      {
+        "word": "صَلَاة",
+        "transliteration": "ṣalā",
+        "gloss": "prayer",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلة",
+        "form": null
+      },
+      {
+        "word": "صَلَّى",
+        "transliteration": "ṣallā",
+        "gloss": "he prayed",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "مُصَلٍّ",
+        "transliteration": "muṣallin",
+        "gloss": "one who prays",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَعِّل",
+        "form": 2
+      }
+    ]
+  },
+  {
+    "root": "صحب",
+    "transliteration": "ṣ-ḥ-b",
+    "meaning": "companionship",
+    "words": [
+      {
+        "word": "أَصْحَاب",
+        "transliteration": "aṣḥāb",
+        "gloss": "companions",
+        "partOfSpeech": "plural",
+        "pattern": "أَفْعَال",
+        "form": null
+      },
+      {
+        "word": "صَاحِب",
+        "transliteration": "ṣāḥib",
+        "gloss": "companion",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": null
+      },
+      {
+        "word": "صَاحِبَة",
+        "transliteration": "ṣāḥiba",
+        "gloss": "female companion",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِلَة",
+        "form": null
+      },
+      {
+        "word": "صَاحَبَ",
+        "transliteration": "ṣāḥaba",
+        "gloss": "he accompanied",
+        "partOfSpeech": "verb",
+        "pattern": "فَاعَلَ",
+        "form": 3
+      },
+      {
+        "word": "صُحْبَة",
+        "transliteration": "ṣuḥba",
+        "gloss": "company",
+        "partOfSpeech": "noun",
+        "pattern": "فُعْلَة",
+        "form": null
+      },
+      {
+        "word": "صَحَابِيّ",
+        "transliteration": "ṣaḥābiyy",
+        "gloss": "companion of the Prophet",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَالِيّ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "قرب",
+    "transliteration": "q-r-b",
+    "meaning": "nearness",
+    "words": [
+      {
+        "word": "أَقْرَب",
+        "transliteration": "aqrab",
+        "gloss": "nearer",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      },
+      {
+        "word": "قُرْبَى",
+        "transliteration": "qurbā",
+        "gloss": "kinship",
+        "partOfSpeech": "noun",
+        "pattern": "فُعْلَى",
+        "form": null
+      },
+      {
+        "word": "قَرِيب",
+        "transliteration": "qarīb",
+        "gloss": "near",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "قَرُبَ",
+        "transliteration": "qaruba",
+        "gloss": "he approached",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مُقَرَّب",
+        "transliteration": "muqarrab",
+        "gloss": "brought near",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُفَعِّل",
+        "form": 2
+      },
+      {
+        "word": "تَقْرِيب",
+        "transliteration": "taqrīb",
+        "gloss": "approximation",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      },
+      {
+        "word": "اِقْتَرَبَ",
+        "transliteration": "iqtaraba",
+        "gloss": "he drew near",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      }
+    ]
+  },
+  {
+    "root": "بغي",
+    "transliteration": "b-gh-y",
+    "meaning": "seeking, transgression",
+    "words": [
+      {
+        "word": "اِبْتَغَى",
+        "transliteration": "ibtaghā",
+        "gloss": "he sought",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "بَغَى",
+        "transliteration": "baghā",
+        "gloss": "he transgressed",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "اِبْتِغَاء",
+        "transliteration": "ibtighāʾ",
+        "gloss": "seeking",
+        "partOfSpeech": "verbal noun",
+        "pattern": "اِفْتِعَلء",
+        "form": 8
+      },
+      {
+        "word": "اِنْبَغَى",
+        "transliteration": "inbaghā",
+        "gloss": "it is proper",
+        "partOfSpeech": "verb",
+        "pattern": "اِنْفَعَلَ",
+        "form": 7
+      },
+      {
+        "word": "بَاغٍ",
+        "transliteration": "bāghin",
+        "gloss": "aggressor",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِ",
+        "form": 1
+      }
+    ]
+  },
+  {
+    "root": "أخو",
+    "transliteration": "ʾ-kh-w",
+    "meaning": "brotherhood",
+    "words": [
+      {
+        "word": "أَخ",
+        "transliteration": "akh",
+        "gloss": "brother",
+        "partOfSpeech": "noun",
+        "pattern": "فَع",
+        "form": null
+      },
+      {
+        "word": "أُخْت",
+        "transliteration": "ukht",
+        "gloss": "sister",
+        "partOfSpeech": "noun",
+        "pattern": "فُعْت",
+        "form": null
+      },
+      {
+        "word": "إِخْوَة",
+        "transliteration": "ikhwa",
+        "gloss": "brothers",
+        "partOfSpeech": "plural",
+        "pattern": "فِعْلَة",
+        "form": null
+      },
+      {
+        "word": "أُخُوَّة",
+        "transliteration": "ukhuwwa",
+        "gloss": "brotherhood",
+        "partOfSpeech": "noun",
+        "pattern": "فُعُلَّة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "حبب",
+    "transliteration": "ḥ-b-b",
+    "meaning": "love",
+    "words": [
+      {
+        "word": "أَحَبَّ",
+        "transliteration": "aḥabba",
+        "gloss": "he loved",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "حُبّ",
+        "transliteration": "ḥubb",
+        "gloss": "love",
+        "partOfSpeech": "noun",
+        "pattern": "فُعّ",
+        "form": null
+      },
+      {
+        "word": "حَبَّة",
+        "transliteration": "ḥabba",
+        "gloss": "grain, seed",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَّة",
+        "form": null
+      },
+      {
+        "word": "اِسْتَحَبَّ",
+        "transliteration": "istaḥabba",
+        "gloss": "he preferred",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "أَحَبّ",
+        "transliteration": "aḥabb",
+        "gloss": "dearer",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفَعّ",
+        "form": null
+      },
+      {
+        "word": "مَحَبَّة",
+        "transliteration": "maḥabba",
+        "gloss": "affection",
+        "partOfSpeech": "noun",
+        "pattern": "مَفَعَّة",
+        "form": null
+      },
+      {
+        "word": "حَبِيب",
+        "transliteration": "ḥabīb",
+        "gloss": "beloved",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "تَحَابَّ",
+        "transliteration": "taḥābba",
+        "gloss": "they loved one another",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَاعَلَ",
+        "form": 6
+      },
+      {
+        "word": "مَحْبُوب",
+        "transliteration": "maḥbūb",
+        "gloss": "loved, popular",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "سبح",
+    "transliteration": "s-b-ḥ",
+    "meaning": "glorification",
+    "words": [
+      {
+        "word": "سَبَّحَ",
+        "transliteration": "sabbaḥa",
+        "gloss": "he glorified",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "سُبْحَان",
+        "transliteration": "subḥān",
+        "gloss": "glory be",
+        "partOfSpeech": "noun",
+        "pattern": "فُعْلَان",
+        "form": null
+      },
+      {
+        "word": "تَسْبِيح",
+        "transliteration": "tasbīḥ",
+        "gloss": "glorification",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": 2
+      },
+      {
+        "word": "مُسَبِّح",
+        "transliteration": "musabbiḥ",
+        "gloss": "one who glorifies",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَعِّل",
+        "form": 2
+      },
+      {
+        "word": "سِبَاحَة",
+        "transliteration": "sibāḥa",
+        "gloss": "swimming",
+        "partOfSpeech": "noun",
+        "pattern": "فِعَالَة",
+        "form": null
+      },
+      {
+        "word": "مِسْبَحَة",
+        "transliteration": "misbaḥa",
+        "gloss": "prayer beads",
+        "partOfSpeech": "instrument",
+        "pattern": "مِفْعَلَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "سجد",
+    "transliteration": "s-j-d",
+    "meaning": "prostration",
+    "words": [
+      {
+        "word": "سَجَدَ",
+        "transliteration": "sajada",
+        "gloss": "he prostrated",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مَسْجِد",
+        "transliteration": "masjid",
+        "gloss": "mosque, place of prostration",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعِل",
+        "form": null
+      },
+      {
+        "word": "سَاجِد",
+        "transliteration": "sājid",
+        "gloss": "one who prostrates",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "سُجُود",
+        "transliteration": "sujūd",
+        "gloss": "prostrations",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فُعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "ليل",
+    "transliteration": "l-y-l",
+    "meaning": "night",
+    "words": [
+      {
+        "word": "لَيْل",
+        "transliteration": "layl",
+        "gloss": "night",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "لَيْلَة",
+        "transliteration": "layla",
+        "gloss": "a night",
+        "partOfSpeech": "noun",
+        "pattern": "فَعْلَة",
+        "form": null
+      },
+      {
+        "word": "لَيْلِيّ",
+        "transliteration": "layliyy",
+        "gloss": "nocturnal",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعْلِيّ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "قرأ",
+    "transliteration": "q-r-ʾ",
+    "meaning": "reading, reciting",
+    "words": [
+      {
+        "word": "قَرَأَ",
+        "transliteration": "qaraʾa",
+        "gloss": "he read, recited",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "قُرْآن",
+        "transliteration": "qurʾān",
+        "gloss": "Qur'an",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فُعْفَان",
+        "form": null
+      },
+      {
+        "word": "قُرُوء",
+        "transliteration": "qurūʾ",
+        "gloss": "menstrual periods",
+        "partOfSpeech": "plural",
+        "pattern": "فُعُول",
+        "form": null
+      },
+      {
+        "word": "أَقْرَأَ",
+        "transliteration": "aqraʾa",
+        "gloss": "we make you recite",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "قِرَاءَة",
+        "transliteration": "qirāʾa",
+        "gloss": "reading",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَالَة",
+        "form": null
+      },
+      {
+        "word": "قَارِئ",
+        "transliteration": "qāriʾ",
+        "gloss": "reader",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": null
+      },
+      {
+        "word": "مَقْرُوء",
+        "transliteration": "maqrūʾ",
+        "gloss": "readable",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "خلد",
+    "transliteration": "kh-l-d",
+    "meaning": "eternity",
+    "words": [
+      {
+        "word": "خَالِد",
+        "transliteration": "khālid",
+        "gloss": "eternal, abiding",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "خُلْد",
+        "transliteration": "khuld",
+        "gloss": "eternity",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "أَخْلَدَ",
+        "transliteration": "akhlada",
+        "gloss": "he clung",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "خَلَدَ",
+        "transliteration": "khalada",
+        "gloss": "he lives forever",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "خُلُود",
+        "transliteration": "khulūd",
+        "gloss": "immortality",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فُعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "توب",
+    "transliteration": "t-w-b",
+    "meaning": "repentance",
+    "words": [
+      {
+        "word": "تَابَ",
+        "transliteration": "tāba",
+        "gloss": "he repented",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "تَوَّاب",
+        "transliteration": "tawwāb",
+        "gloss": "ever-accepting of repentance",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَّال",
+        "form": 1
+      },
+      {
+        "word": "تَوْبَة",
+        "transliteration": "tawba",
+        "gloss": "repentance",
+        "partOfSpeech": "noun",
+        "pattern": "فَعْلَة",
+        "form": null
+      },
+      {
+        "word": "مَتَاب",
+        "transliteration": "matāb",
+        "gloss": "return",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفَعل",
+        "form": null
+      },
+      {
+        "word": "تَائِب",
+        "transliteration": "tāʾib",
+        "gloss": "repentant",
+        "partOfSpeech": "active participle",
+        "pattern": "فَعئِل",
+        "form": 1
+      },
+      {
+        "word": "تَوَّبَ",
+        "transliteration": "tawwaba",
+        "gloss": "he turned in repentance",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      }
+    ]
+  },
+  {
+    "root": "نجو",
+    "transliteration": "n-j-w",
+    "meaning": "salvation",
+    "words": [
+      {
+        "word": "نَجَّى",
+        "transliteration": "najjā",
+        "gloss": "he saved",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "أَنْجَى",
+        "transliteration": "anjā",
+        "gloss": "he rescued",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "نَجْوَى",
+        "transliteration": "najwā",
+        "gloss": "secret talk",
+        "partOfSpeech": "noun",
+        "pattern": "فَعْلَى",
+        "form": null
+      },
+      {
+        "word": "تَنَاجَى",
+        "transliteration": "tanājā",
+        "gloss": "they confide",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَاعَلَ",
+        "form": 6
+      },
+      {
+        "word": "نَجَا",
+        "transliteration": "najā",
+        "gloss": "he was saved",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "نَجَاة",
+        "transliteration": "najā",
+        "gloss": "salvation",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلة",
+        "form": null
+      },
+      {
+        "word": "نَاجٍ",
+        "transliteration": "nājin",
+        "gloss": "survivor",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "سوي",
+    "transliteration": "s-w-y",
+    "meaning": "evenness",
+    "words": [
+      {
+        "word": "اِسْتَوَى",
+        "transliteration": "istawā",
+        "gloss": "he settled upon",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "سَوَاء",
+        "transliteration": "sawāʾ",
+        "gloss": "equal",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلء",
+        "form": null
+      },
+      {
+        "word": "سَوَّى",
+        "transliteration": "sawwā",
+        "gloss": "he fashioned",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "سَاوَى",
+        "transliteration": "sāwā",
+        "gloss": "he made level",
+        "partOfSpeech": "verb",
+        "pattern": "فَاعَلَ",
+        "form": 3
+      },
+      {
+        "word": "مُسَاوَاة",
+        "transliteration": "musāwā",
+        "gloss": "equality",
+        "partOfSpeech": "verbal noun",
+        "pattern": "مُفَعلَاة",
+        "form": null
+      },
+      {
+        "word": "اِسْتِوَاء",
+        "transliteration": "istiwāʾ",
+        "gloss": "equator, evenness",
+        "partOfSpeech": "verbal noun",
+        "pattern": "اِفْتِعَلء",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "حرم",
+    "transliteration": "ḥ-r-m",
+    "meaning": "forbidding, sanctity",
+    "words": [
+      {
+        "word": "حَرَّمَ",
+        "transliteration": "ḥarrama",
+        "gloss": "he forbade",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "حَرَام",
+        "transliteration": "ḥarām",
+        "gloss": "forbidden",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعَال",
+        "form": null
+      },
+      {
+        "word": "مُحَرَّم",
+        "transliteration": "muḥarram",
+        "gloss": "made unlawful",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُفَعِّل",
+        "form": 2
+      },
+      {
+        "word": "مَحْرُوم",
+        "transliteration": "maḥrūm",
+        "gloss": "deprived",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": 1
+      },
+      {
+        "word": "حُرْمَة",
+        "transliteration": "ḥurma",
+        "gloss": "sanctity",
+        "partOfSpeech": "noun",
+        "pattern": "فُعْلَة",
+        "form": null
+      },
+      {
+        "word": "حَرَم",
+        "transliteration": "ḥaram",
+        "gloss": "sanctuary",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "إِحْرَام",
+        "transliteration": "iḥrām",
+        "gloss": "pilgrim's sacred state",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفْعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "زوج",
+    "transliteration": "z-w-j",
+    "meaning": "pair, spouse",
+    "words": [
+      {
+        "word": "زَوْج",
+        "transliteration": "zawj",
+        "gloss": "spouse, pair",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "زُوِّجَ",
+        "transliteration": "zuwwija",
+        "gloss": "they were paired",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "زَوَاج",
+        "transliteration": "zawāj",
+        "gloss": "marriage",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَال",
+        "form": null
+      },
+      {
+        "word": "تَزَوَّجَ",
+        "transliteration": "tazawwaja",
+        "gloss": "he married",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      }
+    ]
+  },
+  {
+    "root": "عقب",
+    "transliteration": "ʿ-q-b",
+    "meaning": "consequence",
+    "words": [
+      {
+        "word": "عَاقِبَة",
+        "transliteration": "ʿāqiba",
+        "gloss": "outcome",
+        "partOfSpeech": "noun",
+        "pattern": "فَاعِلَة",
+        "form": null
+      },
+      {
+        "word": "عِقَاب",
+        "transliteration": "ʿiqāb",
+        "gloss": "punishment",
+        "partOfSpeech": "noun",
+        "pattern": "فِعَال",
+        "form": null
+      },
+      {
+        "word": "عَقِب",
+        "transliteration": "ʿaqib",
+        "gloss": "heel",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "عُقْبَى",
+        "transliteration": "ʿuqbā",
+        "gloss": "final reward",
+        "partOfSpeech": "noun",
+        "pattern": "فُعْلَى",
+        "form": null
+      },
+      {
+        "word": "عَاقَبَ",
+        "transliteration": "ʿāqaba",
+        "gloss": "he punished",
+        "partOfSpeech": "verb",
+        "pattern": "فَاعَلَ",
+        "form": 3
+      },
+      {
+        "word": "تَعْقِيب",
+        "transliteration": "taʿqīb",
+        "gloss": "follow-up",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      },
+      {
+        "word": "مُعَقِّب",
+        "transliteration": "muʿaqqib",
+        "gloss": "pursuer",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَعِّل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "عرض",
+    "transliteration": "ʿ-r-ḍ",
+    "meaning": "presenting, turning away",
+    "words": [
+      {
+        "word": "أَعْرَضَ",
+        "transliteration": "aʿraḍa",
+        "gloss": "he turned away",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مُعْرِض",
+        "transliteration": "muʿriḍ",
+        "gloss": "one who turns away",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "عَرَضَ",
+        "transliteration": "ʿaraḍa",
+        "gloss": "he presented",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "إِعْرَاض",
+        "transliteration": "iʿrāḍ",
+        "gloss": "turning away",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفْعَال",
+        "form": 4
+      },
+      {
+        "word": "عَارِض",
+        "transliteration": "ʿāriḍ",
+        "gloss": "passing, sudden",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "عَرْض",
+        "transliteration": "ʿarḍ",
+        "gloss": "presentation, width",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَعْرِض",
+        "transliteration": "maʿriḍ",
+        "gloss": "exhibition",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعِل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "وجه",
+    "transliteration": "w-j-h",
+    "meaning": "face, direction",
+    "words": [
+      {
+        "word": "وَجْه",
+        "transliteration": "wajh",
+        "gloss": "face",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "وَجِيه",
+        "transliteration": "wajīh",
+        "gloss": "distinguished",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "وِجْهَة",
+        "transliteration": "wijha",
+        "gloss": "direction",
+        "partOfSpeech": "noun",
+        "pattern": "فِعْلَة",
+        "form": null
+      },
+      {
+        "word": "تَوَجَّهَ",
+        "transliteration": "tawajjaha",
+        "gloss": "he turned toward",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      },
+      {
+        "word": "مُوَاجَهَة",
+        "transliteration": "muwājaha",
+        "gloss": "confrontation",
+        "partOfSpeech": "verbal noun",
+        "pattern": "مُفَاعَلَة",
+        "form": null
+      },
+      {
+        "word": "تَوْجِيه",
+        "transliteration": "tawjīh",
+        "gloss": "guidance, direction",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "وحي",
+    "transliteration": "w-ḥ-y",
+    "meaning": "revelation",
+    "words": [
+      {
+        "word": "أَوْحَى",
+        "transliteration": "awḥā",
+        "gloss": "he inspired, revealed",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "وَحْي",
+        "transliteration": "waḥy",
+        "gloss": "revelation",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مُوحًى",
+        "transliteration": "mūḥanā",
+        "gloss": "revealed",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُفعَل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "صوب",
+    "transliteration": "ṣ-w-b",
+    "meaning": "hitting the mark",
+    "words": [
+      {
+        "word": "أَصَابَ",
+        "transliteration": "aṣāba",
+        "gloss": "he struck, afflicted",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مُصِيبَة",
+        "transliteration": "muṣība",
+        "gloss": "calamity",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "صَيِّب",
+        "transliteration": "ṣayyib",
+        "gloss": "rainstorm",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَّلَ",
+        "form": null
+      },
+      {
+        "word": "مُصِيب",
+        "transliteration": "muṣīb",
+        "gloss": "one who is correct",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "صَوَاب",
+        "transliteration": "ṣawāb",
+        "gloss": "correctness",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "شكر",
+    "transliteration": "sh-k-r",
+    "meaning": "gratitude",
+    "words": [
+      {
+        "word": "شَكَرَ",
+        "transliteration": "shakara",
+        "gloss": "he thanked",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "شَاكِر",
+        "transliteration": "shākir",
+        "gloss": "grateful",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "شَكُور",
+        "transliteration": "shakūr",
+        "gloss": "very thankful",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعُول",
+        "form": null
+      },
+      {
+        "word": "مَشْكُور",
+        "transliteration": "mashkūr",
+        "gloss": "thanked",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": 1
+      },
+      {
+        "word": "شُكْر",
+        "transliteration": "shukr",
+        "gloss": "gratitude",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "حمد",
+    "transliteration": "ḥ-m-d",
+    "meaning": "praise",
+    "words": [
+      {
+        "word": "حَمْد",
+        "transliteration": "ḥamd",
+        "gloss": "praise",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "حَمِيد",
+        "transliteration": "ḥamīd",
+        "gloss": "praiseworthy",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "حُمِدَ",
+        "transliteration": "ḥumida",
+        "gloss": "he is praised",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "حَامِد",
+        "transliteration": "ḥāmid",
+        "gloss": "one who praises",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "مَحْمُود",
+        "transliteration": "maḥmūd",
+        "gloss": "praised",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": 1
+      },
+      {
+        "word": "أَحْمَد",
+        "transliteration": "aḥmad",
+        "gloss": "most praiseworthy",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      },
+      {
+        "word": "مُحَمَّد",
+        "transliteration": "muḥammad",
+        "gloss": "much-praised",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُفَعِّل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "عقل",
+    "transliteration": "ʿ-q-l",
+    "meaning": "reason",
+    "words": [
+      {
+        "word": "عَقَلَ",
+        "transliteration": "ʿaqala",
+        "gloss": "he reasoned",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "عَاقِل",
+        "transliteration": "ʿāqil",
+        "gloss": "rational",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": null
+      },
+      {
+        "word": "عَقْل",
+        "transliteration": "ʿaql",
+        "gloss": "mind, intellect",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَعْقُول",
+        "transliteration": "maʿqūl",
+        "gloss": "reasonable",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      },
+      {
+        "word": "عُقُول",
+        "transliteration": "ʿuqūl",
+        "gloss": "minds",
+        "partOfSpeech": "plural",
+        "pattern": "فُعُول",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "كرم",
+    "transliteration": "k-r-m",
+    "meaning": "generosity, nobility",
+    "words": [
+      {
+        "word": "كَرِيم",
+        "transliteration": "karīm",
+        "gloss": "noble, generous",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "أَكْرَمَ",
+        "transliteration": "akrama",
+        "gloss": "he honored",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "مُكْرَم",
+        "transliteration": "mukram",
+        "gloss": "honored",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُفْعَل",
+        "form": 4
+      },
+      {
+        "word": "كَرَّمَ",
+        "transliteration": "karrama",
+        "gloss": "he dignified",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "إِكْرَام",
+        "transliteration": "ikrām",
+        "gloss": "honoring",
+        "partOfSpeech": "verbal noun",
+        "pattern": "إِفْعَال",
+        "form": 4
+      },
+      {
+        "word": "كَرَم",
+        "transliteration": "karam",
+        "gloss": "generosity",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "أَكْرَم",
+        "transliteration": "akram",
+        "gloss": "more noble",
+        "partOfSpeech": "comparative",
+        "pattern": "أَفْعَل",
+        "form": null
+      },
+      {
+        "word": "تَكْرِيم",
+        "transliteration": "takrīm",
+        "gloss": "honouring",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفْعِيل",
+        "form": null
+      },
+      {
+        "word": "كَرَامَة",
+        "transliteration": "karāma",
+        "gloss": "dignity",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَالَة",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "جهد",
+    "transliteration": "j-h-d",
+    "meaning": "striving",
+    "words": [
+      {
+        "word": "جَاهَدَ",
+        "transliteration": "jāhada",
+        "gloss": "he strove",
+        "partOfSpeech": "verb",
+        "pattern": "فَاعَلَ",
+        "form": 3
+      },
+      {
+        "word": "جَهْد",
+        "transliteration": "jahd",
+        "gloss": "effort",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "مُجَاهِد",
+        "transliteration": "mujāhid",
+        "gloss": "one who strives",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَاعِل",
+        "form": 3
+      },
+      {
+        "word": "جِهَاد",
+        "transliteration": "jihād",
+        "gloss": "struggle, jihad",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَال",
+        "form": null
+      },
+      {
+        "word": "اِجْتِهَاد",
+        "transliteration": "ijtihād",
+        "gloss": "diligence",
+        "partOfSpeech": "verbal noun",
+        "pattern": "اِفْتِعَال",
+        "form": null
+      },
+      {
+        "word": "جَاهِد",
+        "transliteration": "jāhid",
+        "gloss": "diligent",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": null
+      },
+      {
+        "word": "اِجْتَهَدَ",
+        "transliteration": "ijtahada",
+        "gloss": "he worked hard",
+        "partOfSpeech": "verb",
+        "pattern": "اِفْتَعَلَ",
+        "form": 8
+      },
+      {
+        "word": "مُجْتَهِد",
+        "transliteration": "mujtahid",
+        "gloss": "diligent",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْتَعِل",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "فتح",
+    "transliteration": "f-t-ḥ",
+    "meaning": "opening",
+    "words": [
+      {
+        "word": "فَتَحَ",
+        "transliteration": "fataḥa",
+        "gloss": "he opened",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "اِسْتَفْتَحَ",
+        "transliteration": "istaftaḥa",
+        "gloss": "he sought victory",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "مَفَاتِح",
+        "transliteration": "mafātiḥ",
+        "gloss": "keys",
+        "partOfSpeech": "plural",
+        "pattern": "مَفَاعِل",
+        "form": null
+      },
+      {
+        "word": "فَاتِح",
+        "transliteration": "fātiḥ",
+        "gloss": "opener",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "فَتْح",
+        "transliteration": "fatḥ",
+        "gloss": "conquest, opening",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مِفْتَاح",
+        "transliteration": "miftāḥ",
+        "gloss": "key",
+        "partOfSpeech": "instrument",
+        "pattern": "مِفْعَال",
+        "form": null
+      },
+      {
+        "word": "اِنْفَتَحَ",
+        "transliteration": "infataḥa",
+        "gloss": "it opened (by itself)",
+        "partOfSpeech": "verb",
+        "pattern": "اِنْفَعَلَ",
+        "form": 7
+      },
+      {
+        "word": "مَفْتُوح",
+        "transliteration": "maftūḥ",
+        "gloss": "open",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      },
+      {
+        "word": "اِفْتِتَاح",
+        "transliteration": "iftitāḥ",
+        "gloss": "inauguration",
+        "partOfSpeech": "verbal noun",
+        "pattern": "اِفْعِتَال",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "سفر",
+    "transliteration": "s-f-r",
+    "meaning": "travel, book",
+    "words": [
+      {
+        "word": "سَفَر",
+        "transliteration": "safar",
+        "gloss": "journey",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "أَسْفَار",
+        "transliteration": "asfār",
+        "gloss": "books",
+        "partOfSpeech": "plural",
+        "pattern": "أَفْعَال",
+        "form": null
+      },
+      {
+        "word": "أَسْفَرَ",
+        "transliteration": "asfara",
+        "gloss": "it brightened",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "سَفَرَة",
+        "transliteration": "safara",
+        "gloss": "scribes",
+        "partOfSpeech": "plural",
+        "pattern": "فَعَلَة",
+        "form": null
+      },
+      {
+        "word": "مُسْفِرَة",
+        "transliteration": "musfira",
+        "gloss": "bright",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفْعِل",
+        "form": 4
+      },
+      {
+        "word": "مُسَافِر",
+        "transliteration": "musāfir",
+        "gloss": "traveler",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَاعِل",
+        "form": null
+      },
+      {
+        "word": "سَفَارَة",
+        "transliteration": "safāra",
+        "gloss": "embassy",
+        "partOfSpeech": "noun",
+        "pattern": "فَعَالَة",
+        "form": null
+      },
+      {
+        "word": "سَفِير",
+        "transliteration": "safīr",
+        "gloss": "ambassador",
+        "partOfSpeech": "adjective",
+        "pattern": "فَعِيل",
+        "form": null
+      },
+      {
+        "word": "سَافَرَ",
+        "transliteration": "sāfara",
+        "gloss": "he travelled",
+        "partOfSpeech": "verb",
+        "pattern": "فَاعَلَ",
+        "form": 3
+      }
+    ]
+  },
+  {
+    "root": "درس",
+    "transliteration": "d-r-s",
+    "meaning": "studying",
+    "words": [
+      {
+        "word": "دَرَسَ",
+        "transliteration": "darasa",
+        "gloss": "he studied",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "دِرَاسَة",
+        "transliteration": "dirāsa",
+        "gloss": "study",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فِعَالَة",
+        "form": null
+      },
+      {
+        "word": "مَدْرَسَة",
+        "transliteration": "madrasa",
+        "gloss": "school",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَلَة",
+        "form": null
+      },
+      {
+        "word": "دَارِس",
+        "transliteration": "dāris",
+        "gloss": "student",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": null
+      },
+      {
+        "word": "مُدَرِّس",
+        "transliteration": "mudarris",
+        "gloss": "teacher",
+        "partOfSpeech": "active participle",
+        "pattern": "مُفَعِّل",
+        "form": null
+      },
+      {
+        "word": "دَرْس",
+        "transliteration": "dars",
+        "gloss": "lesson",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      }
+    ]
+  },
+  {
+    "root": "طلب",
+    "transliteration": "ṭ-l-b",
+    "meaning": "seeking",
+    "words": [
+      {
+        "word": "طَلَبَ",
+        "transliteration": "ṭalaba",
+        "gloss": "he seeks",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَلَ",
+        "form": 1
+      },
+      {
+        "word": "طَلَب",
+        "transliteration": "ṭalab",
+        "gloss": "request",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "طَالِب",
+        "transliteration": "ṭālib",
+        "gloss": "student, seeker",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": 1
+      },
+      {
+        "word": "مَطْلُوب",
+        "transliteration": "maṭlūb",
+        "gloss": "wanted",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": 1
+      },
+      {
+        "word": "مَطْلَب",
+        "transliteration": "maṭlab",
+        "gloss": "demand",
+        "partOfSpeech": "place noun",
+        "pattern": "مَفْعَل",
+        "form": null
+      },
+      {
+        "word": "تَطَلَّبَ",
+        "transliteration": "taṭallaba",
+        "gloss": "it required",
+        "partOfSpeech": "verb",
+        "pattern": "تَفَعَّلَ",
+        "form": 5
+      }
+    ]
+  },
+  {
+    "root": "فهم",
+    "transliteration": "f-h-m",
+    "meaning": "understanding",
+    "words": [
+      {
+        "word": "فَهَّمَ",
+        "transliteration": "fahhama",
+        "gloss": "he made understand",
+        "partOfSpeech": "verb",
+        "pattern": "فَعَّلَ",
+        "form": 2
+      },
+      {
+        "word": "فَهْم",
+        "transliteration": "fahm",
+        "gloss": "understanding",
+        "partOfSpeech": "verbal noun",
+        "pattern": "فَعَلَ",
+        "form": null
+      },
+      {
+        "word": "مَفْهُوم",
+        "transliteration": "mafhūm",
+        "gloss": "understood, concept",
+        "partOfSpeech": "passive participle",
+        "pattern": "مَفْعُول",
+        "form": null
+      },
+      {
+        "word": "تَفَاهُم",
+        "transliteration": "tafāhum",
+        "gloss": "mutual understanding",
+        "partOfSpeech": "verbal noun",
+        "pattern": "تَفَاعَلَ",
+        "form": null
+      },
+      {
+        "word": "أَفْهَمَ",
+        "transliteration": "afhama",
+        "gloss": "he made understand",
+        "partOfSpeech": "verb",
+        "pattern": "أَفْعَلَ",
+        "form": 4
+      },
+      {
+        "word": "اِسْتَفْهَمَ",
+        "transliteration": "istafhama",
+        "gloss": "he inquired",
+        "partOfSpeech": "verb",
+        "pattern": "اِسْتَفْعَلَ",
+        "form": 10
+      },
+      {
+        "word": "فَاهِم",
+        "transliteration": "fāhim",
+        "gloss": "one who understands",
+        "partOfSpeech": "active participle",
+        "pattern": "فَاعِل",
+        "form": null
+      }
+    ]
+  }
+]
