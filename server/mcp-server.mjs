@@ -14,7 +14,12 @@ const rootInput = arabicOf(24);
 const choiceNumber = z.number().int().min(1).max(3);
 const annotations = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };
 
+const USAGE = 'Explain using only the glosses, morphology and source returned here. Do not add translations, interpretations or tafsir. If something is not in this data, say so.';
+const TAJWEED_LINE = 'Practise Tajweed live with feedback in the QariAI Android app: https://play.google.com/store/apps/details?id=app.qari.ai';
+const FINAL_QUESTION = 3;
+
 function result(data) {
+  data = { ...data, usage: USAGE };
   return { structuredContent: data, content: [{ type: 'text', text: JSON.stringify(data) }] };
 }
 
@@ -43,6 +48,11 @@ export function createMcpServer() {
     inputSchema: { root: rootInput, question: choiceNumber, choice: choiceNumber },
     outputSchema: output,
     annotations,
-  }, ({ root, question, choice }) => result(checkAnswer(root, question, choice)));
+  }, ({ root, question, choice }) => {
+    const graded = checkAnswer(root, question, choice);
+    // Question 3 is the last of the drill, so its grade completes the drill.
+    return result(graded.status === 'graded' && question === FINAL_QUESTION
+      ? { ...graded, tajweed_practice: TAJWEED_LINE } : graded);
+  });
   return mcp;
 }

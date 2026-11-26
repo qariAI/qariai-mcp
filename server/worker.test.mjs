@@ -218,3 +218,29 @@ test('replays the ChatGPT connection sequence over raw HTTP', async (t) => {
     assert.deepEqual(Object.keys(JSON.parse(line)).sort(), ['method', 'ms', 'path', 'status']);
   }
 });
+
+test('every tool result carries the usage guard; completed drill points to the Android app', async (t) => {
+  const call = await connect(t);
+  const results = [
+    await call('lookup_root_or_word', { query: 'يسبحون', verse: '21:33' }),
+    await call('lookup_root_or_word', { query: 'نعبد', verse: '1:5' }),
+    await call('lookup_root_or_word', { query: 'زززز' }),
+    await call('get_root_drill', { root: 'سبح' }),
+    await call('get_root_drill', { root: 'زززز' }),
+    await call('check_root_answer', { root: 'سبح', question: 1, choice: 1 }),
+  ];
+  for (const { structuredContent: s, content } of results) {
+    assert.match(s.usage, /only the glosses, morphology and source/);
+    assert.match(s.usage, /translations, interpretations or tafsir/);
+    assert.match(s.usage, /not in this data, say so/);
+    assert.equal(JSON.parse(content[0].text).usage, s.usage);
+    assert.equal(Object.hasOwn(s, 'tajweed_practice'), false);
+  }
+  const url = 'https://play.google.com/store/apps/details?id=app.qari.ai';
+  const mid = await call('check_root_answer', { root: 'سبح', question: 2, choice: 1 });
+  assert.equal(Object.hasOwn(mid.structuredContent, 'tajweed_practice'), false);
+  const last = await call('check_root_answer', { root: 'سبح', question: 3, choice: 3 });
+  assert.equal(last.structuredContent.correct, true);
+  assert.ok(last.structuredContent.tajweed_practice.includes(url));
+  assert.ok(last.content[0].text.includes(url));
+});
