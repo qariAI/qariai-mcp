@@ -5,9 +5,12 @@ import test from 'node:test';
 
 const plugin = new URL('../plugin/', import.meta.url);
 const manifest = JSON.parse(readFileSync(new URL('plugin.json', plugin), 'utf8'));
-const ui = manifest.extensions['com.openai.interface'];
+const ui = manifest.extensions?.['com.openai']?.interface;
 
 test('plugin.json meets the OpenAI listing limits', () => {
+  assert.equal(manifest.name, 'qariai-quranic-arabic');
+  assert.equal(Object.hasOwn(manifest.extensions, 'com.openai.interface'), false, 'must not be a dotted key');
+  assert.equal(typeof manifest.extensions?.['com.openai']?.interface, 'object', 'extensions["com.openai"].interface is missing');
   assert.equal(manifest.version, '0.4.0');
   assert.ok(ui.displayName.length <= 30);
   assert.ok(ui.shortDescription.length <= 30, `short description is ${ui.shortDescription.length}`);
@@ -16,9 +19,10 @@ test('plugin.json meets the OpenAI listing limits', () => {
   for (const prompt of ui.defaultPrompt) assert.ok([...prompt].length <= 128, prompt);
   for (const key of ['websiteURL', 'supportURL', 'privacyPolicyURL', 'termsOfServiceURL']) {
     assert.ok(ui[key].length <= 1024);
-    assert.equal(new URL(ui[key]).protocol, 'https:', key);
+    assert.ok(ui[key].startsWith('https://qariai.app/arabic-roots/'), key);
   }
   assert.deepEqual(ui.capabilities, ['Read']);
+  for (const key of ['displayName', 'shortDescription', 'longDescription', 'category']) assert.ok(ui[key], key);
   assert.equal(ui.developerName, 'Qaf Studio');
   assert.match(ui.brandColor, /^#[0-9A-Fa-f]{6}$/);
   for (const key of ['logo', 'composerIcon']) {
