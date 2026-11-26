@@ -2,8 +2,10 @@
 
 Deploy a dedicated public, read-only Worker named qariai-roots-mcp. Use
 https://mcp.qariai.app/mcp as the permanent Streamable HTTP endpoint.
-The existing Node runner is the local test harness. A Worker entry point
-still needs to be implemented and tested before any deployment.
+The Worker entry point (server/worker.ts, server/wrangler.toml) is implemented and
+tested locally; it uses the MCP SDK's web-standard Streamable HTTP transport
+(stateless, JSON responses) instead of the `agents` package. Deployment steps are in
+[DEPLOY.md](DEPLOY.md). The existing Node runner remains as a local harness.
 
 ## Build and stage
 

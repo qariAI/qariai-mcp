@@ -1,0 +1,147 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { Client } from '@modelcontextprotocol/sdk/client/index.js';
+import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
+import worker from './worker.ts';
+
+const BASE = 'https://mcp.test';
+const env = { BUILD_VERSION: '9.9.9', ALLOWED_ORIGINS: 'https://chatgpt.com,https://chat.openai.com' };
+const hit = (path, init, e = env) => worker.fetch(new Request(BASE + path, init), e);
+
+async function connect(t) {
+  const client = new Client({ name: 'worker-test', version: '1.0.0' });
+  const transport = new StreamableHTTPClientTransport(new URL(`${BASE}/mcp`), {
+    fetch: (input, init) => worker.fetch(new Request(input, init), env),
+  });
+  t.after(() => client.close());
+  await client.connect(transport);
+  return (name, args) => client.callTool({ name, arguments: args });
+}
+
+test('GET /health returns status and version; unknown routes 404', async () => {
+  const res = await hit('/health');
+  assert.equal(res.status, 200);
+  assert.deepEqual(await res.json(), { status: 'ok', version: '9.9.9' });
+  assert.equal((await hit('/nope')).status, 404);
+  assert.equal((await hit('/.well-known/openai-apps-challenge')).status, 404);
+  const challenge = await hit('/.well-known/openai-apps-challenge', {}, { ...env, OPENAI_APPS_CHALLENGE: 'tok123' });
+  assert.equal(await challenge.text(), 'tok123');
+});
+
+test('tools/list exposes three tools with read-only annotations', async (t) => {
+  const client = new Client({ name: 'worker-test', version: '1.0.0' });
+  await client.connect(new StreamableHTTPClientTransport(new URL(`${BASE}/mcp`), {
+    fetch: (i, init) => worker.fetch(new Request(i, init), env),
+  }));
+  t.after(() => client.close());
+  const { tools } = await client.listTools();
+  assert.deepEqual(tools.map((x) => x.name).sort(), ['check_root_answer', 'get_root_drill', 'lookup_root_or_word']);
+  for (const tool of tools) {
+    assert.equal(tool.annotations.readOnlyHint, true);
+    assert.equal(tool.annotations.destructiveHint, false);
+    assert.equal(tool.annotations.openWorldHint, false);
+  }
+});
+
+test('21:33 lookup returns the verified token', async (t) => {
+  const call = await connect(t);
+  const { structuredContent: r } = await call('lookup_root_or_word', { query: 'يسبحون', verse: '21:33' });
+  assert.equal(r.status, 'verse_token');
+  assert.equal(r.token.root, 'سبح');
+  assert.equal(r.token.verse, '21:33');
+});
+
+test('pending verse 1:5 is withheld with the word-only offer', async (t) => {
+  const call = await connect(t);
+  const { structuredContent: r } = await call('lookup_root_or_word', { query: 'نَعْبُدُ', verse: '1:5' });
+  assert.equal(r.status, 'verse_not_covered');
+  assert.equal(Object.hasOwn(r, 'token'), false);
+  assert.match(r.message, /vocabulary catalog without the verse reference/);
+});
+
+test('conflicting vowel mark returns vocalization_mismatch', async (t) => {
+  const call = await connect(t);
+  const { structuredContent: r } = await call('lookup_root_or_word', { query: 'يُسْبَحُونَ', verse: '21:33' });
+  assert.equal(r.status, 'vocalization_mismatch');
+  assert.equal(Object.hasOwn(r, 'token'), false);
+});
+
+test('full three-question drill, correct and wrong grading', async (t) => {
+  const call = await connect(t);
+  const { structuredContent: drill } = await call('get_root_drill', { root: 'سبح' });
+  assert.equal(drill.status, 'ready');
+  assert.equal(drill.questions.length, 3);
+  for (const q of drill.questions) {
+    assert.equal(q.choices.length, 3);
+    assert.equal(Object.hasOwn(q, 'correct'), false);
+    const grades = [];
+    for (let choice = 1; choice <= 3; choice++) {
+      grades.push((await call('check_root_answer', { root: 'سبح', question: q.number, choice })).structuredContent);
+    }
+    assert.equal(grades.filter((g) => g.correct).length, 1);
+    assert.equal(grades.filter((g) => !g.correct).length, 2);
+    const right = grades.find((g) => g.correct);
+    assert.ok(q.choices.includes(right.answer));
+    assert.ok(grades.every((g) => g.answer === right.answer));
+  }
+  const bad = await call('check_root_answer', { root: 'سبح', question: 8, choice: 1 });
+  assert.equal(bad.isError, true);
+});
+
+test('CORS: allowlisted origin, rejected origin, no origin, preflight, stateless GET', async () => {
+  const body = JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/list' });
+  const headers = { 'Content-Type': 'application/json', Accept: 'application/json, text/event-stream' };
+
+  const pre = await hit('/mcp', { method: 'OPTIONS', headers: {
+    Origin: 'https://chatgpt.com', 'Access-Control-Request-Method': 'POST',
+    'Access-Control-Request-Headers': 'content-type,mcp-protocol-version' } });
+  assert.equal(pre.status, 204);
+  assert.equal(pre.headers.get('Access-Control-Allow-Origin'), 'https://chatgpt.com');
+  assert.match(pre.headers.get('Vary'), /Origin/);
+  assert.match(pre.headers.get('Access-Control-Allow-Headers'), /MCP-Protocol-Version/i);
+  assert.equal(pre.headers.get('Access-Control-Allow-Credentials'), null);
+
+  const ok = await hit('/mcp', { method: 'POST', headers: { ...headers, Origin: 'https://chat.openai.com' }, body });
+  assert.equal(ok.status, 200);
+  assert.equal(ok.headers.get('Access-Control-Allow-Origin'), 'https://chat.openai.com');
+  assert.equal(ok.headers.get('Cache-Control'), 'no-store');
+
+  const bad = await hit('/mcp', { method: 'POST', headers: { ...headers, Origin: 'https://evil.example' }, body });
+  assert.equal(bad.status, 403);
+  assert.equal(bad.headers.get('Access-Control-Allow-Origin'), null);
+  const badPre = await hit('/mcp', { method: 'OPTIONS', headers: { Origin: 'https://evil.example' } });
+  assert.equal(badPre.status, 403);
+
+  const none = await hit('/mcp', { method: 'POST', headers, body });
+  assert.equal(none.status, 200);
+  assert.equal(none.headers.get('Access-Control-Allow-Origin'), null);
+
+  const get = await hit('/mcp', { method: 'GET', headers: { Accept: 'text/event-stream' } });
+  assert.equal(get.status, 405);
+});
+
+test('logs contain only method, path, status and timing (no bodies, inputs or query)', async (t) => {
+  const lines = [];
+  for (const level of ['log', 'info', 'warn', 'error', 'debug']) {
+    t.mock.method(console, level, (...args) => lines.push(args.map(String).join(' ')));
+  }
+  const secretQuery = 'سِرّ-QUERY-MARKER';
+  const secretVerse = '77:77';
+  const body = JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call',
+    params: { name: 'lookup_root_or_word', arguments: { query: secretQuery, verse: secretVerse } } });
+  const headers = { 'Content-Type': 'application/json', Accept: 'application/json, text/event-stream' };
+  await hit('/mcp?token=URL-SECRET', { method: 'POST', headers, body });
+  await hit('/mcp', { method: 'POST', headers, body: '{not json BODY-MARKER' });
+  await hit('/health?x=URL-SECRET');
+  assert.equal(lines.length, 3);
+  const dump = lines.join('\n');
+  for (const marker of ['QUERY-MARKER', 'سِرّ', secretVerse, 'BODY-MARKER', 'URL-SECRET', 'lookup_root_or_word', 'tools/call']) {
+    assert.equal(dump.includes(marker), false, marker);
+  }
+  for (const line of lines) {
+    const entry = JSON.parse(line);
+    assert.deepEqual(Object.keys(entry).sort(), ['method', 'ms', 'path', 'status']);
+    assert.equal(typeof entry.ms, 'number');
+  }
+  assert.deepEqual(lines.map((l) => JSON.parse(l).path), ['/mcp', '/mcp', '/health']);
+});

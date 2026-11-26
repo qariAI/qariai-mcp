@@ -47,8 +47,9 @@ store answers. Live Tajweed feedback is linked to the QariAI Android app.
 
 ## Cloudflare deployment plan
 
-See [CLOUDFLARE-DEPLOYMENT.md](CLOUDFLARE-DEPLOYMENT.md) for the planned
-Worker adapter, domain, CORS and Inspector checks.
+See [CLOUDFLARE-DEPLOYMENT.md](CLOUDFLARE-DEPLOYMENT.md) for the design and
+[DEPLOY.md](DEPLOY.md) for the exact PowerShell deployment commands. The Worker
+entry is `server/worker.ts`; `npm test` exercises it locally.
 
 ## Node deployment and directory test
 
