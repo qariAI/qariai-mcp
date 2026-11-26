@@ -60,3 +60,14 @@ test('submission ZIP has manifest, mcp.json, skills and assets at the top level'
     'import sys,zipfile;sys.stdout.write(zipfile.ZipFile(sys.argv[1]).read("plugin.json").decode())', zip.pathname]));
   assert.deepEqual(inZip, manifest);
 });
+
+test('skill tells the model to end the drill with final_message, in source and ZIP', () => {
+  const rel = 'skills/quranic-arabic/SKILL.md';
+  const src = readFileSync(new URL(rel, plugin), 'utf8');
+  assert.match(src, /end the reply with the\s+result's final_message exactly as written/);
+  assert.ok(src.includes('https://play.google.com/store/apps/details?id=app.qari.ai'));
+  const zip = new URL('../qariai-plugin-submission.zip', import.meta.url);
+  const inZip = execFileSync('python3', ['-c',
+    'import sys,zipfile;sys.stdout.write(zipfile.ZipFile(sys.argv[1]).read(sys.argv[2]).decode())', zip.pathname, rel]).toString();
+  assert.equal(inZip, src, 'ZIP SKILL.md is stale; run scripts/build-zip.py');
+});

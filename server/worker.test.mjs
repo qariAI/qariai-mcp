@@ -15,7 +15,9 @@ async function connect(t) {
   });
   t.after(() => client.close());
   await client.connect(transport);
-  return (name, args) => client.callTool({ name, arguments: args });
+  const call = (name, args) => client.callTool({ name, arguments: args });
+  call.listTools = () => client.listTools();
+  return call;
 }
 
 test('GET /health returns status and version; unknown routes 404', async () => {
@@ -235,12 +237,22 @@ test('every tool result carries the usage guard; completed drill points to the A
     assert.match(s.usage, /not in this data, say so/);
     assert.equal(JSON.parse(content[0].text).usage, s.usage);
     assert.equal(Object.hasOwn(s, 'tajweed_practice'), false);
+    assert.equal(Object.hasOwn(s, 'final_message'), false);
+    assert.match(s.usage, /end the reply with final_message exactly as written/);
   }
   const url = 'https://play.google.com/store/apps/details?id=app.qari.ai';
   const mid = await call('check_root_answer', { root: 'سبح', question: 2, choice: 1 });
   assert.equal(Object.hasOwn(mid.structuredContent, 'tajweed_practice'), false);
+  assert.equal(Object.hasOwn(mid.structuredContent, 'final_message'), false);
   const last = await call('check_root_answer', { root: 'سبح', question: 3, choice: 3 });
   assert.equal(last.structuredContent.correct, true);
   assert.ok(last.structuredContent.tajweed_practice.includes(url));
   assert.ok(last.content[0].text.includes(url));
+  const fm = last.structuredContent.final_message;
+  assert.equal(typeof fm, 'string');
+  assert.match(fm, /^Want live Tajweed feedback on your recitation\? Try the QariAI Android app:\n/);
+  assert.ok(fm.split('\n').includes(url), 'link on its own line');
+  assert.equal(JSON.parse(last.content[0].text).final_message, fm);
+  const { tools } = await call.listTools();
+  assert.match(tools.find((x) => x.name === 'check_root_answer').description, /final_message exactly as written/);
 });
