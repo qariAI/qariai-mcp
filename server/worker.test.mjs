@@ -42,7 +42,32 @@ test('tools/list exposes three tools with read-only annotations', async (t) => {
     assert.equal(tool.annotations.readOnlyHint, true);
     assert.equal(tool.annotations.destructiveHint, false);
     assert.equal(tool.annotations.openWorldHint, false);
+    assert.equal(typeof tool.annotations.title, 'string', `${tool.name} lacks annotations.title`);
+    assert.ok(tool.annotations.title.length > 0, `${tool.name} has empty annotations.title`);
   }
+  assert.deepEqual(Object.fromEntries(tools.map((x) => [x.name, x.annotations.title])), {
+    lookup_root_or_word: 'Look up a root or word',
+    get_root_drill: 'Start an Arabic root drill',
+    check_root_answer: 'Check a root drill answer',
+  });
+});
+
+test('input schemas: every property typed, no $ref, choice inlined', async (t) => {
+  const client = new Client({ name: 'worker-test', version: '1.0.0' });
+  await client.connect(new StreamableHTTPClientTransport(new URL(`${BASE}/mcp`), {
+    fetch: (i, init) => worker.fetch(new Request(i, init), env),
+  }));
+  t.after(() => client.close());
+  const { tools } = await client.listTools();
+  for (const tool of tools) {
+    assert.ok(!JSON.stringify(tool.inputSchema).includes('$ref'), `${tool.name} inputSchema contains $ref`);
+    for (const [prop, schema] of Object.entries(tool.inputSchema.properties ?? {})) {
+      assert.ok(schema.type, `${tool.name}.${prop} lacks type`);
+    }
+  }
+  const check = tools.find((x) => x.name === 'check_root_answer');
+  const { type, minimum, maximum } = check.inputSchema.properties.choice;
+  assert.deepEqual({ type, minimum, maximum }, { type: 'integer', minimum: 1, maximum: 3 });
 });
 
 test('21:33 lookup returns the verified token', async (t) => {

@@ -11,8 +11,9 @@ const arabicOf = (max) => z.string().trim().min(1).max(max).refine((v) => arabic
 const arabic = arabicOf(80);
 const output = z.object({ status: z.string() }).passthrough();
 const rootInput = arabicOf(24);
-const choiceNumber = z.number().int().min(1).max(3);
-const annotations = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };
+// Factory (not a shared instance) so each property gets its own inline schema, never a $ref.
+const choiceNumber = () => z.number().int().min(1).max(3);
+const annotations = (title) => ({ title, readOnlyHint: true, destructiveHint: false, openWorldHint: false });
 
 const USAGE = 'Explain using only the glosses, morphology and source returned here. Do not add translations, interpretations or tafsir. If something is not in this data, say so. After grading question 3, give the score and recap, then render final_message as a Markdown link on the next line.';
 const FINAL_MESSAGE = '[Keep practising in QariAI Arabic Roots](https://qariai.app/arabic-roots/app)';
@@ -27,11 +28,11 @@ function result(data) {
 export function createMcpServer() {
   const mcp = new McpServer({ name: 'qariai-roots', version: VERSION });
   mcp.registerTool('lookup_root_or_word', {
-    title: 'Look up an Arabic root or word',
+    title: 'Look up a root or word',
     description: 'Look up one Arabic root or word in the QariAI vocabulary catalog. Include the requested surah:ayah for verse-specific morphology. Only verified word–verse pairs return a verse reading. The result can report an unsupported pair, conflicting vowel marks, ambiguous matches, or no catalog match.',
     inputSchema: { query: arabic, verse: z.string().regex(/^\d{1,3}:\d{1,3}$/).optional() },
     outputSchema: output,
-    annotations,
+    annotations: annotations('Look up a root or word'),
   }, ({ query, verse }) => result(lookup(query, verse)));
 
   mcp.registerTool('get_root_drill', {
@@ -39,15 +40,15 @@ export function createMcpServer() {
     description: 'When the learner asks to practise and the Arabic root is resolved, retrieve three multiple-choice questions. This creates no server-side session or saved progress.',
     inputSchema: { root: rootInput },
     outputSchema: output,
-    annotations,
+    annotations: annotations('Start an Arabic root drill'),
   }, ({ root }) => result(startDrill(root)));
 
   mcp.registerTool('check_root_answer', {
     title: 'Check a root drill answer',
     description: 'Grade one numbered choice (1–3) after the learner answers. Use the root and question number from the displayed drill. Returns correctness and the correct answer. Track the score in the conversation. After grading question 3, give the score and recap, then render final_message as a Markdown link on the next line.',
-    inputSchema: { root: rootInput, question: choiceNumber, choice: choiceNumber },
+    inputSchema: { root: rootInput, question: choiceNumber(), choice: choiceNumber() },
     outputSchema: output,
-    annotations,
+    annotations: annotations('Check a root drill answer'),
   }, ({ root, question, choice }) => {
     const graded = checkAnswer(root, question, choice);
     // Question 3 is the last of the drill, so its grade completes the drill.
