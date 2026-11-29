@@ -33,7 +33,7 @@ test('MCP client can discover tools, look up a verse token and complete a drill'
   await client.connect(new StreamableHTTPClientTransport(url));
   const { tools } = await client.listTools();
   assert.deepEqual(tools.map(({ name }) => name).sort(),
-    ['check_root_answer', 'get_root_drill', 'lookup_root_or_word']);
+    ['check_root_answer', 'find_verses_by_root', 'get_root_drill', 'get_verse_morphology', 'lookup_root_or_word']);
   for (const tool of tools) {
     assert.equal(tool.annotations.readOnlyHint, true);
     assert.equal(tool.annotations.destructiveHint, false);

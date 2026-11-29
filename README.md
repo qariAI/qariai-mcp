@@ -15,8 +15,19 @@ npm test
 npm start
 ```
 
-The tools are `lookup_root_or_word`, `get_root_drill` and
-`check_root_answer`. All are read-only and operate on the bundled catalog.
+The tools are `lookup_root_or_word`, `get_root_drill`, `check_root_answer`,
+`get_verse_morphology` and `find_verses_by_root`. All are read-only and operate on
+bundled data.
+
+## Quranic Arabic Corpus data
+
+`server/corpus-morphology.json` is derived from the Quranic Arabic Corpus
+morphology v0.4 (Kais Dukes, http://corpus.quran.com, GNU General Public License).
+It holds annotation only (tag, part of speech, lemma, root, features) for all 6,236
+verses; the Tanzil Quran text is not copied. This derived data file is released under
+the GPL; the corpus copyright notice is kept in its `meta.notice`. Rebuild it with
+`node scripts/build-corpus.mjs <quranic-corpus-morphology-0.4.txt>`. Tool output
+carries the corpus credit and link.
 
 The MCP endpoint is http://127.0.0.1:3000/mcp and the health endpoint is
 http://127.0.0.1:3000/health. The tests exercise an actual MCP client connection,

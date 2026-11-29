@@ -1,6 +1,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import { lookup, startDrill, checkAnswer } from './learning.mjs';
+import { verseMorphology, versesByRoot } from './corpus.mjs';
 
 export const VERSION = '0.3.0';
 
@@ -55,5 +56,21 @@ export function createMcpServer() {
     return result(graded.status === 'graded' && question === FINAL_QUESTION
       ? { ...graded, final_message: FINAL_MESSAGE } : graded);
   });
+
+  mcp.registerTool('get_verse_morphology', {
+    title: 'Get verse morphology',
+    description: 'Return the word-by-word morphology of one Quran verse from the Quranic Arabic Corpus: for every word, its segments with tag, lemma, root and grammatical features. Contains no Quran text and no translation. Cite the corpus credit in the result.',
+    inputSchema: { surah: z.number().int().min(1).max(114), ayah: z.number().int().min(1).max(286) },
+    outputSchema: output,
+    annotations: annotations('Get verse morphology'),
+  }, ({ surah, ayah }) => result(verseMorphology(surah, ayah)));
+
+  mcp.registerTool('find_verses_by_root', {
+    title: 'Find verses by root',
+    description: 'List where an Arabic root occurs in the Quran according to the Quranic Arabic Corpus: total count, lemma breakdown and a page of occurrences (verse, word number, lemma, tag). Use next_offset to page. Contains no Quran text and no translation.',
+    inputSchema: { root: rootInput, limit: z.number().int().min(1).max(100).optional(), offset: z.number().int().min(0).optional() },
+    outputSchema: output,
+    annotations: annotations('Find verses by root'),
+  }, ({ root, limit, offset }) => result(versesByRoot(root, limit, offset)));
   return mcp;
 }

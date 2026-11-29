@@ -30,14 +30,14 @@ test('GET /health returns status and version; unknown routes 404', async () => {
   assert.equal(await challenge.text(), 'tok123');
 });
 
-test('tools/list exposes three tools with read-only annotations', async (t) => {
+test('tools/list exposes five tools with read-only annotations', async (t) => {
   const client = new Client({ name: 'worker-test', version: '1.0.0' });
   await client.connect(new StreamableHTTPClientTransport(new URL(`${BASE}/mcp`), {
     fetch: (i, init) => worker.fetch(new Request(i, init), env),
   }));
   t.after(() => client.close());
   const { tools } = await client.listTools();
-  assert.deepEqual(tools.map((x) => x.name).sort(), ['check_root_answer', 'get_root_drill', 'lookup_root_or_word']);
+  assert.deepEqual(tools.map((x) => x.name).sort(), ['check_root_answer', 'find_verses_by_root', 'get_root_drill', 'get_verse_morphology', 'lookup_root_or_word']);
   for (const tool of tools) {
     assert.equal(tool.annotations.readOnlyHint, true);
     assert.equal(tool.annotations.destructiveHint, false);
@@ -49,6 +49,8 @@ test('tools/list exposes three tools with read-only annotations', async (t) => {
     lookup_root_or_word: 'Look up a root or word',
     get_root_drill: 'Start an Arabic root drill',
     check_root_answer: 'Check a root drill answer',
+    get_verse_morphology: 'Get verse morphology',
+    find_verses_by_root: 'Find verses by root',
   });
 });
 
@@ -222,7 +224,7 @@ test('replays the ChatGPT connection sequence over raw HTTP', async (t) => {
   assert.equal(await initialized.text(), '');
 
   const list = await (await post({ jsonrpc: '2.0', id: 2, method: 'tools/list' }, v)).json();
-  assert.equal(list.result.tools.length, 3);
+  assert.equal(list.result.tools.length, 5);
   for (const tool of list.result.tools) {
     assert.equal(tool.inputSchema.type, 'object');
     assert.equal(tool.outputSchema.type, 'object');
@@ -278,4 +280,30 @@ test('every tool result carries the usage guard; completed drill points to Arabi
   assert.equal(wrong.structuredContent.final_message, expected);
   const { tools } = await call.listTools();
   assert.match(tools.find((x) => x.name === 'check_root_answer').description, /render final_message as a Markdown link on the next line/);
+});
+
+test('get_verse_morphology returns corpus words with roots, credit and no Quran text', async (t) => {
+  const call = await connect(t);
+  const { structuredContent: r } = await call('get_verse_morphology', { surah: 1, ayah: 1 });
+  assert.equal(r.status, 'ok');
+  assert.equal(r.word_count, 4);
+  assert.equal(r.words[1].segments[0].root, 'أله');
+  assert.match(r.credit, /Quranic Arabic Corpus/);
+  assert.equal(JSON.stringify(r).includes('"form"'), false);
+  const { structuredContent: bad } = await call('get_verse_morphology', { surah: 1, ayah: 8 });
+  assert.equal(bad.status, 'verse_not_found');
+});
+
+test('find_verses_by_root counts, folds hamza spellings and pages', async (t) => {
+  const call = await connect(t);
+  const { structuredContent: a } = await call('find_verses_by_root', { root: 'سبح', limit: 5 });
+  assert.equal(a.status, 'ok');
+  assert.equal(a.occurrences.length, 5);
+  assert.equal(a.next_offset, 5);
+  assert.ok(a.total_occurrences > 50);
+  const { structuredContent: b } = await call('find_verses_by_root', { root: 'امن' });
+  const { structuredContent: c } = await call('find_verses_by_root', { root: 'أمن' });
+  assert.equal(b.total_occurrences, c.total_occurrences);
+  const { structuredContent: none } = await call('find_verses_by_root', { root: 'ببب' });
+  assert.equal(none.status, 'root_not_found');
 });
