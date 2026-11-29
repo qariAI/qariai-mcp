@@ -8,7 +8,7 @@ Five read-only tools:
 - `find_verses_by_root`: returns how often a root occurs in the Quran, a lemma breakdown and where it appears.
 - `lookup_root_or_word`: looks up one Arabic root or word in the QariAI vocabulary catalog.
 - `get_root_drill`: returns three multiple-choice questions for a catalog root.
-- `check_root_answer`: grades one drill answer and returns the correct answer.
+- `check_root_answer`: grades one drill answer and returns whether it is correct, the correct answer, the running score (when `score_so_far` is given) and, after question 3, a `final_message` link to further QariAI material.
 
 Data notices: the corpus data (`server/corpus-morphology.json`) is covered by
 [server/CORPUS-NOTICE.md](server/CORPUS-NOTICE.md) (GNU GPL, with credit to the Quranic Arabic
@@ -30,7 +30,9 @@ npm test
 npm start
 ```
 
-All five tools are read-only and operate on bundled data.
+All five tools are read-only and operate on bundled data. Tool descriptions and responses are
+purely descriptive: each response carries a `scope_note` stating what its data is, and no field
+tells the assistant what to do.
 
 ## Quranic Arabic Corpus data
 

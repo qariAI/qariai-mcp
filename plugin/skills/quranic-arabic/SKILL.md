@@ -3,46 +3,32 @@ name: quranic-arabic
 description: Complete Quranic Arabic Corpus morphology for all 6,236 verses and root occurrence counts across the Quran, plus vocabulary lookup and root drills.
 ---
 
-Use get_verse_morphology and find_verses_by_root for questions about the grammar
-of a verse or how a root is used in the Quran. They give your AI assistant complete,
-verified Quranic Arabic Corpus morphology for all 6,236 verses (about 128,000
-segments), plus root occurrence counts across the whole Quran, which an assistant
-cannot reproduce reliably from memory. Lemmas and roots are derived from the
-corpus's Buckwalter source.
+QariAI Arabic Roots gives your AI assistant complete, verified Quranic Arabic Corpus
+morphology for all 6,236 verses (about 128,000 segments), plus root occurrence counts
+across the whole Quran, which an assistant cannot reproduce reliably from memory.
+Lemmas and roots are derived from the corpus's Buckwalter source. Every response
+carries a scope_note stating what its data is; the data contains no translations,
+interpretations or tafsir.
 
-Use QariAI's lookup_root_or_word tool for one Arabic root or word from the
-vocabulary catalog (139 roots, 799 headwords). Include the
-verse reference when the learner asks about a word in an ayah. If they give
-only a verse reference, ask which word they want to explore.
+Tools and what they return:
 
-Use the tool's returned roots, glosses, forms and references for explanations.
-For a verse token, use its contextual gloss, exact Arabic and source. Present
-root-family entries as related vocabulary. Preserve the displayed Arabic and
-its vowel marks. For an ambiguous result, offer only the returned analyses
-and ask for clarification. For a conflicting spelling or vowel marks, ask
-the learner to check their input. For no catalog match, state that the
-catalog has no match. Avoid inferred roots, meanings, verse readings and
-reconstructed ayah text.
+- get_verse_morphology (surah, ayah): every word of the verse with its segments (tag,
+  lemma, root, features) and the corpus credit with the link http://corpus.quran.com.
+- find_verses_by_root (root, optional limit and offset): the total count, a lemma
+  breakdown and a page of occurrences (verse, word number, lemma, tag), with
+  next_offset when more remain.
+- lookup_root_or_word (query, optional verse): a catalog root entry, a headword, or a
+  verified verse token (139 roots, 799 headwords). Other statuses are ambiguous,
+  vocalization_mismatch, verse_not_covered (with the supported word–verse pairs and a
+  note that a word-only lookup is available) and not_found.
+- get_root_drill (root): three multiple-choice questions with numbered choices and
+  questions_total.
+- check_root_answer (root, question, choice, optional score_so_far): question, choice,
+  correct, the correct answer and questions_total. When score_so_far (earlier correct
+  answers, 0-2) is given, it also returns the running score. For question 3 it adds
+  drill_complete and final_message, a Markdown link to further QariAI material.
 
-For verse_not_covered, use the returned message to state exactly which
-word–verse pair is supported and offer a word-only catalog lookup. Wait for
-the learner to accept the offer before calling lookup_root_or_word without
-a verse. Label any resulting explanation as a catalog headword analysis.
+Drills are conversation-scoped: the server stores no account, answers or progress.
 
-For the grammar of every word in a verse, call get_verse_morphology with the
-surah and ayah. To see where a root occurs in the Quran, call find_verses_by_root
-(page with next_offset). Report only the returned tags, lemmas, roots, features
-and counts, add no translations or interpretation, and credit the Quranic Arabic
-Corpus (http://corpus.quran.com) in your answer.
-
-When the learner asks to practise a resolved root, call get_root_drill.
-Ask one returned question at a time using its numbered choices. After the
-learner answers, pass the root, question number and choice number to
-check_root_answer. Give brief feedback and proceed to the next question.
-After grading question 3, show the score and a short recap with one returned
-word to review. Render final_message as a Markdown link on its own line directly
-below the recap. Progress lasts for this conversation.
-
-If asked about live Tajweed feedback, mention that it is available in
-QariAI on Android and share this link:
+Live Tajweed feedback is available in QariAI on Android:
 https://play.google.com/store/apps/details?id=app.qari.ai

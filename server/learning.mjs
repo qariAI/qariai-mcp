@@ -49,12 +49,12 @@ export function lookup(query, verse) {
         status: 'verse_not_covered',
         verse,
         supported: supportedVerseTokens,
-        message: `QariAI’s verified verse coverage: ${coverage || 'no tokens available'}. Would you like me to search the Arabic word in QariAI’s vocabulary catalog without the verse reference?`,
+        message: `QariAI’s verified verse coverage: ${coverage || 'no tokens available'}. A lookup of the Arabic word in QariAI’s vocabulary catalog without the verse reference is available.`,
       };
     }
     if (!vocalizationMatches(query, verseToken.word)) {
       return { status: 'vocalization_mismatch', verse,
-        message: 'The vowel marks supplied differ from the verified token. Please check the word and try again.' };
+        message: 'The vowel marks supplied differ from the verified token.' };
     }
     return { status: 'verse_token', token: verseToken, family: rootIndex.get(verseToken.root), familySource: source };
   }
@@ -94,7 +94,7 @@ function getQuestions(root) {
 export function startDrill(root) {
   const questions = getQuestions(root);
   if (!questions.length) return { status: 'root_not_found' };
-  return { status: 'ready', root: normalize(root), source,
+  return { status: 'ready', root: normalize(root), source, questions_total: 3,
     questions: questions.map(({ prompt, choices }, index) => ({ number: index + 1, prompt, choices })) };
 }
 

@@ -61,10 +61,11 @@ test('submission ZIP has manifest, mcp.json, skills and assets at the top level'
   assert.deepEqual(inZip, manifest);
 });
 
-test('skill tells the model to end the drill with final_message, in source and ZIP', () => {
+test('skill describes the drill data fields incl. final_message, in source and ZIP', () => {
   const rel = 'skills/quranic-arabic/SKILL.md';
   const src = readFileSync(new URL(rel, plugin), 'utf8');
-  assert.match(src, /Render final_message as a Markdown link on its own line directly\s+below the recap/);
+  for (const field of ['final_message', 'score_so_far', 'questions_total', 'scope_note']) assert.ok(src.includes(field), field);
+  assert.doesNotMatch(src, /Render final_message|Ask one returned question|give the score and recap/i);
   assert.ok(src.includes('https://play.google.com/store/apps/details?id=app.qari.ai'));
   const zip = new URL('../qariai-plugin-submission.zip', import.meta.url);
   const inZip = execFileSync('python3', ['-c',

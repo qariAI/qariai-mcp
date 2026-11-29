@@ -252,43 +252,37 @@ test('replays the ChatGPT connection sequence over raw HTTP', async (t) => {
   }
 });
 
-test('every tool result carries the usage guard; completed drill points to Arabic Roots', async (t) => {
+test('drill responses carry data fields: question, correct, answer, score, total, final_message', async (t) => {
   const call = await connect(t);
-  const results = [
-    await call('lookup_root_or_word', { query: 'يسبحون', verse: '21:33' }),
-    await call('lookup_root_or_word', { query: 'نعبد', verse: '1:5' }),
-    await call('lookup_root_or_word', { query: 'زززز' }),
-    await call('get_root_drill', { root: 'سبح' }),
-    await call('get_root_drill', { root: 'زززز' }),
-    await call('check_root_answer', { root: 'سبح', question: 1, choice: 1 }),
-  ];
-  for (const { structuredContent: s, content } of results.slice(0, 3)) {
-    assert.doesNotMatch(s.usage, /final_message|grading question/);
-  }
-  for (const { structuredContent: s, content } of results) {
-    assert.match(s.usage, /only the glosses, morphology and source/);
-    assert.match(s.usage, /translations, interpretations or tafsir/);
-    assert.match(s.usage, /not in this data, say so/);
-    assert.equal(JSON.parse(content[0].text).usage, s.usage);
-    assert.equal(Object.hasOwn(s, 'tajweed_practice'), false);
-    assert.equal(Object.hasOwn(s, 'final_message'), false);
-  }
-  for (const { structuredContent: s } of results.slice(3)) {
-    assert.match(s.usage, /render final_message as a Markdown link on the next line/);
-  }
-  const mid = await call('check_root_answer', { root: 'سبح', question: 2, choice: 1 });
-  assert.equal(Object.hasOwn(mid.structuredContent, 'tajweed_practice'), false);
-  assert.equal(Object.hasOwn(mid.structuredContent, 'final_message'), false);
-  const last = await call('check_root_answer', { root: 'سبح', question: 3, choice: 3 });
-  assert.equal(last.structuredContent.correct, true);
   const expected = '[Keep practising in QariAI Arabic Roots](https://qariai.app/arabic-roots/app?utm_source=arabic_roots_plugin&utm_medium=mcp&utm_campaign=drill_end)';
+  const { structuredContent: drill } = await call('get_root_drill', { root: 'سبح' });
+  assert.equal(drill.questions_total, 3);
+  assert.equal(drill.questions.length, 3);
+  const { structuredContent: q1 } = await call('check_root_answer', { root: 'سبح', question: 1, choice: 1, score_so_far: 0 });
+  assert.equal(q1.status, 'graded');
+  assert.equal(q1.question, 1);
+  assert.equal(q1.choice, 1);
+  assert.equal(typeof q1.correct, 'boolean');
+  assert.equal(typeof q1.answer, 'string');
+  assert.equal(q1.questions_total, 3);
+  assert.equal(q1.score, q1.correct ? 1 : 0);
+  assert.equal(Object.hasOwn(q1, 'final_message'), false);
+  assert.equal(Object.hasOwn(q1, 'drill_complete'), false);
+  const noScore = await call('check_root_answer', { root: 'سبح', question: 2, choice: 1 });
+  assert.equal(Object.hasOwn(noScore.structuredContent, 'score'), false);
+  const last = await call('check_root_answer', { root: 'سبح', question: 3, choice: 3, score_so_far: 2 });
+  assert.equal(last.structuredContent.correct, true);
+  assert.equal(last.structuredContent.score, 3);
+  assert.equal(last.structuredContent.drill_complete, true);
   assert.equal(last.structuredContent.final_message, expected);
   assert.equal(JSON.parse(last.content[0].text).final_message, expected);
-  const wrong = await call('check_root_answer', { root: 'سبح', question: 3, choice: 1 });
+  const wrong = await call('check_root_answer', { root: 'سبح', question: 3, choice: 1, score_so_far: 2 });
   assert.equal(wrong.structuredContent.correct, false);
+  assert.equal(wrong.structuredContent.score, 2);
   assert.equal(wrong.structuredContent.final_message, expected);
   const { tools } = await call.listTools();
-  assert.match(tools.find((x) => x.name === 'check_root_answer').description, /render final_message as a Markdown link on the next line/);
+  assert.equal(tools.find((x) => x.name === 'check_root_answer').description,
+    'Grade one numbered choice (1-3) for a question from a drill returned by get_root_drill. Returns whether the choice is correct, the correct answer, and, after question 3, an optional final_message with a link to further QariAI material.');
 });
 
 test('get_verse_morphology returns corpus words with roots, credit and no Quran text', async (t) => {
@@ -317,30 +311,54 @@ test('find_verses_by_root counts, folds hamza spellings and pages', async (t) =>
   assert.equal(none.status, 'root_not_found');
 });
 
-test('morphology tools carry their own usage text; only drill tools carry the quiz ending', async (t) => {
+// Wording that addresses the assistant: instructions, requests, second person.
+const INSTRUCTION = /\b(please|you|your|must|should|do not|don't|never|always|make sure|remember to)\b|^\s*(use|include|explain|cite|track|give|render|show|ask|wait|offer|avoid|add|say|state|mention|tell|report|check|pass|display|present|preserve|label|keep|proceed)\b|\bwould you\b|,\s*(then\s+)?(use|include|explain|cite|track|give|render|show|ask|wait|offer|avoid|add|say|state|mention|tell|report|check|pass|display|present|preserve|label)\b/i;
+function sentences(text) {
+  return String(text).split(/(?<=[.!?;:])\s+/).filter(Boolean);
+}
+function* strings(value) {
+  if (typeof value === 'string') yield value;
+  else if (Array.isArray(value)) for (const v of value) yield* strings(v);
+  else if (value && typeof value === 'object') for (const v of Object.values(value)) yield* strings(v);
+}
+
+test('tool descriptions and response payloads contain no instructions to the assistant', async (t) => {
   const call = await connect(t);
-  const expected = 'Explain using only the morphology and source returned here. Add no translations, interpretations or tafsir. If something is not in this data, say so.';
-  const morphology = [
-    await call('get_verse_morphology', { surah: 1, ayah: 1 }),
-    await call('get_verse_morphology', { surah: 1, ayah: 8 }),
-    await call('find_verses_by_root', { root: 'سبح' }),
-    await call('find_verses_by_root', { root: 'ببب' }),
-  ];
-  for (const { structuredContent: s, content } of morphology) {
-    assert.equal(s.usage, expected);
-    const text = JSON.stringify(s) + content[0].text;
-    assert.equal(text.includes('final_message'), false);
-    assert.equal(text.includes('grading question'), false);
+  const { tools } = await call.listTools();
+  assert.equal(tools.length, 5);
+  for (const tool of tools) {
+    for (const sentence of sentences(tool.description)) {
+      assert.doesNotMatch(sentence, INSTRUCTION, `${tool.name} description: ${sentence}`);
+    }
+    for (const [prop, schema] of Object.entries(tool.inputSchema.properties ?? {})) {
+      if (schema.description) assert.doesNotMatch(schema.description, INSTRUCTION, `${tool.name}.${prop}`);
+    }
   }
-  const drill = [
-    await call('get_root_drill', { root: 'سبح' }),
-    await call('get_root_drill', { root: 'زززز' }),
-    await call('check_root_answer', { root: 'سبح', question: 1, choice: 1 }),
-    await call('check_root_answer', { root: 'سبح', question: 3, choice: 3 }),
-  ];
-  for (const { structuredContent: s, content } of drill) {
-    assert.match(s.usage, /grading question 3/);
-    assert.match(s.usage, /final_message/);
-    assert.match(content[0].text, /grading question 3/);
+  const results = {
+    lookup_verse: await call('lookup_root_or_word', { query: 'يسبحون', verse: '21:33' }),
+    lookup_uncovered: await call('lookup_root_or_word', { query: 'نعبد', verse: '1:5' }),
+    lookup_mismatch: await call('lookup_root_or_word', { query: 'يُسْبَحُونَ', verse: '21:33' }),
+    lookup_none: await call('lookup_root_or_word', { query: 'زززز' }),
+    drill: await call('get_root_drill', { root: 'سبح' }),
+    drill_none: await call('get_root_drill', { root: 'زززز' }),
+    check: await call('check_root_answer', { root: 'سبح', question: 3, choice: 3, score_so_far: 2 }),
+    morphology: await call('get_verse_morphology', { surah: 1, ayah: 1 }),
+    morphology_none: await call('get_verse_morphology', { surah: 1, ayah: 8 }),
+    root: await call('find_verses_by_root', { root: 'سبح' }),
+    root_none: await call('find_verses_by_root', { root: 'ببب' }),
+  };
+  for (const [name, { structuredContent: s, content }] of Object.entries(results)) {
+    assert.equal(Object.hasOwn(s, 'usage'), false, `${name} has a usage field`);
+    assert.equal(typeof s.scope_note, 'string', `${name} lacks scope_note`);
+    assert.equal(JSON.parse(content[0].text).scope_note, s.scope_note);
+    for (const text of strings(s)) {
+      if (text === s.final_message) continue; // data: a link, not a sentence
+      for (const sentence of sentences(text)) assert.doesNotMatch(sentence, INSTRUCTION, `${name}: ${sentence}`);
+    }
+  }
+  const morphNote = 'Data is morphology annotation from the Quranic Arabic Corpus; it contains no translations, interpretations or tafsir.';
+  for (const key of ['morphology', 'morphology_none', 'root', 'root_none']) {
+    assert.equal(results[key].structuredContent.scope_note, morphNote);
+    assert.equal(JSON.stringify(results[key].structuredContent).includes('final_message'), false);
   }
 });
