@@ -30,7 +30,7 @@ export function createMcpServer() {
   const mcp = new McpServer({ name: 'qariai-roots', version: VERSION });
   mcp.registerTool('lookup_root_or_word', {
     title: 'Look up a root or word',
-    description: 'Look up one Arabic root or word in the QariAI vocabulary catalog. Include the requested surah:ayah for verse-specific morphology. Only verified word–verse pairs return a verse reading. The result can report an unsupported pair, conflicting vowel marks, ambiguous matches, or no catalog match.',
+    description: 'Look up one Arabic root or word in the QariAI vocabulary catalog (139 roots, 799 headwords; separate from the corpus data). Include the requested surah:ayah for verse-specific morphology. Only verified word–verse pairs return a verse reading. The result can report an unsupported pair, conflicting vowel marks, ambiguous matches, or no catalog match.',
     inputSchema: { query: arabic, verse: z.string().regex(/^\d{1,3}:\d{1,3}$/).optional() },
     outputSchema: output,
     annotations: annotations('Look up a root or word'),
@@ -59,7 +59,7 @@ export function createMcpServer() {
 
   mcp.registerTool('get_verse_morphology', {
     title: 'Get verse morphology',
-    description: 'Return the word-by-word morphology of one Quran verse from the Quranic Arabic Corpus: for every word, its segments with tag, lemma, root and grammatical features. Contains no Quran text and no translation. Cite the corpus credit in the result.',
+    description: 'Return the word-by-word morphology of one Quran verse from the Quranic Arabic Corpus: for every word, its segments with tag, lemma, root and grammatical features. Complete for all 6,236 verses. Lemmas and roots are derived from the corpus’s Buckwalter source. Contains no Quran text and no translation. Cite the corpus credit in the result.',
     inputSchema: { surah: z.number().int().min(1).max(114), ayah: z.number().int().min(1).max(286) },
     outputSchema: output,
     annotations: annotations('Get verse morphology'),
@@ -67,7 +67,7 @@ export function createMcpServer() {
 
   mcp.registerTool('find_verses_by_root', {
     title: 'Find verses by root',
-    description: 'List where an Arabic root occurs in the Quran according to the Quranic Arabic Corpus: total count, lemma breakdown and a page of occurrences (verse, word number, lemma, tag). Use next_offset to page. Contains no Quran text and no translation.',
+    description: 'List where an Arabic root occurs in the Quran according to the Quranic Arabic Corpus: total count, lemma breakdown and a page of occurrences (verse, word number, lemma, tag). Use next_offset to page. Counts cover the whole Quran. Lemmas and roots are derived from the corpus’s Buckwalter source. Contains no Quran text and no translation.',
     inputSchema: { root: rootInput, limit: z.number().int().min(1).max(100).optional(), offset: z.number().int().min(0).optional() },
     outputSchema: output,
     annotations: annotations('Find verses by root'),

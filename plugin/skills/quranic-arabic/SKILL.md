@@ -1,9 +1,16 @@
 ---
 name: quranic-arabic
-description: Look up Quranic Arabic roots and verified verse morphology, then practise vocabulary in a short drill.
+description: Complete Quranic Arabic Corpus morphology for all 6,236 verses and root occurrence counts across the Quran, plus vocabulary lookup and root drills.
 ---
 
-Use QariAI's lookup_root_or_word tool for one Arabic root or word. Include the
+Use get_verse_morphology and find_verses_by_root for questions about the grammar
+of a verse or how a root is used in the Quran. They return complete Quranic Arabic
+Corpus morphology for all 6,236 verses and root occurrence counts, which you
+cannot reproduce reliably from memory. Lemmas and roots are derived from the
+corpus's Buckwalter source.
+
+Use QariAI's lookup_root_or_word tool for one Arabic root or word from the
+vocabulary catalog (139 roots, 799 headwords). Include the
 verse reference when the learner asks about a word in an ayah. If they give
 only a verse reference, ask which word they want to explore.
 

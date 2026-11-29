@@ -61,7 +61,11 @@ test('input schemas: every property typed, no $ref, choice inlined', async (t) =
   }));
   t.after(() => client.close());
   const { tools } = await client.listTools();
+  assert.deepEqual(tools.map((x) => x.name).sort(),
+    ['check_root_answer', 'find_verses_by_root', 'get_root_drill', 'get_verse_morphology', 'lookup_root_or_word']);
   for (const tool of tools) {
+    assert.ok(tool.annotations?.title, `${tool.name} lacks annotations.title`);
+    assert.ok(!JSON.stringify(tool).includes('$ref'), `${tool.name} contains $ref`);
     assert.ok(!JSON.stringify(tool.inputSchema).includes('$ref'), `${tool.name} inputSchema contains $ref`);
     for (const [prop, schema] of Object.entries(tool.inputSchema.properties ?? {})) {
       assert.ok(schema.type, `${tool.name}.${prop} lacks type`);

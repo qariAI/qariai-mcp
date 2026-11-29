@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "qariai-quranic-arabic",
-  "version": "0.4.1",
-  "description": "Explore Quranic Arabic roots and practise vocabulary in short guided drills.",
+  "version": "0.5.0",
+  "description": "Complete Quranic Arabic Corpus morphology for all 6,236 verses and root occurrence counts across the Quran, plus root drills.",
   "author": {
     "name": "Qaf Studio",
     "url": "https://qariai.app"
@@ -12,8 +12,8 @@
     "com.openai": {
       "interface": {
         "displayName": "QariAI Arabic Roots",
-        "shortDescription": "Explore roots. Practise words.",
-        "longDescription": "QariAI Arabic Roots is a read-only coaching and vocabulary tool for learners of Quranic Arabic.\n\nLook up any of 139 Arabic roots and 799 headwords in the QariAI vocabulary catalog, with glosses, patterns and parts of speech. Verse-specific morphology is limited to verified tokens: the pilot currently covers one independently checked token, يَسْبَحُونَ in 21:33, with its Quranic Arabic Corpus reference. For any other verse reference the tool says so and offers a word-only catalog lookup instead.\n\nPractise with a three-question, five-minute drill for any root in the catalog. Questions are shown one at a time and graded as you answer. Nothing is stored: no account, no saved answers, no progress tracking on the server.\n\nOut of scope: religious rulings, fatwas, interpretation and tafsir. The tool does not add translations or meanings beyond its catalog data.\n\nFor live Tajweed feedback on your recitation, use the QariAI Android app.",
+        "shortDescription": "Verse morphology, root counts",
+        "longDescription": "QariAI Arabic Roots gives Claude complete, verified Quranic Arabic Corpus morphology for all 6,236 verses (about 128,000 segments), plus root occurrence counts across the whole Quran, which Claude cannot reproduce reliably from memory.\n\nFive read-only tools:\n• get_verse_morphology: returns every word of a verse with its segments, tags, lemmas, roots and grammatical features.\n• find_verses_by_root: returns how often a root occurs in the Quran, a lemma breakdown and the verses where it appears.\n• lookup_root_or_word: looks up one Arabic root or word in the QariAI vocabulary catalog of 139 roots and 799 headwords.\n• get_root_drill: returns three multiple-choice questions for a catalog root.\n• check_root_answer: grades one drill answer and returns the correct answer.\n\nMorphology and root counts come from the Quranic Arabic Corpus (Kais Dukes, http://corpus.quran.com, GNU GPL, version 0.4). Lemmas and roots are derived from the corpus's Buckwalter transliteration. The data contains annotation only, with no Quran text and no translation. The vocabulary catalog and drills are separate QariAI teaching data.\n\nNothing is stored: no account, no saved answers, no progress tracking on the server.\n\nOut of scope: religious rulings, fatwas, interpretation and tafsir. The tools add no translations or meanings beyond the returned data.\n\nFor live Tajweed feedback on your recitation, use the QariAI Android app.",
         "developerName": "Qaf Studio",
         "category": "Education",
         "capabilities": [
@@ -24,8 +24,8 @@
         "privacyPolicyURL": "https://qariai.app/arabic-roots/plugin/privacy",
         "termsOfServiceURL": "https://qariai.app/arabic-roots/plugin/terms",
         "defaultPrompt": [
-          "Explain يَسْبَحُونَ in 21:33, then quiz me.",
-          "What root does كِتَاب come from?",
+          "Show the morphology of every word in 1:1.",
+          "How many times does the root س ب ح occur in the Quran?",
           "Give me a five-minute drill for س ب ح."
         ],
         "brandColor": "#144532",

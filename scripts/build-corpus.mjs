@@ -43,6 +43,7 @@ const out = {
     url: 'http://corpus.quran.com',
     license: 'GNU General Public License',
     notice: block.join('\n'),
+    gpl: "This data file is derived from the Quranic Arabic Corpus and is distributed under the GNU General Public License (version 3 or later), see http://www.gnu.org/licenses/gpl-3.0.html. It comes with no warranty. It was converted from the original text format; see scripts/build-corpus.mjs.",
     note: 'Annotation only (tag, part of speech, lemma, root, features). Lemmas and roots are converted from Buckwalter transliteration. Quran text is not included.',
     format: 'verses["s:a"][wordIndex-1] = [[tag, pos, lemma, root, features], ...segments]',
   },

@@ -1,4 +1,21 @@
-# QariAI Quranic Arabic plugin prototype
+# QariAI Quranic Arabic plugin
+
+**Complete, verified Quranic Arabic Corpus morphology for all 6,236 verses (about 128,000
+segments), plus root occurrence counts across the whole Quran, which Claude cannot
+reproduce reliably from memory.**
+
+Five read-only tools:
+
+- `get_verse_morphology`: returns every word of a verse with its segments, tags, lemmas, roots and features.
+- `find_verses_by_root`: returns how often a root occurs in the Quran, a lemma breakdown and where it appears.
+- `lookup_root_or_word`: looks up one Arabic root or word in the QariAI vocabulary catalog.
+- `get_root_drill`: returns three multiple-choice questions for a catalog root.
+- `check_root_answer`: grades one drill answer and returns the correct answer.
+
+Data notices: the corpus data (`server/corpus-morphology.json`) is covered by
+[server/CORPUS-NOTICE.md](server/CORPUS-NOTICE.md) (GNU GPL, with credit to the Quranic Arabic
+Corpus, http://corpus.quran.com). The vocabulary catalog (`server/roots.json` and related files)
+is separate and covered by [server/CATALOG-NOTICE.md](server/CATALOG-NOTICE.md).
 
 This archive contains the plugin submission files and a separate public,
 read-only MCP server. No Android, Firebase, or QariAI proxy integration
@@ -15,9 +32,7 @@ npm test
 npm start
 ```
 
-The tools are `lookup_root_or_word`, `get_root_drill`, `check_root_answer`,
-`get_verse_morphology` and `find_verses_by_root`. All are read-only and operate on
-bundled data.
+All five tools are read-only and operate on bundled data.
 
 ## Quranic Arabic Corpus data
 
@@ -35,23 +50,17 @@ tool discovery, verse-specific lookup, input validation and drill grading.
 
 ## Content coverage
 
-The vocabulary snapshot comes from https://qariai.app/arabic-roots/app
-and contains 139 roots and 799 headwords. Glosses, patterns and parts of speech
-are imported teaching data. The server deliberately omits imported frequency
-counts, example sentences and first-occurrence claims. Headwords can include
-general Arabic vocabulary. The imported vocabulary has not been exhaustively
-reviewed against the Qur’an.
+**Corpus morphology (all verses).** `get_verse_morphology` and `find_verses_by_root` use the
+Quranic Arabic Corpus morphology v0.4 for all 6,236 verses. Lemmas and roots are converted from
+the corpus's Buckwalter transliteration. No Quran text, translation or interpretation is returned.
 
-The pilot includes one independently checked verse token, يَسْبَحُونَ
-(21:33:11), with its Quranic Arabic Corpus morphology reference. Other
-verse-specific queries name that supported word and offer a word-only
-catalog lookup. A word-only lookup cannot establish a verse reading. Verse candidates and verification metadata live in
-[server/verse-tokens.json](server/verse-tokens.json). All ten candidates are
-disabled and pending teacher verification. To enable an approved token,
-confirm its exact spelling, gloss, root and source, record the verifier and
-verification date (YYYY-MM-DD), set status to verified and enabled to true,
-then test and redeploy. This is a data-only edit. The existing 21:33 record
-credits the prior source check. The server returns no reconstructed ayah text.
+**Vocabulary catalog and drills.** The catalog snapshot comes from
+https://qariai.app/arabic-roots/app and contains 139 roots and 799 headwords. Glosses, patterns
+and parts of speech are imported teaching data and have not been exhaustively reviewed against the
+Qur’an. The server omits imported frequency counts, example sentences and first-occurrence claims.
+`lookup_root_or_word` with a verse reference returns a verse reading only for verified word–verse
+pairs listed in [server/verse-tokens.json](server/verse-tokens.json); other pairs are reported as
+not covered. For any verse, use `get_verse_morphology`.
 
 Drills are conversation-scoped. The server does not require an account or
 store answers. Live Tajweed feedback is linked to the QariAI Android app.
