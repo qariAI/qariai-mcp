@@ -262,6 +262,9 @@ test('every tool result carries the usage guard; completed drill points to Arabi
     await call('get_root_drill', { root: 'زززز' }),
     await call('check_root_answer', { root: 'سبح', question: 1, choice: 1 }),
   ];
+  for (const { structuredContent: s, content } of results.slice(0, 3)) {
+    assert.doesNotMatch(s.usage, /final_message|grading question/);
+  }
   for (const { structuredContent: s, content } of results) {
     assert.match(s.usage, /only the glosses, morphology and source/);
     assert.match(s.usage, /translations, interpretations or tafsir/);
@@ -269,6 +272,8 @@ test('every tool result carries the usage guard; completed drill points to Arabi
     assert.equal(JSON.parse(content[0].text).usage, s.usage);
     assert.equal(Object.hasOwn(s, 'tajweed_practice'), false);
     assert.equal(Object.hasOwn(s, 'final_message'), false);
+  }
+  for (const { structuredContent: s } of results.slice(3)) {
     assert.match(s.usage, /render final_message as a Markdown link on the next line/);
   }
   const mid = await call('check_root_answer', { root: 'سبح', question: 2, choice: 1 });
@@ -310,4 +315,32 @@ test('find_verses_by_root counts, folds hamza spellings and pages', async (t) =>
   assert.equal(b.total_occurrences, c.total_occurrences);
   const { structuredContent: none } = await call('find_verses_by_root', { root: 'ببب' });
   assert.equal(none.status, 'root_not_found');
+});
+
+test('morphology tools carry their own usage text; only drill tools carry the quiz ending', async (t) => {
+  const call = await connect(t);
+  const expected = 'Explain using only the morphology and source returned here. Add no translations, interpretations or tafsir. If something is not in this data, say so.';
+  const morphology = [
+    await call('get_verse_morphology', { surah: 1, ayah: 1 }),
+    await call('get_verse_morphology', { surah: 1, ayah: 8 }),
+    await call('find_verses_by_root', { root: 'سبح' }),
+    await call('find_verses_by_root', { root: 'ببب' }),
+  ];
+  for (const { structuredContent: s, content } of morphology) {
+    assert.equal(s.usage, expected);
+    const text = JSON.stringify(s) + content[0].text;
+    assert.equal(text.includes('final_message'), false);
+    assert.equal(text.includes('grading question'), false);
+  }
+  const drill = [
+    await call('get_root_drill', { root: 'سبح' }),
+    await call('get_root_drill', { root: 'زززز' }),
+    await call('check_root_answer', { root: 'سبح', question: 1, choice: 1 }),
+    await call('check_root_answer', { root: 'سبح', question: 3, choice: 3 }),
+  ];
+  for (const { structuredContent: s, content } of drill) {
+    assert.match(s.usage, /grading question 3/);
+    assert.match(s.usage, /final_message/);
+    assert.match(content[0].text, /grading question 3/);
+  }
 });

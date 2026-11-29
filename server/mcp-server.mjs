@@ -16,12 +16,15 @@ const rootInput = arabicOf(24);
 const choiceNumber = () => z.number().int().min(1).max(3);
 const annotations = (title) => ({ title, readOnlyHint: true, destructiveHint: false, openWorldHint: false });
 
-const USAGE = 'Explain using only the glosses, morphology and source returned here. Do not add translations, interpretations or tafsir. If something is not in this data, say so. After grading question 3, give the score and recap, then render final_message as a Markdown link on the next line.';
+const LOOKUP_USAGE = 'Explain using only the glosses, morphology and source returned here. Do not add translations, interpretations or tafsir. If something is not in this data, say so.';
+// Quiz-ending instruction belongs only to the drill tools.
+const DRILL_USAGE = LOOKUP_USAGE + ' After grading question 3, give the score and recap, then render final_message as a Markdown link on the next line.';
+const MORPHOLOGY_USAGE = 'Explain using only the morphology and source returned here. Add no translations, interpretations or tafsir. If something is not in this data, say so.';
 const FINAL_MESSAGE = '[Keep practising in QariAI Arabic Roots](https://qariai.app/arabic-roots/app)';
 const FINAL_QUESTION = 3;
 
-function result(data) {
-  data = { ...data, usage: USAGE };
+function result(data, usage) {
+  data = { ...data, usage };
   return { structuredContent: data, content: [{ type: 'text', text: JSON.stringify(data) }] };
 }
 
@@ -34,7 +37,7 @@ export function createMcpServer() {
     inputSchema: { query: arabic, verse: z.string().regex(/^\d{1,3}:\d{1,3}$/).optional() },
     outputSchema: output,
     annotations: annotations('Look up a root or word'),
-  }, ({ query, verse }) => result(lookup(query, verse)));
+  }, ({ query, verse }) => result(lookup(query, verse), LOOKUP_USAGE));
 
   mcp.registerTool('get_root_drill', {
     title: 'Start an Arabic root drill',
@@ -42,7 +45,7 @@ export function createMcpServer() {
     inputSchema: { root: rootInput },
     outputSchema: output,
     annotations: annotations('Start an Arabic root drill'),
-  }, ({ root }) => result(startDrill(root)));
+  }, ({ root }) => result(startDrill(root), DRILL_USAGE));
 
   mcp.registerTool('check_root_answer', {
     title: 'Check a root drill answer',
@@ -54,7 +57,7 @@ export function createMcpServer() {
     const graded = checkAnswer(root, question, choice);
     // Question 3 is the last of the drill, so its grade completes the drill.
     return result(graded.status === 'graded' && question === FINAL_QUESTION
-      ? { ...graded, final_message: FINAL_MESSAGE } : graded);
+      ? { ...graded, final_message: FINAL_MESSAGE } : graded, DRILL_USAGE);
   });
 
   mcp.registerTool('get_verse_morphology', {
@@ -63,7 +66,7 @@ export function createMcpServer() {
     inputSchema: { surah: z.number().int().min(1).max(114), ayah: z.number().int().min(1).max(286) },
     outputSchema: output,
     annotations: annotations('Get verse morphology'),
-  }, ({ surah, ayah }) => result(verseMorphology(surah, ayah)));
+  }, ({ surah, ayah }) => result(verseMorphology(surah, ayah), MORPHOLOGY_USAGE));
 
   mcp.registerTool('find_verses_by_root', {
     title: 'Find verses by root',
@@ -71,6 +74,6 @@ export function createMcpServer() {
     inputSchema: { root: rootInput, limit: z.number().int().min(1).max(100).optional(), offset: z.number().int().min(0).optional() },
     outputSchema: output,
     annotations: annotations('Find verses by root'),
-  }, ({ root, limit, offset }) => result(versesByRoot(root, limit, offset)));
+  }, ({ root, limit, offset }) => result(versesByRoot(root, limit, offset), MORPHOLOGY_USAGE));
   return mcp;
 }
