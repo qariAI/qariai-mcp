@@ -1,8 +1,6 @@
 # QariAI Quranic Arabic plugin
 
-**Complete, verified Quranic Arabic Corpus morphology for all 6,236 verses (about 128,000
-segments), plus root occurrence counts across the whole Quran, which Claude cannot
-reproduce reliably from memory.**
+**QariAI Arabic Roots gives your AI assistant complete, verified Quranic Arabic Corpus morphology for all 6,236 verses (about 128,000 segments), plus root occurrence counts across the whole Quran, which an assistant cannot reproduce reliably from memory.**
 
 Five read-only tools:
 

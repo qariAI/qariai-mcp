@@ -4,8 +4,9 @@ description: Complete Quranic Arabic Corpus morphology for all 6,236 verses and 
 ---
 
 Use get_verse_morphology and find_verses_by_root for questions about the grammar
-of a verse or how a root is used in the Quran. They return complete Quranic Arabic
-Corpus morphology for all 6,236 verses and root occurrence counts, which you
+of a verse or how a root is used in the Quran. They give your AI assistant complete,
+verified Quranic Arabic Corpus morphology for all 6,236 verses (about 128,000
+segments), plus root occurrence counts across the whole Quran, which an assistant
 cannot reproduce reliably from memory. Lemmas and roots are derived from the
 corpus's Buckwalter source.
 
