@@ -281,7 +281,7 @@ test('every tool result carries the usage guard; completed drill points to Arabi
   assert.equal(Object.hasOwn(mid.structuredContent, 'final_message'), false);
   const last = await call('check_root_answer', { root: 'سبح', question: 3, choice: 3 });
   assert.equal(last.structuredContent.correct, true);
-  const expected = '[Keep practising in QariAI Arabic Roots](https://qariai.app/arabic-roots/app)';
+  const expected = '[Keep practising in QariAI Arabic Roots](https://qariai.app/arabic-roots/app?utm_source=arabic_roots_plugin&utm_medium=mcp&utm_campaign=drill_end)';
   assert.equal(last.structuredContent.final_message, expected);
   assert.equal(JSON.parse(last.content[0].text).final_message, expected);
   const wrong = await call('check_root_answer', { root: 'سبح', question: 3, choice: 1 });

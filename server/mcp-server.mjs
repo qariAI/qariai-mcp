@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { lookup, startDrill, checkAnswer } from './learning.mjs';
 import { verseMorphology, versesByRoot } from './corpus.mjs';
 
-export const VERSION = '0.5.0';
+export const VERSION = '0.5.1';
 
 // Arabic-only check done with refine() so the JSON Schema sent to clients carries no
 // JS-only \p{...} regex (non-JS validators, e.g. Python's re, reject it).
@@ -20,7 +20,7 @@ const LOOKUP_USAGE = 'Explain using only the glosses, morphology and source retu
 // Quiz-ending instruction belongs only to the drill tools.
 const DRILL_USAGE = LOOKUP_USAGE + ' After grading question 3, give the score and recap, then render final_message as a Markdown link on the next line.';
 const MORPHOLOGY_USAGE = 'Explain using only the morphology and source returned here. Add no translations, interpretations or tafsir. If something is not in this data, say so.';
-const FINAL_MESSAGE = '[Keep practising in QariAI Arabic Roots](https://qariai.app/arabic-roots/app)';
+const FINAL_MESSAGE = '[Keep practising in QariAI Arabic Roots](https://qariai.app/arabic-roots/app?utm_source=arabic_roots_plugin&utm_medium=mcp&utm_campaign=drill_end)';
 const FINAL_QUESTION = 3;
 
 function result(data, usage) {

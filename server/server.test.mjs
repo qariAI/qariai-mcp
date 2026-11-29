@@ -86,7 +86,7 @@ test('MCP client can discover tools, look up a verse token and complete a drill'
     assert.equal(grades.filter((grade) => grade.structuredContent.correct).length, 1);
     for (const { structuredContent } of grades) {
       assert.equal(structuredContent.final_message, question.number === 3
-        ? '[Keep practising in QariAI Arabic Roots](https://qariai.app/arabic-roots/app)'
+        ? '[Keep practising in QariAI Arabic Roots](https://qariai.app/arabic-roots/app?utm_source=arabic_roots_plugin&utm_medium=mcp&utm_campaign=drill_end)'
         : undefined);
     }
   }
