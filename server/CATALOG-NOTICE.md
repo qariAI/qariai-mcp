@@ -1,5 +1,7 @@
 # Notice for the vocabulary catalog files
 
+Copyright Qaf Studio. All rights reserved. The catalog files are separate from the corpus data and are not covered by the GPL notice.
+
 `roots.json`, `verse-tokens.json` and the drill content built from them are QariAI teaching data
 provided by Qaf Studio (https://qariai.app/arabic-roots/app). They are **separate from, and not
 derived from,** the Quranic Arabic Corpus data in `corpus-morphology.json`, and the GNU GPL notice
