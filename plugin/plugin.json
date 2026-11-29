@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "qariai-quranic-arabic",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Complete Quranic Arabic Corpus morphology for all 6,236 verses and root occurrence counts across the Quran, plus root drills.",
   "author": {
     "name": "Qaf Studio",
