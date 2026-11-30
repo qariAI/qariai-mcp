@@ -1,5 +1,6 @@
 import { WebStandardStreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js';
 import { createMcpServer, VERSION } from './mcp-server.mjs';
+import { FAVICON_PNG_BASE64 } from './favicon-data.ts';
 
 export interface Env {
   /** Comma-separated browser Origin allowlist. Requests with no Origin are always allowed. */
@@ -18,6 +19,13 @@ const MCP_ACCEPT = 'application/json, text/event-stream';
 
 function allowedOrigins(env: Env): Set<string> {
   return new Set((env.ALLOWED_ORIGINS ?? '').split(',').map((o) => o.trim()).filter(Boolean));
+}
+
+// The Worker cannot read static files, so the 64x64 favicon is embedded as base64.
+let faviconCache: Uint8Array<ArrayBuffer> | undefined;
+function faviconBytes(): Uint8Array<ArrayBuffer> {
+  faviconCache ??= Uint8Array.from(atob(FAVICON_PNG_BASE64), (c) => c.charCodeAt(0));
+  return faviconCache;
 }
 
 function withCors(response: Response, origin: string | null): Response {
@@ -51,6 +59,12 @@ async function route(request: Request, env: Env, url: URL): Promise<Response> {
   if (pathname === '/.well-known/openai-apps-challenge' && request.method === 'GET' && env.OPENAI_APPS_CHALLENGE) {
     return new Response(env.OPENAI_APPS_CHALLENGE, {
       headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' },
+    });
+  }
+
+  if ((pathname === '/favicon.ico' || pathname === '/favicon.png') && request.method === 'GET') {
+    return new Response(faviconBytes(), {
+      headers: { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=86400' },
     });
   }
 

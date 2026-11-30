@@ -64,7 +64,7 @@ Make PowerShell pass Arabic correctly first:
 chcp 65001; [Console]::OutputEncoding = [Text.Encoding]::UTF8; $OutputEncoding = [Text.Encoding]::UTF8
 ```
 
-Health (expect 200 and `{"status":"ok","version":"0.5.2"}`):
+Health (expect 200 and `{"status":"ok","version":"0.5.3"}`):
 
 ```powershell
 curl.exe -i "$QariMcpBase/health"

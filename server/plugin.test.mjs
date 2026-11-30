@@ -38,11 +38,11 @@ function pngSize(file) {
 }
 
 test('listing images have the required sizes', () => {
-  const logo = pngSize(new URL('assets/logo.png', plugin));
+  const logo = pngSize(new URL('assets/logo-512.png', plugin));
   assert.deepEqual([logo.w, logo.h], [512, 512]);
-  const icon = pngSize(new URL('assets/icon.png', plugin));
-  assert.deepEqual([icon.w, icon.h], [256, 256]);
-  assert.ok(icon.bytes < 10 * 1024, `icon is ${icon.bytes} bytes`);
+  assert.ok(logo.bytes < 50 * 1024, `logo is ${logo.bytes} bytes`);
+  assert.equal(ui.logo, './assets/logo-512.png');
+  assert.equal(ui.composerIcon, './assets/logo-512.png');
 });
 
 test('submission ZIP has manifest, mcp.json, skills and assets at the top level', () => {
@@ -52,7 +52,7 @@ test('submission ZIP has manifest, mcp.json, skills and assets at the top level'
     'import sys,zipfile;print("\\n".join(zipfile.ZipFile(sys.argv[1]).namelist()))', zip.pathname])
     .toString().trim().split('\n');
   for (const required of ['plugin.json', 'mcp.json', 'skills/quranic-arabic/SKILL.md',
-    'assets/logo.png', 'assets/icon.png']) {
+    'assets/logo-512.png']) {
     assert.ok(names.includes(required), required);
   }
   assert.equal(names.some((n) => n.startsWith('plugin/')), false);

@@ -362,3 +362,19 @@ test('tool descriptions and response payloads contain no instructions to the ass
     assert.equal(JSON.stringify(results[key].structuredContent).includes('final_message'), false);
   }
 });
+
+test('GET /favicon.png and /favicon.ico return the cached 64x64 PNG', async () => {
+  for (const path of ['/favicon.png', '/favicon.ico']) {
+    const res = await hit(path);
+    assert.equal(res.status, 200, path);
+    assert.equal(res.headers.get('content-type'), 'image/png');
+    assert.equal(res.headers.get('cache-control'), 'public, max-age=86400');
+    const bytes = new Uint8Array(await res.arrayBuffer());
+    assert.deepEqual([...bytes.slice(0, 8)], [137, 80, 78, 71, 13, 10, 26, 10]);
+    const view = new DataView(bytes.buffer, bytes.byteOffset);
+    assert.equal(view.getUint32(16), 64);
+    assert.equal(view.getUint32(20), 64);
+    assert.ok(bytes.length < 50 * 1024);
+  }
+  assert.equal((await hit('/favicon.png', { method: 'POST' })).status, 404);
+});
