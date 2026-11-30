@@ -19,6 +19,47 @@ This archive contains the plugin submission files and a separate public,
 read-only MCP server. No Android, Firebase, or QariAI proxy integration
 is needed to run this prototype.
 
+## Use with other clients
+
+Remote MCP server, Streamable HTTP, no authentication: `https://mcp.qariai.app/mcp`
+
+**Claude Code**
+
+```sh
+claude mcp add --transport http qariai-arabic-roots https://mcp.qariai.app/mcp
+```
+
+**Cursor** (`~/.cursor/mcp.json` or `.cursor/mcp.json`)
+
+```json
+{
+  "mcpServers": {
+    "qariai-arabic-roots": {
+      "url": "https://mcp.qariai.app/mcp"
+    }
+  }
+}
+```
+
+**VS Code** (`.vscode/mcp.json`)
+
+```json
+{
+  "servers": {
+    "qariai-arabic-roots": {
+      "type": "http",
+      "url": "https://mcp.qariai.app/mcp"
+    }
+  }
+}
+```
+
+**Grok** (custom connector): add a custom connector and enter only the URL
+`https://mcp.qariai.app/mcp`. No headers or credentials are needed.
+
+Morphology data: Quranic Arabic Corpus v0.4 (Kais Dukes, http://corpus.quran.com),
+GNU General Public License. See [server/CORPUS-NOTICE.md](server/CORPUS-NOTICE.md).
+
 ## Local verification
 
 Use Node.js 22 or later.

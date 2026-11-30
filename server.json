@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qariAI/arabic-roots",
+  "title": "QariAI Arabic Roots",
+  "description": "Read-only Quranic Arabic Corpus morphology, root counts and root drills for all 6,236 verses.",
+  "version": "0.5.3",
+  "websiteUrl": "https://qariai.app/arabic-roots/app",
+  "repository": {
+    "url": "https://github.com/qariAI/qariai-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.qariai.app/mcp"
+    }
+  ]
+}
