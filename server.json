@@ -3,10 +3,10 @@
   "name": "io.github.qariAI/arabic-roots",
   "title": "QariAI Arabic Roots",
   "description": "Read-only Quranic Arabic Corpus morphology, root counts and root drills for all 6,236 verses.",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/qariAI/qariai-mcp/main/assets/logo-512.png",
+      "src": "https://mcp.qariai.app/logo-512.png",
       "mimeType": "image/png",
       "sizes": ["512x512"]
     }

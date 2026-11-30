@@ -408,3 +408,24 @@ test('HEAD /favicon.png and /favicon.ico match GET headers with no body', async 
   }
   assert.equal((await hit('/favicon.png', { method: 'PUT' })).status, 404);
 });
+
+test('GET and HEAD /logo-512.png and /logo.png serve the 512x512 PNG', async () => {
+  for (const path of ['/logo-512.png', '/logo.png']) {
+    const get = await hit(path);
+    assert.equal(get.status, 200, path);
+    assert.equal(get.headers.get('content-type'), 'image/png');
+    assert.equal(get.headers.get('cache-control'), 'public, max-age=86400');
+    const bytes = new Uint8Array(await get.arrayBuffer());
+    assert.ok(bytes.length > 0);
+    assert.deepEqual([...bytes.slice(0, 8)], [137, 80, 78, 71, 13, 10, 26, 10]);
+    const view = new DataView(bytes.buffer, bytes.byteOffset);
+    assert.equal(view.getUint32(16), 512);
+    assert.equal(view.getUint32(20), 512);
+    const head = await hit(path, { method: 'HEAD' });
+    assert.equal(head.status, 200, path);
+    assert.equal(head.headers.get('content-type'), 'image/png');
+    assert.equal(head.headers.get('content-length'), String(bytes.length));
+    assert.equal((await head.arrayBuffer()).byteLength, 0);
+  }
+  assert.equal((await hit('/logo-512.png', { method: 'POST' })).status, 404);
+});

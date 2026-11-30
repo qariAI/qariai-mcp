@@ -1,6 +1,7 @@
 import { WebStandardStreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js';
 import { createMcpServer, VERSION } from './mcp-server.mjs';
 import { FAVICON_PNG_BASE64 } from './favicon-data.ts';
+import { LOGO_PNG_BASE64 } from './logo-data.ts';
 
 export interface Env {
   /** Comma-separated browser Origin allowlist. Requests with no Origin are always allowed. */
@@ -26,6 +27,22 @@ let faviconCache: Uint8Array<ArrayBuffer> | undefined;
 function faviconBytes(): Uint8Array<ArrayBuffer> {
   faviconCache ??= Uint8Array.from(atob(FAVICON_PNG_BASE64), (c) => c.charCodeAt(0));
   return faviconCache;
+}
+
+let logoCache: Uint8Array<ArrayBuffer> | undefined;
+function logoBytes(): Uint8Array<ArrayBuffer> {
+  logoCache ??= Uint8Array.from(atob(LOGO_PNG_BASE64), (c) => c.charCodeAt(0));
+  return logoCache;
+}
+
+function pngResponse(request: Request, bytes: Uint8Array<ArrayBuffer>): Response {
+  const headers = {
+    'Content-Type': 'image/png',
+    'Cache-Control': 'public, max-age=86400',
+    'Content-Length': String(bytes.length),
+  };
+  // HEAD gets the same status and headers as GET, without a body.
+  return new Response(request.method === 'HEAD' ? null : bytes, { headers });
 }
 
 function withCors(response: Response, origin: string | null): Response {
@@ -64,14 +81,12 @@ async function route(request: Request, env: Env, url: URL): Promise<Response> {
 
   if ((pathname === '/favicon.ico' || pathname === '/favicon.png')
     && (request.method === 'GET' || request.method === 'HEAD')) {
-    const bytes = faviconBytes();
-    const headers = {
-      'Content-Type': 'image/png',
-      'Cache-Control': 'public, max-age=86400',
-      'Content-Length': String(bytes.length),
-    };
-    // HEAD gets the same status and headers as GET, without a body.
-    return new Response(request.method === 'HEAD' ? null : bytes, { headers });
+    return pngResponse(request, faviconBytes());
+  }
+
+  if ((pathname === '/logo-512.png' || pathname === '/logo.png')
+    && (request.method === 'GET' || request.method === 'HEAD')) {
+    return pngResponse(request, logoBytes());
   }
 
   if (pathname !== '/mcp') return withCors(json({ error: 'not_found' }, 404), corsOrigin);
