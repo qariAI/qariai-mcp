@@ -1,6 +1,6 @@
 {
   "name": "qariai-roots-mcp",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "description": "QariAI Arabic roots MCP server",
   "scripts": {
     "test": "node --test",

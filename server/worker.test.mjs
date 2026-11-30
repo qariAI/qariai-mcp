@@ -71,6 +71,21 @@ test('input schemas: every property typed, no $ref, choice inlined', async (t) =
       assert.ok(schema.type, `${tool.name}.${prop} lacks type`);
     }
   }
+  // Every argument is documented: description with an example, and defaults/limits where they apply.
+  const props = (name) => tools.find((x) => x.name === name).inputSchema.properties;
+  for (const tool of tools) {
+    for (const [prop, schema] of Object.entries(tool.inputSchema.properties ?? {})) {
+      assert.ok(schema.description?.length > 20, `${tool.name}.${prop} lacks description`);
+      assert.match(schema.description, /Examples?: /, `${tool.name}.${prop} lacks example`);
+    }
+  }
+  assert.deepEqual(Object.keys(props('lookup_root_or_word')), ['query', 'verse']);
+  assert.match(props('find_verses_by_root').limit.description, /Defaults to 50/);
+  assert.match(props('find_verses_by_root').limit.description, /1 to 100/);
+  assert.match(props('find_verses_by_root').offset.description, /Defaults to 0/);
+  assert.match(props('find_verses_by_root').offset.description, /next_offset/);
+  assert.match(props('get_verse_morphology').ayah.description, /286/);
+  assert.match(props('lookup_root_or_word').verse.description, /21:33/);
   const check = tools.find((x) => x.name === 'check_root_answer');
   const { type, minimum, maximum } = check.inputSchema.properties.choice;
   assert.deepEqual({ type, minimum, maximum }, { type: 'integer', minimum: 1, maximum: 3 });
