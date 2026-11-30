@@ -378,3 +378,18 @@ test('GET /favicon.png and /favicon.ico return the cached 64x64 PNG', async () =
   }
   assert.equal((await hit('/favicon.png', { method: 'POST' })).status, 404);
 });
+
+test('HEAD /favicon.png and /favicon.ico match GET headers with no body', async () => {
+  for (const path of ['/favicon.png', '/favicon.ico']) {
+    const get = await hit(path);
+    const head = await hit(path, { method: 'HEAD' });
+    assert.equal(head.status, 200, path);
+    assert.equal(head.headers.get('content-type'), 'image/png');
+    assert.equal(head.headers.get('cache-control'), 'public, max-age=86400');
+    const bytes = new Uint8Array(await get.arrayBuffer());
+    assert.equal(head.headers.get('content-length'), String(bytes.length));
+    assert.equal(get.headers.get('content-length'), String(bytes.length));
+    assert.equal((await head.arrayBuffer()).byteLength, 0);
+  }
+  assert.equal((await hit('/favicon.png', { method: 'PUT' })).status, 404);
+});

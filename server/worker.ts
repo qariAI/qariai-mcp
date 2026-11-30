@@ -62,10 +62,16 @@ async function route(request: Request, env: Env, url: URL): Promise<Response> {
     });
   }
 
-  if ((pathname === '/favicon.ico' || pathname === '/favicon.png') && request.method === 'GET') {
-    return new Response(faviconBytes(), {
-      headers: { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=86400' },
-    });
+  if ((pathname === '/favicon.ico' || pathname === '/favicon.png')
+    && (request.method === 'GET' || request.method === 'HEAD')) {
+    const bytes = faviconBytes();
+    const headers = {
+      'Content-Type': 'image/png',
+      'Cache-Control': 'public, max-age=86400',
+      'Content-Length': String(bytes.length),
+    };
+    // HEAD gets the same status and headers as GET, without a body.
+    return new Response(request.method === 'HEAD' ? null : bytes, { headers });
   }
 
   if (pathname !== '/mcp') return withCors(json({ error: 'not_found' }, 404), corsOrigin);
