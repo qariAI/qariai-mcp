@@ -5,7 +5,7 @@ compatibility_flags = ["nodejs_compat"]
 workers_dev = true
 
 [vars]
-BUILD_VERSION = "0.5.4"
+BUILD_VERSION = "0.5.5"
 # Browser Origin allowlist (comma-separated). Requests with no Origin (ChatGPT
 # backend, MCP Inspector CLI, curl) are always accepted.
 # UNVERIFIED: OpenAI's docs list no browser origin for MCP servers; these are
