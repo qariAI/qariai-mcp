@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { lookup, startDrill, checkAnswer } from './learning.mjs';
 import { verseMorphology, versesByRoot } from './corpus.mjs';
 
-export const VERSION = '0.5.5';
+export const VERSION = '0.5.6';
 
 // Arabic-only check done with refine() so the JSON Schema sent to clients carries no
 // JS-only \p{...} regex (non-JS validators, e.g. Python's re, reject it).

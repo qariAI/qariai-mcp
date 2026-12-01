@@ -20,6 +20,17 @@ async function connect(t) {
   return call;
 }
 
+test('GET and HEAD / redirect 302 to the plugin page; unknown paths still 404', async () => {
+  for (const method of ['GET', 'HEAD']) {
+    const res = await hit('/', { method, redirect: 'manual' });
+    assert.equal(res.status, 302, method);
+    assert.equal(res.headers.get('Location'), 'https://qariai.app/arabic-roots/plugin');
+  }
+  const nope = await hit('/nope');
+  assert.equal(nope.status, 404);
+  assert.deepEqual(await nope.json(), { error: 'not_found' });
+});
+
 test('GET /health returns status and version; unknown routes 404', async () => {
   const res = await hit('/health');
   assert.equal(res.status, 200);
