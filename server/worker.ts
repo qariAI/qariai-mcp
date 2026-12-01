@@ -59,6 +59,8 @@ function json(body: unknown, status = 200, extra: Record<string, string> = {}): 
   });
 }
 
+const ROOT_REDIRECT_URL = 'https://qariai.app/arabic-roots/plugin';
+
 async function route(request: Request, env: Env, url: URL): Promise<Response> {
   const { pathname } = url;
   const origin = request.headers.get('Origin');
@@ -87,6 +89,10 @@ async function route(request: Request, env: Env, url: URL): Promise<Response> {
   if ((pathname === '/logo-512.png' || pathname === '/logo.png')
     && (request.method === 'GET' || request.method === 'HEAD')) {
     return pngResponse(request, logoBytes());
+  }
+
+  if (pathname === '/' && (request.method === 'GET' || request.method === 'HEAD')) {
+    return new Response(null, { status: 302, headers: { Location: ROOT_REDIRECT_URL } });
   }
 
   if (pathname !== '/mcp') return withCors(json({ error: 'not_found' }, 404), corsOrigin);
