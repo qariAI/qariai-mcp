@@ -17,7 +17,7 @@
         "transliteration": "ilāh",
         "gloss": "a deity, a god",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فِعَال",
         "form": null
       },
       {
@@ -56,8 +56,8 @@
         "transliteration": "qawl",
         "gloss": "a saying, speech",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
-        "form": 1
+        "pattern": "فَعْل",
+        "form": null
       },
       {
         "word": "قَائِل",
@@ -65,7 +65,7 @@
         "gloss": "one who says",
         "partOfSpeech": "active participle",
         "pattern": "فَعئِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "تَقَوَّلَ",
@@ -182,7 +182,7 @@
         "gloss": "believer",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "إِيمَان",
@@ -190,7 +190,7 @@
         "gloss": "faith, belief",
         "partOfSpeech": "verbal noun",
         "pattern": "إِفْعَال",
-        "form": 4
+        "form": null
       },
       {
         "word": "مُؤْمِنَة",
@@ -198,7 +198,7 @@
         "gloss": "female believer",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "أَمِين",
@@ -244,7 +244,7 @@
         "transliteration": "ʿālam",
         "gloss": "world, universe",
         "partOfSpeech": "noun",
-        "pattern": "فَاعَلَ",
+        "pattern": "فَاعَل",
         "form": null
       },
       {
@@ -261,7 +261,7 @@
         "gloss": "known",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "تَعْلِيم",
@@ -291,7 +291,7 @@
         "transliteration": "qawm",
         "gloss": "people, nation",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -324,7 +324,7 @@
         "gloss": "straight, upright",
         "partOfSpeech": "active participle",
         "pattern": "مُسْتَفْعِل",
-        "form": 10
+        "form": null
       },
       {
         "word": "مَقَام",
@@ -355,7 +355,7 @@
         "gloss": "giving (zakat)",
         "partOfSpeech": "verbal noun",
         "pattern": "إِفْعَال",
-        "form": 4
+        "form": null
       },
       {
         "word": "مُؤْتٍ",
@@ -363,7 +363,7 @@
         "gloss": "one who gives",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "مَأْتِيّ",
@@ -371,7 +371,7 @@
         "gloss": "that which is come upon",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعِلّ",
-        "form": 1
+        "form": null
       }
     ]
   },
@@ -394,7 +394,7 @@
         "gloss": "disbeliever",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "كَفُور",
@@ -433,7 +433,7 @@
         "gloss": "clear, manifest",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "بَيِّنَة",
@@ -479,7 +479,7 @@
         "transliteration": "shayʾ",
         "gloss": "thing",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -527,7 +527,7 @@
         "gloss": "sent one, envoy",
         "partOfSpeech": "passive participle",
         "pattern": "مُفْعَل",
-        "form": 4
+        "form": null
       },
       {
         "word": "رِسَالَة",
@@ -543,7 +543,7 @@
         "gloss": "female sender",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       }
     ]
   },
@@ -557,7 +557,7 @@
         "transliteration": "yawm",
         "gloss": "day",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -588,7 +588,7 @@
         "transliteration": "arḍ",
         "gloss": "earth, land",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -636,7 +636,7 @@
         "gloss": "appointed, named",
         "partOfSpeech": "passive participle",
         "pattern": "مُفَعِّل",
-        "form": 2
+        "form": null
       },
       {
         "word": "سَمَّى",
@@ -652,7 +652,7 @@
         "gloss": "naming, designation",
         "partOfSpeech": "verbal noun",
         "pattern": "تَفْعِيل",
-        "form": 2
+        "form": null
       },
       {
         "word": "سَامٍ",
@@ -699,7 +699,7 @@
         "gloss": "one who punishes",
         "partOfSpeech": "active participle",
         "pattern": "مُفَعِّل",
-        "form": 2
+        "form": null
       }
     ]
   },
@@ -722,7 +722,7 @@
         "gloss": "worker, doer",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "عَامِلَة",
@@ -730,14 +730,14 @@
         "gloss": "female worker",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِلَة",
-        "form": 1
+        "form": null
       },
       {
         "word": "عَمَل",
         "transliteration": "ʿamal",
         "gloss": "deed, work",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -793,14 +793,14 @@
         "gloss": "one who makes",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "جَعْل",
         "transliteration": "jaʿl",
         "gloss": "making",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       }
     ]
@@ -894,7 +894,7 @@
         "transliteration": "ins",
         "gloss": "mankind",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فِعْل",
         "form": null
       },
       {
@@ -950,14 +950,14 @@
         "gloss": "showing off",
         "partOfSpeech": "verbal noun",
         "pattern": "فِعَلء",
-        "form": 3
+        "form": null
       },
       {
         "word": "رَأْي",
         "transliteration": "raʾy",
         "gloss": "opinion",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -997,7 +997,7 @@
         "gloss": "writer",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "مَكْتُوب",
@@ -1005,7 +1005,7 @@
         "gloss": "written",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "اِكْتَتَبَ",
@@ -1068,7 +1068,7 @@
         "gloss": "rightly guided",
         "partOfSpeech": "active participle",
         "pattern": "مُفْتَعِ",
-        "form": 8
+        "form": null
       },
       {
         "word": "أَهْدَى",
@@ -1084,7 +1084,7 @@
         "gloss": "guide",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِ",
-        "form": 1
+        "form": null
       },
       {
         "word": "هِدَايَة",
@@ -1123,7 +1123,7 @@
         "gloss": "wrongdoer",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "ظُلُمَات",
@@ -1169,7 +1169,7 @@
         "transliteration": "nafs",
         "gloss": "self, soul",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -1194,7 +1194,7 @@
         "gloss": "competitor",
         "partOfSpeech": "active participle",
         "pattern": "مُتَفَاعِل",
-        "form": 6
+        "form": null
       },
       {
         "word": "نَفِيس",
@@ -1216,7 +1216,7 @@
         "transliteration": "qabl",
         "gloss": "before, ahead",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -1296,7 +1296,7 @@
         "gloss": "revelation",
         "partOfSpeech": "verbal noun",
         "pattern": "تَفْعِيل",
-        "form": 2
+        "form": null
       },
       {
         "word": "تَنَزَّلَ",
@@ -1312,7 +1312,7 @@
         "gloss": "one who sends down",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "مَنْزِل",
@@ -1359,7 +1359,7 @@
         "gloss": "admonition",
         "partOfSpeech": "verbal noun",
         "pattern": "تَفْعِيل",
-        "form": 2
+        "form": null
       },
       {
         "word": "مُدَّكِر",
@@ -1367,14 +1367,14 @@
         "gloss": "one who takes heed",
         "partOfSpeech": "active participle",
         "pattern": "مُدَّكِر",
-        "form": 8
+        "form": null
       },
       {
         "word": "ذَكَر",
         "transliteration": "dhakar",
         "gloss": "male",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -1430,7 +1430,7 @@
         "gloss": "the inevitable hour",
         "partOfSpeech": "active participle",
         "pattern": "فَاعَّة",
-        "form": 1
+        "form": null
       },
       {
         "word": "اِسْتَحَقَّ",
@@ -1469,7 +1469,7 @@
         "gloss": "liar",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "مُكَذِّب",
@@ -1477,7 +1477,7 @@
         "gloss": "denier",
         "partOfSpeech": "active participle",
         "pattern": "مُفَعِّل",
-        "form": 2
+        "form": null
       },
       {
         "word": "كَذّاب",
@@ -1493,14 +1493,14 @@
         "gloss": "lied about",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "كَذِب",
         "transliteration": "kadhib",
         "gloss": "lie",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعِل",
         "form": null
       }
     ]
@@ -1546,7 +1546,7 @@
         "transliteration": "ʿabd",
         "gloss": "servant, slave",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -1555,7 +1555,7 @@
         "gloss": "worshipper",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "عِبَادَة",
@@ -1626,7 +1626,7 @@
         "gloss": "one who takes",
         "partOfSpeech": "active participle",
         "pattern": "مُتَّخِذ",
-        "form": 8
+        "form": null
       },
       {
         "word": "اِتِّخَاذ",
@@ -1634,7 +1634,7 @@
         "gloss": "taking",
         "partOfSpeech": "verbal noun",
         "pattern": "اِتِّخَاذ",
-        "form": 8
+        "form": null
       },
       {
         "word": "مَأْخُوذ",
@@ -1665,7 +1665,7 @@
         "gloss": "creator",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "خَلَاق",
@@ -1681,7 +1681,7 @@
         "gloss": "fully formed",
         "partOfSpeech": "passive participle",
         "pattern": "مُفَعَّلَة",
-        "form": 2
+        "form": null
       },
       {
         "word": "اِخْتِلَاق",
@@ -1689,14 +1689,14 @@
         "gloss": "fabrication",
         "partOfSpeech": "verbal noun",
         "pattern": "اِفْتِعَال",
-        "form": 8
+        "form": null
       },
       {
         "word": "خُلُق",
         "transliteration": "khuluq",
         "gloss": "character, manners",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعُل",
         "form": null
       },
       {
@@ -1736,7 +1736,7 @@
         "gloss": "God-fearing",
         "partOfSpeech": "active participle",
         "pattern": "مُتَّقِ",
-        "form": 8
+        "form": null
       },
       {
         "word": "تَقْوَى",
@@ -1807,7 +1807,7 @@
         "gloss": "one who lags",
         "partOfSpeech": "active participle",
         "pattern": "مُسْتَفْعِل",
-        "form": 10
+        "form": null
       },
       {
         "word": "أُخْرَى",
@@ -1837,7 +1837,7 @@
         "transliteration": "amr",
         "gloss": "command, matter",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -1884,7 +1884,7 @@
         "transliteration": "baʿd",
         "gloss": "after, behind",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -1909,7 +1909,7 @@
         "gloss": "one kept far",
         "partOfSpeech": "passive participle",
         "pattern": "مُفْعَل",
-        "form": 4
+        "form": null
       },
       {
         "word": "بَاعَدَ",
@@ -1924,7 +1924,7 @@
         "transliteration": "buʿd",
         "gloss": "distance",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعْل",
         "form": null
       }
     ]
@@ -2098,7 +2098,7 @@
         "gloss": "caller",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِ",
-        "form": 1
+        "form": null
       },
       {
         "word": "مَدْعُوّ",
@@ -2145,14 +2145,14 @@
         "gloss": "ruler, judge",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "حُكْم",
         "transliteration": "ḥukm",
         "gloss": "judgment, rule",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعْل",
         "form": null
       },
       {
@@ -2175,7 +2175,7 @@
         "transliteration": "malak",
         "gloss": "angel",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -2200,7 +2200,7 @@
         "gloss": "owner, king",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "مَمْلُوك",
@@ -2208,14 +2208,14 @@
         "gloss": "owned, slave",
         "partOfSpeech": "passive participle",
         "pattern": "فَمْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "مُلْك",
         "transliteration": "mulk",
         "gloss": "kingdom, dominion",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعْل",
         "form": null
       },
       {
@@ -2255,7 +2255,7 @@
         "gloss": "possessed, mad",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "جَانّ",
@@ -2263,7 +2263,7 @@
         "gloss": "hidden being",
         "partOfSpeech": "active participle",
         "pattern": "فَاعّ",
-        "form": 1
+        "form": null
       },
       {
         "word": "أَجِنَّة",
@@ -2293,7 +2293,7 @@
         "transliteration": "khayr",
         "gloss": "good, better",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -2340,7 +2340,7 @@
         "transliteration": "nār",
         "gloss": "fire",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "",
         "form": null
       },
       {
@@ -2348,7 +2348,7 @@
         "transliteration": "nūr",
         "gloss": "light",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعْل",
         "form": null
       },
       {
@@ -2357,7 +2357,7 @@
         "gloss": "illuminating",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "أَنَارَ",
@@ -2396,7 +2396,7 @@
         "gloss": "doer of good",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "أَحْسَن",
@@ -2419,7 +2419,7 @@
         "transliteration": "ḥasan",
         "gloss": "good",
         "partOfSpeech": "adjective",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -2428,7 +2428,7 @@
         "gloss": "excellence, kindness",
         "partOfSpeech": "verbal noun",
         "pattern": "إِفْعَال",
-        "form": 4
+        "form": null
       },
       {
         "word": "حَسَّنَ",
@@ -2475,7 +2475,7 @@
         "gloss": "astray, lost",
         "partOfSpeech": "active participle",
         "pattern": "فَاعّ",
-        "form": 1
+        "form": null
       },
       {
         "word": "ضَلَالَة",
@@ -2530,7 +2530,7 @@
         "gloss": "greeting",
         "partOfSpeech": "verbal noun",
         "pattern": "تَفْعِيل",
-        "form": 2
+        "form": null
       }
     ]
   },
@@ -2687,7 +2687,7 @@
         "gloss": "bringing out",
         "partOfSpeech": "verbal noun",
         "pattern": "إِفْعَال",
-        "form": 4
+        "form": null
       },
       {
         "word": "خُرُوج",
@@ -2703,7 +2703,7 @@
         "gloss": "place of exit",
         "partOfSpeech": "place noun",
         "pattern": "مُفْعَل",
-        "form": 4
+        "form": null
       }
     ]
   },
@@ -2718,7 +2718,7 @@
         "gloss": "righteous (f.)",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِلَة",
-        "form": 1
+        "form": null
       },
       {
         "word": "صَالِح",
@@ -2726,7 +2726,7 @@
         "gloss": "righteous",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "أَصْلَحَ",
@@ -2742,7 +2742,7 @@
         "gloss": "reform",
         "partOfSpeech": "verbal noun",
         "pattern": "إِفْعَال",
-        "form": 4
+        "form": null
       },
       {
         "word": "مُصْلِح",
@@ -2750,14 +2750,14 @@
         "gloss": "reformer",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "صُلْح",
         "transliteration": "ṣulḥ",
         "gloss": "peace settlement",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعْل",
         "form": null
       },
       {
@@ -2836,7 +2836,7 @@
         "gloss": "follower",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "اِتِّبَاع",
@@ -2844,7 +2844,7 @@
         "gloss": "following",
         "partOfSpeech": "verbal noun",
         "pattern": "اِفِّعَال",
-        "form": 8
+        "form": null
       },
       {
         "word": "مُتَتَابِع",
@@ -2921,7 +2921,7 @@
         "transliteration": "mathal",
         "gloss": "parable, example, likeness",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -2976,7 +2976,7 @@
         "transliteration": "qalb",
         "gloss": "heart",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -2992,8 +2992,8 @@
         "transliteration": "taqallub",
         "gloss": "fluctuation",
         "partOfSpeech": "verbal noun",
-        "pattern": "تَفَعَّلَ",
-        "form": 5
+        "pattern": "تَفَعُّل",
+        "form": null
       },
       {
         "word": "مُنْقَلَب",
@@ -3001,7 +3001,7 @@
         "gloss": "place of return",
         "partOfSpeech": "place noun",
         "pattern": "مُنْفَعَل",
-        "form": 7
+        "form": null
       },
       {
         "word": "تَقَلَّبَ",
@@ -3048,7 +3048,7 @@
         "gloss": "polytheist",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "شَرِيك",
@@ -3064,14 +3064,14 @@
         "gloss": "female polytheist",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "شِرْك",
         "transliteration": "shirk",
         "gloss": "polytheism",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فِعْل",
         "form": null
       },
       {
@@ -3149,7 +3149,7 @@
         "transliteration": "sūʾ",
         "gloss": "evil, harm",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعْل",
         "form": null
       },
       {
@@ -3204,7 +3204,7 @@
         "transliteration": "mawt",
         "gloss": "death",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -3220,7 +3220,7 @@
         "transliteration": "mayyit",
         "gloss": "dead",
         "partOfSpeech": "adjective",
-        "pattern": "فَعَّلَ",
+        "pattern": "فَيْعِل",
         "form": null
       },
       {
@@ -3283,7 +3283,7 @@
         "transliteration": "kibar",
         "gloss": "old age",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فِعَل",
         "form": null
       },
       {
@@ -3347,7 +3347,7 @@
         "gloss": "witness",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "أَشْهَدَ",
@@ -3417,7 +3417,7 @@
         "transliteration": "nabaʾ",
         "gloss": "news",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       }
     ]
@@ -3449,7 +3449,7 @@
         "gloss": "supporter",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "اِنْتَصَرَ",
@@ -3465,14 +3465,14 @@
         "gloss": "victor",
         "partOfSpeech": "active participle",
         "pattern": "مُفْتَعِل",
-        "form": 8
+        "form": null
       },
       {
         "word": "نَصْر",
         "transliteration": "naṣr",
         "gloss": "victory",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -3504,7 +3504,7 @@
         "gloss": "truthful",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "مُصَدِّق",
@@ -3512,7 +3512,7 @@
         "gloss": "one who confirms",
         "partOfSpeech": "active participle",
         "pattern": "مُفَعِّل",
-        "form": 2
+        "form": null
       },
       {
         "word": "صَدَقَ",
@@ -3543,7 +3543,7 @@
         "transliteration": "ṣidq",
         "gloss": "truth",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فِعْل",
         "form": null
       },
       {
@@ -3606,7 +3606,7 @@
         "transliteration": "waʿd",
         "gloss": "promise",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       }
     ]
@@ -3621,7 +3621,7 @@
         "transliteration": "baṣar",
         "gloss": "sight, eyesight",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -3654,7 +3654,7 @@
         "gloss": "one who sees",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "بَصَّرَ",
@@ -3740,7 +3740,7 @@
         "gloss": "meeting",
         "partOfSpeech": "verbal noun",
         "pattern": "فِعَلء",
-        "form": 3
+        "form": null
       },
       {
         "word": "لَقِيَ",
@@ -3786,7 +3786,7 @@
         "transliteration": "naʿam",
         "gloss": "yes",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "",
         "form": null
       },
       {
@@ -3842,7 +3842,7 @@
         "gloss": "Muslim, one who submits",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "أَسْلَمَ",
@@ -3855,9 +3855,9 @@
       {
         "word": "سَلَم",
         "transliteration": "salam",
-        "gloss": "advance payment, ladder",
+        "gloss": "submission, advance payment",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -3866,7 +3866,7 @@
         "gloss": "Islam",
         "partOfSpeech": "verbal noun",
         "pattern": "إِفْعَال",
-        "form": 4
+        "form": null
       },
       {
         "word": "سَلِيم",
@@ -3921,7 +3921,7 @@
         "gloss": "near, low-hanging (f.)",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِلَة",
-        "form": 1
+        "form": null
       },
       {
         "word": "دَنَا",
@@ -3968,7 +3968,7 @@
         "gloss": "capable",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "تَقْدِير",
@@ -3976,7 +3976,7 @@
         "gloss": "decree, measuring",
         "partOfSpeech": "verbal noun",
         "pattern": "تَفْعِيل",
-        "form": 2
+        "form": null
       },
       {
         "word": "مُقْتَدِر",
@@ -3984,14 +3984,14 @@
         "gloss": "omnipotent",
         "partOfSpeech": "active participle",
         "pattern": "مُفْتَعِل",
-        "form": 8
+        "form": null
       },
       {
         "word": "قَدَر",
         "transliteration": "qadar",
         "gloss": "destiny",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -4031,7 +4031,7 @@
         "gloss": "one who warns",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "نَذَرَ",
@@ -4046,7 +4046,7 @@
         "transliteration": "nudhur",
         "gloss": "warnings",
         "partOfSpeech": "plural",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعُل",
         "form": null
       },
       {
@@ -4094,7 +4094,7 @@
         "gloss": "comprehensive",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "مَجْمُوع",
@@ -4102,7 +4102,7 @@
         "gloss": "gathered",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "مَجْمَع",
@@ -4165,7 +4165,7 @@
         "gloss": "one who waits",
         "partOfSpeech": "active participle",
         "pattern": "مُفْتَعِل",
-        "form": 8
+        "form": null
       },
       {
         "word": "مَنْظَر",
@@ -4173,14 +4173,14 @@
         "gloss": "sight, view",
         "partOfSpeech": "place noun",
         "pattern": "مَفْعَل",
-        "form": 4
+        "form": null
       },
       {
         "word": "نَظَر",
         "transliteration": "naẓar",
         "gloss": "sight, view",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -4220,7 +4220,7 @@
         "gloss": "asker, beggar",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "مَسْئُول",
@@ -4228,14 +4228,14 @@
         "gloss": "responsible, asked",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "سُؤْل",
         "transliteration": "suʾl",
         "gloss": "request",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعْل",
         "form": null
       },
       {
@@ -4274,7 +4274,7 @@
         "transliteration": "ṭawʿ",
         "gloss": "willingly",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -4337,7 +4337,7 @@
         "transliteration": "ʿaẓm",
         "gloss": "bone",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -4384,7 +4384,7 @@
         "transliteration": "khalf",
         "gloss": "behind",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -4401,7 +4401,7 @@
         "gloss": "differing",
         "partOfSpeech": "active participle",
         "pattern": "مُفْتَعِل",
-        "form": 8
+        "form": null
       },
       {
         "word": "خَلِيفَة",
@@ -4439,7 +4439,7 @@
         "transliteration": "ahl",
         "gloss": "family, people",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -4487,7 +4487,7 @@
         "gloss": "entrance",
         "partOfSpeech": "place noun",
         "pattern": "مُفْعَل",
-        "form": 4
+        "form": null
       },
       {
         "word": "دَاخِل",
@@ -4495,7 +4495,7 @@
         "gloss": "one who enters",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "إِدْخَال",
@@ -4517,7 +4517,7 @@
         "transliteration": "awwal",
         "gloss": "first",
         "partOfSpeech": "comparative",
-        "pattern": "فَعَّلَ",
+        "pattern": "أَفْعَل",
         "form": null
       },
       {
@@ -4534,7 +4534,7 @@
         "gloss": "interpretation",
         "partOfSpeech": "verbal noun",
         "pattern": "تَفْعِيل",
-        "form": 2
+        "form": null
       },
       {
         "word": "أَوَّلَ",
@@ -4564,7 +4564,7 @@
         "transliteration": "khawf",
         "gloss": "fear",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -4589,7 +4589,7 @@
         "gloss": "fearful",
         "partOfSpeech": "active participle",
         "pattern": "فَعئِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "مَخَافَة",
@@ -4620,7 +4620,7 @@
         "gloss": "provider",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "رَزَّاق",
@@ -4635,7 +4635,7 @@
         "transliteration": "rizq",
         "gloss": "sustenance",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فِعْل",
         "form": null
       },
       {
@@ -4658,7 +4658,7 @@
         "transliteration": "bashar",
         "gloss": "human being",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -4675,7 +4675,7 @@
         "gloss": "bearer of good news",
         "partOfSpeech": "active participle",
         "pattern": "مُفَعِّل",
-        "form": 2
+        "form": null
       },
       {
         "word": "بَشِير",
@@ -4948,7 +4948,7 @@
         "transliteration": "nahr",
         "gloss": "river",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       }
     ]
@@ -4972,7 +4972,7 @@
         "gloss": "hypocrite",
         "partOfSpeech": "active participle",
         "pattern": "مُفَاعِل",
-        "form": 3
+        "form": null
       },
       {
         "word": "مُنَافِقَة",
@@ -4980,7 +4980,7 @@
         "gloss": "female hypocrite",
         "partOfSpeech": "active participle",
         "pattern": "مُفَاعِلَة",
-        "form": 3
+        "form": null
       },
       {
         "word": "نَفَقَة",
@@ -4996,7 +4996,7 @@
         "gloss": "hypocrisy",
         "partOfSpeech": "verbal noun",
         "pattern": "فِعَال",
-        "form": 3
+        "form": null
       },
       {
         "word": "إِنْفَاق",
@@ -5035,14 +5035,14 @@
         "gloss": "edible",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "أُكُل",
         "transliteration": "ukul",
         "gloss": "food, produce",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعُل",
         "form": null
       },
       {
@@ -5074,7 +5074,7 @@
         "gloss": "reckoning",
         "partOfSpeech": "verbal noun",
         "pattern": "فِعَال",
-        "form": 3
+        "form": null
       },
       {
         "word": "حَاسَبَ",
@@ -5129,7 +5129,7 @@
         "gloss": "doer",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "مَفْعُول",
@@ -5137,7 +5137,7 @@
         "gloss": "done, object",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "فَعَّال",
@@ -5145,14 +5145,14 @@
         "gloss": "active, effective",
         "partOfSpeech": "adjective",
         "pattern": "فَعَّال",
-        "form": 1
+        "form": null
       },
       {
         "word": "فِعْل",
         "transliteration": "fiʿl",
         "gloss": "act, verb",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فِعْل",
         "form": null
       },
       {
@@ -5160,7 +5160,7 @@
         "transliteration": "tafāʿul",
         "gloss": "interaction",
         "partOfSpeech": "verbal noun",
-        "pattern": "تَفَاعَلَ",
+        "pattern": "تَفَاعُل",
         "form": null
       }
     ]
@@ -5175,7 +5175,7 @@
         "transliteration": "ajr",
         "gloss": "reward, wage",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -5286,7 +5286,7 @@
         "gloss": "transgressor",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِ",
-        "form": 1
+        "form": null
       },
       {
         "word": "مُعْتَدٍ",
@@ -5333,7 +5333,7 @@
         "gloss": "returning",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "تَرَاجَعَ",
@@ -5363,7 +5363,7 @@
         "transliteration": "faḍl",
         "gloss": "bounty, favor",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -5372,7 +5372,7 @@
         "gloss": "preference",
         "partOfSpeech": "verbal noun",
         "pattern": "تَفْعِيل",
-        "form": 2
+        "form": null
       },
       {
         "word": "تَفَضَّلَ",
@@ -5419,7 +5419,7 @@
         "gloss": "patient one",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "صَبَّار",
@@ -5442,7 +5442,7 @@
         "transliteration": "ṣabr",
         "gloss": "patience",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -5465,7 +5465,7 @@
         "transliteration": "udhun",
         "gloss": "ear",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعُل",
         "form": null
       },
       {
@@ -5482,7 +5482,7 @@
         "gloss": "caller to prayer",
         "partOfSpeech": "active participle",
         "pattern": "مُفَعِّل",
-        "form": 2
+        "form": null
       },
       {
         "word": "تَأَذَّنَ",
@@ -5559,7 +5559,7 @@
         "transliteration": "walad",
         "gloss": "child",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -5614,7 +5614,7 @@
         "transliteration": "dīn",
         "gloss": "religion, judgment",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فِعْل",
         "form": null
       },
       {
@@ -5623,7 +5623,7 @@
         "gloss": "indebted",
         "partOfSpeech": "passive participle",
         "pattern": "مَفِعل",
-        "form": 1
+        "form": null
       },
       {
         "word": "تَدَايَنَ",
@@ -5670,7 +5670,7 @@
         "gloss": "one who prays",
         "partOfSpeech": "active participle",
         "pattern": "مُفَعِّل",
-        "form": 2
+        "form": null
       }
     ]
   },
@@ -5772,7 +5772,7 @@
         "gloss": "brought near",
         "partOfSpeech": "passive participle",
         "pattern": "مُفَعِّل",
-        "form": 2
+        "form": null
       },
       {
         "word": "تَقْرِيب",
@@ -5819,7 +5819,7 @@
         "gloss": "seeking",
         "partOfSpeech": "verbal noun",
         "pattern": "اِفْتِعَلء",
-        "form": 8
+        "form": null
       },
       {
         "word": "اِنْبَغَى",
@@ -5835,7 +5835,7 @@
         "gloss": "aggressor",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِ",
-        "form": 1
+        "form": null
       }
     ]
   },
@@ -5984,7 +5984,7 @@
         "gloss": "glorification",
         "partOfSpeech": "verbal noun",
         "pattern": "تَفْعِيل",
-        "form": 2
+        "form": null
       },
       {
         "word": "مُسَبِّح",
@@ -5992,7 +5992,7 @@
         "gloss": "one who glorifies",
         "partOfSpeech": "active participle",
         "pattern": "مُفَعِّل",
-        "form": 2
+        "form": null
       },
       {
         "word": "سِبَاحَة",
@@ -6039,7 +6039,7 @@
         "gloss": "one who prostrates",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "سُجُود",
@@ -6061,7 +6061,7 @@
         "transliteration": "layl",
         "gloss": "night",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -6156,14 +6156,14 @@
         "gloss": "eternal, abiding",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "خُلْد",
         "transliteration": "khuld",
         "gloss": "eternity",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعْل",
         "form": null
       },
       {
@@ -6211,7 +6211,7 @@
         "gloss": "ever-accepting of repentance",
         "partOfSpeech": "adjective",
         "pattern": "فَعَّال",
-        "form": 1
+        "form": null
       },
       {
         "word": "تَوْبَة",
@@ -6235,7 +6235,7 @@
         "gloss": "repentant",
         "partOfSpeech": "active participle",
         "pattern": "فَعئِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "تَوَّبَ",
@@ -6392,7 +6392,7 @@
         "gloss": "made unlawful",
         "partOfSpeech": "passive participle",
         "pattern": "مُفَعِّل",
-        "form": 2
+        "form": null
       },
       {
         "word": "مَحْرُوم",
@@ -6400,7 +6400,7 @@
         "gloss": "deprived",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "حُرْمَة",
@@ -6415,7 +6415,7 @@
         "transliteration": "ḥaram",
         "gloss": "sanctuary",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -6438,7 +6438,7 @@
         "transliteration": "zawj",
         "gloss": "spouse, pair",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -6493,7 +6493,7 @@
         "transliteration": "ʿaqib",
         "gloss": "heel",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعِل",
         "form": null
       },
       {
@@ -6549,7 +6549,7 @@
         "gloss": "one who turns away",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "عَرَضَ",
@@ -6565,7 +6565,7 @@
         "gloss": "turning away",
         "partOfSpeech": "verbal noun",
         "pattern": "إِفْعَال",
-        "form": 4
+        "form": null
       },
       {
         "word": "عَارِض",
@@ -6573,14 +6573,14 @@
         "gloss": "passing, sudden",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "عَرْض",
         "transliteration": "ʿarḍ",
         "gloss": "presentation, width",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -6603,7 +6603,7 @@
         "transliteration": "wajh",
         "gloss": "face",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -6666,7 +6666,7 @@
         "transliteration": "waḥy",
         "gloss": "revelation",
         "partOfSpeech": "noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -6698,14 +6698,14 @@
         "gloss": "calamity",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "صَيِّب",
         "transliteration": "ṣayyib",
         "gloss": "rainstorm",
         "partOfSpeech": "noun",
-        "pattern": "فَعَّلَ",
+        "pattern": "فَيْعِل",
         "form": null
       },
       {
@@ -6714,7 +6714,7 @@
         "gloss": "one who is correct",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "صَوَاب",
@@ -6745,7 +6745,7 @@
         "gloss": "grateful",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "شَكُور",
@@ -6761,14 +6761,14 @@
         "gloss": "thanked",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "شُكْر",
         "transliteration": "shukr",
         "gloss": "gratitude",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فُعْل",
         "form": null
       }
     ]
@@ -6783,7 +6783,7 @@
         "transliteration": "ḥamd",
         "gloss": "praise",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -6808,7 +6808,7 @@
         "gloss": "one who praises",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "مَحْمُود",
@@ -6816,7 +6816,7 @@
         "gloss": "praised",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "أَحْمَد",
@@ -6862,7 +6862,7 @@
         "transliteration": "ʿaql",
         "gloss": "mind, intellect",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -6910,7 +6910,7 @@
         "gloss": "honored",
         "partOfSpeech": "passive participle",
         "pattern": "مُفْعَل",
-        "form": 4
+        "form": null
       },
       {
         "word": "كَرَّمَ",
@@ -6926,14 +6926,14 @@
         "gloss": "honoring",
         "partOfSpeech": "verbal noun",
         "pattern": "إِفْعَال",
-        "form": 4
+        "form": null
       },
       {
         "word": "كَرَم",
         "transliteration": "karam",
         "gloss": "generosity",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -6980,8 +6980,8 @@
         "transliteration": "jahd",
         "gloss": "effort",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
-        "form": 1
+        "pattern": "فَعْل",
+        "form": null
       },
       {
         "word": "مُجَاهِد",
@@ -6989,7 +6989,7 @@
         "gloss": "one who strives",
         "partOfSpeech": "active participle",
         "pattern": "مُفَاعِل",
-        "form": 3
+        "form": null
       },
       {
         "word": "جِهَاد",
@@ -7068,14 +7068,14 @@
         "gloss": "opener",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "فَتْح",
         "transliteration": "fatḥ",
         "gloss": "conquest, opening",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -7122,7 +7122,7 @@
         "transliteration": "safar",
         "gloss": "journey",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -7155,7 +7155,7 @@
         "gloss": "bright",
         "partOfSpeech": "active participle",
         "pattern": "مُفْعِل",
-        "form": 4
+        "form": null
       },
       {
         "word": "مُسَافِر",
@@ -7241,7 +7241,7 @@
         "transliteration": "dars",
         "gloss": "lesson",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       }
     ]
@@ -7264,7 +7264,7 @@
         "transliteration": "ṭalab",
         "gloss": "request",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعَل",
         "form": null
       },
       {
@@ -7273,7 +7273,7 @@
         "gloss": "student, seeker",
         "partOfSpeech": "active participle",
         "pattern": "فَاعِل",
-        "form": 1
+        "form": null
       },
       {
         "word": "مَطْلُوب",
@@ -7281,7 +7281,7 @@
         "gloss": "wanted",
         "partOfSpeech": "passive participle",
         "pattern": "مَفْعُول",
-        "form": 1
+        "form": null
       },
       {
         "word": "مَطْلَب",
@@ -7319,7 +7319,7 @@
         "transliteration": "fahm",
         "gloss": "understanding",
         "partOfSpeech": "verbal noun",
-        "pattern": "فَعَلَ",
+        "pattern": "فَعْل",
         "form": null
       },
       {
@@ -7335,7 +7335,7 @@
         "transliteration": "tafāhum",
         "gloss": "mutual understanding",
         "partOfSpeech": "verbal noun",
-        "pattern": "تَفَاعَلَ",
+        "pattern": "تَفَاعُل",
         "form": null
       },
       {
