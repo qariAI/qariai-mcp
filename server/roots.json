@@ -908,7 +908,7 @@
       {
         "word": "اِسْتَأْنَسَ",
         "transliteration": "istaʾnasa",
-        "gloss": "you seek comfort",
+        "gloss": "he felt at ease",
         "partOfSpeech": "verb",
         "pattern": "اِسْتَفْعَلَ",
         "form": 10
@@ -1183,7 +1183,7 @@
       {
         "word": "تَنَافَسَ",
         "transliteration": "tanāfasa",
-        "gloss": "to compete eagerly",
+        "gloss": "he competed",
         "partOfSpeech": "verb",
         "pattern": "تَفَاعَلَ",
         "form": 6
@@ -1230,7 +1230,7 @@
       {
         "word": "قَبِلَ",
         "transliteration": "qabila",
-        "gloss": "he accepts",
+        "gloss": "he accepted, agreed to",
         "partOfSpeech": "verb",
         "pattern": "فَعَلَ",
         "form": 1
@@ -1788,7 +1788,7 @@
       {
         "word": "اِسْتَأْخَرَ",
         "transliteration": "istaʾkhara",
-        "gloss": "he lags behind",
+        "gloss": "he lagged behind",
         "partOfSpeech": "verb",
         "pattern": "اِسْتَفْعَلَ",
         "form": 10
@@ -1843,7 +1843,7 @@
       {
         "word": "اِئْتَمَرَ",
         "transliteration": "iʾtamara",
-        "gloss": "they consult together",
+        "gloss": "he consulted",
         "partOfSpeech": "verb",
         "pattern": "اِفْتَعَلَ",
         "form": 8
@@ -1914,7 +1914,7 @@
       {
         "word": "بَاعَدَ",
         "transliteration": "bāʿada",
-        "gloss": "make far",
+        "gloss": "he made distant",
         "partOfSpeech": "verb",
         "pattern": "فَاعَلَ",
         "form": 3
@@ -2315,7 +2315,7 @@
       {
         "word": "تَخَيَّرَ",
         "transliteration": "takhayyara",
-        "gloss": "they choose",
+        "gloss": "he chose",
         "partOfSpeech": "verb",
         "pattern": "تَفَعَّلَ",
         "form": 5
@@ -3006,7 +3006,7 @@
       {
         "word": "تَقَلَّبَ",
         "transliteration": "taqallaba",
-        "gloss": "they are turned over",
+        "gloss": "he turned over",
         "partOfSpeech": "verb",
         "pattern": "تَفَعَّلَ",
         "form": 5
@@ -3407,7 +3407,7 @@
       {
         "word": "اِسْتَنْبَأَ",
         "transliteration": "istanbaʾa",
-        "gloss": "he seeks to be informed",
+        "gloss": "he sought to be informed",
         "partOfSpeech": "verb",
         "pattern": "اِسْتَفْعَلَ",
         "form": 10
@@ -4146,7 +4146,7 @@
       {
         "word": "أَنْظَرَ",
         "transliteration": "anẓara",
-        "gloss": "he was given respite",
+        "gloss": "he gave respite",
         "partOfSpeech": "verb",
         "pattern": "أَفْعَلَ",
         "form": 4
@@ -4209,7 +4209,7 @@
       {
         "word": "تَسَاءَلَ",
         "transliteration": "tasāʾala",
-        "gloss": "they ask one another",
+        "gloss": "he wondered",
         "partOfSpeech": "verb",
         "pattern": "تَفَاعَلَ",
         "form": 6
@@ -4343,7 +4343,7 @@
       {
         "word": "عَظَّمَ",
         "transliteration": "ʿaẓẓama",
-        "gloss": "he venerates",
+        "gloss": "he venerated",
         "partOfSpeech": "verb",
         "pattern": "فَعَّلَ",
         "form": 2
@@ -4578,7 +4578,7 @@
       {
         "word": "خَوَّفَ",
         "transliteration": "khawwafa",
-        "gloss": "he frightens",
+        "gloss": "he frightened",
         "partOfSpeech": "verb",
         "pattern": "فَعَّلَ",
         "form": 2
@@ -4688,7 +4688,7 @@
       {
         "word": "اِسْتَبْشَرَ",
         "transliteration": "istabshara",
-        "gloss": "he rejoices",
+        "gloss": "he rejoiced",
         "partOfSpeech": "verb",
         "pattern": "اِسْتَفْعَلَ",
         "form": 10
@@ -5338,7 +5338,7 @@
       {
         "word": "تَرَاجَعَ",
         "transliteration": "tarājaʿa",
-        "gloss": "they retract",
+        "gloss": "he went back",
         "partOfSpeech": "verb",
         "pattern": "تَفَاعَلَ",
         "form": 6
@@ -5377,7 +5377,7 @@
       {
         "word": "تَفَضَّلَ",
         "transliteration": "tafaḍḍala",
-        "gloss": "he favors",
+        "gloss": "he favored",
         "partOfSpeech": "verb",
         "pattern": "تَفَعَّلَ",
         "form": 5
@@ -5432,7 +5432,7 @@
       {
         "word": "اِصْطَبَرَ",
         "transliteration": "iṣṭabara",
-        "gloss": "be steadfast",
+        "gloss": "he was steadfast",
         "partOfSpeech": "verb",
         "pattern": "اِفْتَعَلَ",
         "form": 8
@@ -6114,7 +6114,7 @@
       {
         "word": "أَقْرَأَ",
         "transliteration": "aqraʾa",
-        "gloss": "we make you recite",
+        "gloss": "he made someone recite",
         "partOfSpeech": "verb",
         "pattern": "أَفْعَلَ",
         "form": 4
@@ -6177,7 +6177,7 @@
       {
         "word": "خَلَدَ",
         "transliteration": "khalada",
-        "gloss": "he lives forever",
+        "gloss": "he lived forever",
         "partOfSpeech": "verb",
         "pattern": "فَعَلَ",
         "form": 1
@@ -6279,7 +6279,7 @@
       {
         "word": "تَنَاجَى",
         "transliteration": "tanājā",
-        "gloss": "they confide",
+        "gloss": "he confided",
         "partOfSpeech": "verb",
         "pattern": "تَفَاعَلَ",
         "form": 6
@@ -6444,7 +6444,7 @@
       {
         "word": "زُوِّجَ",
         "transliteration": "zuwwija",
-        "gloss": "they were paired",
+        "gloss": "he was paired",
         "partOfSpeech": "verb",
         "pattern": "فَعَّلَ",
         "form": 2
@@ -6797,7 +6797,7 @@
       {
         "word": "حُمِدَ",
         "transliteration": "ḥumida",
-        "gloss": "he is praised",
+        "gloss": "he was praised",
         "partOfSpeech": "verb",
         "pattern": "فَعَلَ",
         "form": 1
@@ -7254,7 +7254,7 @@
       {
         "word": "طَلَبَ",
         "transliteration": "ṭalaba",
-        "gloss": "he seeks",
+        "gloss": "he sought, asked for",
         "partOfSpeech": "verb",
         "pattern": "فَعَلَ",
         "form": 1
