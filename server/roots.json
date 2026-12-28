@@ -6,7 +6,7 @@
     "words": [
       {
         "word": "اِللَّه",
-        "transliteration": "illlah",
+        "transliteration": "Allāh",
         "gloss": "Allah, God",
         "partOfSpeech": "noun",
         "pattern": "اِللَّه",
@@ -272,11 +272,11 @@
         "form": 2
       },
       {
-        "word": "مُعَلِّم",
-        "transliteration": "muʿallim",
-        "gloss": "teacher",
-        "partOfSpeech": "active participle",
-        "pattern": "مُفَعِّل",
+        "word": "مُعَلَّم",
+        "transliteration": "muʿallam",
+        "gloss": "one taught",
+        "partOfSpeech": "passive participle",
+        "pattern": "مُفَعَّل",
         "form": 2
       }
     ]
